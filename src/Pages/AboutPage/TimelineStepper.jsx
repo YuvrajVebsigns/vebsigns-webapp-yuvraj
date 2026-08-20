@@ -44,6 +44,13 @@ const timelineData = [
     description:
       "Looking ahead, Vebsigns is committed to sustainable growth, technological leadership in AI and IoT, and making a meaningful impact on the global tech community through innovation and collaboration.",
   },
+  {
+    year: 2026,
+    image:
+      "/assets/HomePage/company building.jpg", // Replace
+    description:
+      "Looking ahead, Vebsigns is committed to sustainable growth, technological leadership in AI and IoT, and making a meaningful impact on the global tech community through innovation and collaboration.",
+  },
 ];
 
 const TimelineStepper = () => {

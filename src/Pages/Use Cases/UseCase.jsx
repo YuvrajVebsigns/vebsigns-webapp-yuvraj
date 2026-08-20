@@ -19,12 +19,20 @@ export default function UseCase() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   // Auto slide every 5s
+  // useEffect(() => {
+  //   const interval = setInterval(() => {
+  //     setCurrentIndex((prev) => (prev + 1) % images.length);
+  //   }, 5000);
+  //   return () => clearInterval(interval);
+  // }, [images.length]);
+
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % images.length);
-    }, 5000);
-    return () => clearInterval(interval);
-  }, [images.length]);
+  const interval = setInterval(() => {
+    setCurrentIndex((prev) => (prev + 1) % images.length);
+  }, 5000);
+
+  return () => clearInterval(interval);
+}, [images.length]);
 
   return (
     <div>
@@ -99,7 +107,7 @@ export default function UseCase() {
             </motion.div>
 
             {/* Inner Image */}
-            <div className="w-40 h-40 sm:w-52 sm:h-52 md:w-60 md:h-60 rounded-full overflow-hidden relative z-10">
+            {/* <div className="w-40 h-40 sm:w-52 sm:h-52 md:w-60 md:h-60 rounded-full overflow-hidden relative z-10">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={currentIndex}
@@ -112,7 +120,50 @@ export default function UseCase() {
                   transition={{ duration: 0.8 }}
                 />
               </AnimatePresence>
-            </div>
+            </div> */}
+
+            {/* Inner Circular Image */}
+<div
+  className="
+    relative
+    z-10
+    w-40 h-40
+    sm:w-52 sm:h-52
+    md:w-60 md:h-60
+    rounded-full
+    overflow-hidden
+    aspect-square
+  "
+>
+  <AnimatePresence mode="wait">
+    <motion.div
+      key={currentIndex}
+      className="absolute inset-0 w-full h-full rounded-full overflow-hidden"
+      initial={{
+        opacity: 0,
+        scale: 0.9,
+      }}
+      animate={{
+        opacity: 1,
+        scale: 1,
+      }}
+      exit={{
+        opacity: 0,
+        scale: 1.1,
+      }}
+      transition={{
+        duration: 0.8,
+        ease: "easeInOut",
+      }}
+    >
+      <img
+        src={images[currentIndex]}
+        alt="Portfolio"
+        className="w-full h-full object-cover rounded-full"
+      />
+    </motion.div>
+  </AnimatePresence>
+</div>
           </div>
         </div>
       </section>

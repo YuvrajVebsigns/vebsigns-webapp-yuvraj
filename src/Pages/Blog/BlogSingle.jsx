@@ -87,7 +87,7 @@ const BlogSingle = () => {
                         </p>
 
                         {/* Author & Date */}
-                        <div className="mt-6 flex items-center gap-2 text-sm">
+                        {/* <div className="mt-6 flex items-center gap-2 text-sm">
                             <img
                                 src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
                                 alt="Author"
@@ -95,8 +95,8 @@ const BlogSingle = () => {
                             />
                             <p>
                                 Posted by <span className="font-semibold">{post.author}</span> on{" "}
-                                <span className="opacity-80">{new Date(post.date).toLocaleDateString()}</span>                            </p>
-                        </div>
+                                <span className="opacity-80">{new Date(post.date).toLocaleDateString()}</span>  </p>
+                        </div> */}
                     </div>
 
                     {/* Right Image */}

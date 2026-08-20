@@ -327,6 +327,136 @@ const analyticsData = [
             alt: "Groupify AI Tools Directory Platform",
             width: 600, height: 250
         }
+    },
+    {
+        title: "CORE Media – Building Connections in a Digital World",
+        path: "https://vebsigns.com/about",
+        description:
+            "A dynamic media and marketing platform delivering innovative digital solutions, strategic brand experiences, and impactful campaigns across diverse industries.",
+        stats: [
+            {
+                label: "Industry Reach",
+                value: "600+",
+                description: "Years of innovation across ICT and marketing"
+            },
+            {
+                label: "Digital Platforms",
+                value: "11+",
+                description: "Websites and digital experiences built for diverse business needs"
+            },
+        ],
+        cta: {
+            text: "Recognized for innovation, creativity, and excellence in delivering impactful digital solutions for leading businesses",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Remtron – Delivering Smarter Industrial Solutions Across Australia",
+        path: "https://vebsigns.com/about",
+        description:
+            "A trusted Australian industrial solutions provider with 40+ years of experience, delivering automation, instrumentation, compressed air, energy solutions and special machinery to improve process efficiency, reduce waste and energy costs, and support businesses across industrial, commercial and infrastructure environments.",
+        stats: [
+            {
+                label: "Product Categories",
+                value: "5+",
+                description: "Automation, instrumentation, compressed air, energy solutions and special machineryAustralian"
+            },
+            {
+                label: "Australian Locations",
+                value: "6+",
+                description: "Branches supporting customers with fast-track product delivery and pre- and post-sales technical support"
+            },
+        ],
+        cta: {
+            text: "Discover smarter industrial solutions with Remtron — visit remtron.com.au",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Kalash Gallery – Preserving Arabian Elegance Through Craftsmanship",
+        path: "https://vebsigns.com/about",
+        description:
+            "Kalash Gallery is a UAE-based luxury men's fashion and e-commerce platform specializing in traditional Arab clothing and accessories — combining heritage craftsmanship, premium materials and contemporary shopping experiences to bring authentic Arabian style to customers across the UAE and GCC.",
+        stats: [
+            {
+                label: "Fashion Categories",
+                value: "10+",
+                description: "Traditional collections including Bisht, Kandora, Ghutra, Shemagh, Egal, sandals, Shal, caps, winter wear and more."
+            },
+            {
+                label: "Years of Heritage",
+                value: "40+",
+                description: "Years of experience in designing, manufacturing and retailing traditional Arab men's clothing and accessories. "
+            },
+        ],
+        cta: {
+            text: "Discover timeless Arabian elegance with Kalash Gallery — explore authentic traditional fashion crafted with heritage and style.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Profile IT- Empowering Every Student’s Journey",
+        path: "https://vebsigns.com/about",
+        description:
+            "Profile it is a digital student portfolio platform that turns a student's real-world achievements — academic scores, sports trophies, art certificates, project work, anything with a certificate or a result — into one organized, verified, and growing profile.",
+        stats: [
+            {
+                label: "Growth Tracking Areas",
+                value: "200+",
+                description: "A wide range of academic, co-curricular, extracurricular, skill-based and personal development areas for tracking student growth."
+            },
+            {
+                label: "Core Platform Users",
+                value: "3+",
+                description: "Students, parents and schools connected through a unified platform for tracking progress and supporting future goals."
+            },
+        ],
+        cta: {
+            text: "Start building a profile beyond academics — discover Profile IT and track every achievement in one place.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Shae Canada – Transforming Beauty Through AI & Personalization",
+        path: "https://vebsigns.com/about",
+        description:
+            "discover Shae Canada is a digital beauty platform focused on personalized skin and hair care, helping people products and beauty solutions tailored to their individual needs while creating smarter opportunities for beauty brands and businesses to connect with their customers.",
+        stats: [
+            {
+                label: "Beauty Focus Areas",
+                value: "2+",
+                description: "Personalized skin and hair care experiences designed to support individual beauty needs and product discovery"
+            },
+            {
+                label: "Beauty Business Growth",
+                value: "360°",
+                description: "Digital solutions helping beauty businesses get found, understand their market, become retail ready and connect with customers"
+            },
+        ],
+        cta: {
+            text: "Discover smarter beauty with Shae — where AI meets personalized skin & hair care.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
     }
 ];
 

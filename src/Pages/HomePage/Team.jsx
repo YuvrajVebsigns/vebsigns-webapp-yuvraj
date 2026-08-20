@@ -114,32 +114,6 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Amit.jpg"
-                alt=""
-              />
-              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
-                Amit Dudhankar
-              </p>
-              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Software Developer
-              </p>
-            </div>
-            <div>
-              <img
-                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Ishwari.jpg"
-                alt=""
-              />
-              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
-                ⁠Ishwari Sonawane
-              </p>
-              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Software Developer
-              </p>
-            </div>
-            <div>
-              <img
-                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
                 src="/assets/HomePage/Yuvraj.jpg"
                 alt=""
               />
@@ -166,6 +140,19 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Ishwari.jpg"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                ⁠Ishwari Sonawane
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                Software Developer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
                 src="/assets/HomePage/Mangesh.jpg"
                 alt=""
               />
@@ -174,6 +161,19 @@ const Team = () => {
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
                 Software Developer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Abhishek.png"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                Abhishek Jadhav
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                AI Developer
               </p>
             </div>
             <div>
@@ -189,32 +189,7 @@ const Team = () => {
                 Digital Marketing Executive
               </p>
             </div>
-            <div>
-              <img
-                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Manish.PNG"
-                alt=""
-              />
-              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
-                Manish Kumar 
-              </p>
-              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                AI Developer
-              </p>
-            </div>
-            <div>
-              <img
-                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Harshita.jpeg"
-                alt=""
-              />
-              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
-                Harshita Mengji
-              </p>
-              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                AI Developer
-              </p>
-            </div>
+            
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
@@ -228,19 +203,7 @@ const Team = () => {
                 Senior Embedded Engineer
               </p>
             </div>
-            <div>
-              <img
-                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Sachin.JPG"
-                alt=""
-              />
-              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
-                ⁠Sachin Bhagat
-              </p>
-              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Senior Embedded Engineer
-              </p>
-            </div>
+            
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
@@ -265,6 +228,45 @@ const Team = () => {
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
                 Embedded Engineer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Manishsfg.PNG"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                Shraddha Mane 
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                Developer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Harshitasdfg.jpeg"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                Aishwarya Shinde
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                Developer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Amitdg.jpg"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                Shakti Singh
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                 Developer
               </p>
             </div>
           </div>
