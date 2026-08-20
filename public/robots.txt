@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vebsigns.vercel.app/sitemap.xml
