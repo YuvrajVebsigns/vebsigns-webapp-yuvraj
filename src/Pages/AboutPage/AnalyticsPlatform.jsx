@@ -457,6 +457,110 @@ const analyticsData = [
             alt: "Groupify AI Tools Directory Platform",
             width: 600, height: 250
         }
+    },
+       {
+        title: "Airborne Private Jet – Fly Beyond the Ordinary",
+        path: "https://vebsigns.com/about",
+        description:
+            "Airborne Private Jet is a premium aviation platform offering private jet, charter flight, air ambulance, air charter and helicopter services — providing customized travel solutions focused on comfort, convenience, safety and seamless journeys across destinations worldwide.",
+        stats: [
+            {
+                label: "Global Destinations",
+                value: "2,000+",
+                description: "Worldwide destinations connected through private jet and air ambulance services"
+            },
+            {
+                label: "Aviation Services",
+                value: "5+",
+                description: "Private jets, charter flights, air ambulances, air charters and helicopter services tailored to different travel needs"
+            },
+        ],
+        cta: {
+            text: "Fly beyond the ordinary — visit airborneprivatejet.com to explore premium private aviation worldwide.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+       {
+        title: "World Deal Traders(WDT) – Connecting FMCG Markets Worldwide",
+        path: "https://v2-client.worlddealtraders.com/",
+        description:
+            "World Deal Traders is an international FMCG procurement, distribution and trading company connecting brands, manufacturers, wholesalers and retailers across global markets.",
+        stats: [
+            {
+                label: "Global Market Reach",
+                value: "12+",
+                description: "Countries served through international trade and distribution networks"
+            },
+            {
+                label: "Retail Network",
+                value: "10,000+",
+                description: "Retailers reached through established global distribution partnerships"
+            },
+        ],
+        cta: {
+            text: "Discover global FMCG opportunities — visit worlddealtraders.com to explore worldwide sourcing, trading and distribution.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Thanatkorn International – Innovating for Safer Everyday Living",
+        path: "https://www.thanatkorn.com/",
+        description:
+            "Thanatkorn International is a Thai consumer-products company focused on developing innovative, quality and effective household solutions, led by its Ranger brand of mosquito and insect-control products designed with consumer needs, safety and environmental considerations in mind. ",
+        stats: [
+            {
+                label: "Product Innovations",
+                value: "10+",
+                description: "Mosquito and insect-control solutions including low-smoke coils, electric repellents, sprays and insect traps."
+            },
+            {
+                label: "Market Presence",
+                value: "3+",
+                description: "Countries reached through its expanding product distribution across Southeast Asia, including Cambodia, Thailand and Vietnam."
+            },
+        ],
+        cta: {
+            text: "Discover smarter everyday protection — visit thanatkorn.com to explore innovative mosquito and insect-control solutions.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Abeonaz Travels – Creating Journeys Worth Remembering",
+        path: "https://www.thanatkorn.com/",
+        description:
+            "A travel company dedicated to creating memorable journeys through affordable premium packages, tailor-made itineraries and expert travel guidance — combining quality accommodations, reliable",
+        stats: [
+            {
+                label: "Travel Experiences",
+                value: "10+",
+                description: "Tailor-made tours and travel experiences designed around different destinations, preferences and budgets"
+            },
+            {
+                label: "Travel Support",
+                value: "24/7",
+                description: "Round-the-clock assistance with expert guidance, seamless booking and dedicated support throughout the journey"
+            },
+        ],
+        cta: {
+            text: "Explore new destinations and plan your perfect trip with Abeonaz.",
+        },
+        image: {
+            src: "/assets/HomePage/core.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
     }
 ];
 

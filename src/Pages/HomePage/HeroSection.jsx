@@ -241,6 +241,7 @@
 // export default HeroSection
 
 
+
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
@@ -262,6 +263,11 @@ const HeroSection = () => {
         return () => window.removeEventListener('resize', checkMobile);
     }, []);
 
+    /* =========================================================
+       TEXT ANIMATION
+       Fade only - NO horizontal movement
+    ========================================================= */
+
     const containerVariants = {
         hidden: {},
         visible: {
@@ -271,26 +277,31 @@ const HeroSection = () => {
         },
     };
 
+    // const itemVariants = {
+    //     hidden: {
+    //         opacity: 0,
+    //     },
+    //     visible: {
+    //         opacity: 1,
+    //         transition: {
+    //             duration: 0.8,
+    //             ease: 'easeOut',
+    //         },
+    //     },
+    // };
+
     const itemVariants = {
-        hidden: {
-            opacity: 0,
-            x: -50,
-        },
-        visible: {
-            opacity: 1,
-            x: 0,
-            transition: {
-                duration: 0.8,
-                ease: 'easeOut',
-            },
-        },
-    };
+         hidden: { opacity: 0, x: -50 }, // start left and invisible
+         visible: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" } }, // slide in from left
+     };
 
     return (
         <div className="w-full overflow-hidden">
+
             {/* =========================================================
                 MOBILE VIEW
             ========================================================= */}
+
             {isMobile ? (
                 <div className="w-full flex items-center justify-center mt-24">
                     <div
@@ -305,7 +316,11 @@ const HeroSection = () => {
                             overflow-hidden
                         "
                     >
-                        {/* White Background */}
+
+                        {/* =================================================
+                            WHITE BACKGROUND
+                        ================================================= */}
+
                         <img
                             src="/assets/HomePage/Subtract.svg"
                             alt="Bg white"
@@ -319,36 +334,29 @@ const HeroSection = () => {
                             "
                         />
 
-                        {/* Man */}
-                        {/* <img
+                        {/* =================================================
+                            MAN WITH LAPTOP - MOBILE
+                            FIXED PIXEL SIZE / POSITION
+                        ================================================= */}
+
+                        <img
                             src="/assets/HomePage/image-12.png"
                             alt="Man with Laptop"
                             className="
                                 absolute
-                                left-[-10%]
-                                top-[5%]
-                                w-[62%]
+                                left-[20px]
+                                bottom-[5px]
+                                w-[280px]
+                                h-auto
+                                object-contain
                                 z-10
                             "
-                        /> */}
-                        <img
-    src="/assets/HomePage/image-12.png"
-    alt="Man with Laptop"
-    className="
-        absolute
-        left-[5%]
-              top-[20%]
-        bottom-[2%]
-        w-[580px]
-        max-w-[40vw]
-        h-auto
-        object-contain
-        z-10
-    "
-/>
-                        
+                        />
 
-                        {/* Floating Recorder */}
+                        {/* =================================================
+                            FLOATING RECORDER
+                        ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/image-13.png"
                             alt="Recorder"
@@ -369,7 +377,10 @@ const HeroSection = () => {
                             }}
                         />
 
-                        {/* Floating Image */}
+                        {/* =================================================
+                            FLOATING IMAGE
+                        ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/image-16.png"
                             alt="Floating Element"
@@ -391,19 +402,21 @@ const HeroSection = () => {
                             }}
                         />
 
-                        {/* Laptop Shadow */}
+                        {/* =================================================
+                            LAPTOP SHADOW - MOBILE
+                            FIXED PIXEL SIZE / POSITION
+                        ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/Rectangle.svg"
                             alt="Laptop Shadow"
                             className="
                                 absolute
-                                left-[22%]
-                                top-[18%]
-                                w-[52%]
+                                left-[70px]
+                                top-[40px]
+                                w-[300px]
+                                h-auto
                                 z-20
-                                transform
-                                -translate-x-[3/7]
-                                -translate-y-[2/9]
                             "
                             animate={{
                                 opacity: [0, 0.8, 0],
@@ -415,66 +428,87 @@ const HeroSection = () => {
                             }}
                         />
 
-                        {/* Mobile Text */}
+                        {/* =================================================
+                            MOBILE TEXT
+                        ================================================= */}
+
                         <motion.div
                             className="
                                 absolute
                                 top-[19%]
                                 left-[53%]
-                                w-[45%]
                                 z-40
                                 flex
                                 flex-col
                                 items-start
-                                space-y-1
+                                w-[180px]
                             "
                             variants={containerVariants}
                             initial="hidden"
                             animate="visible"
                         >
+
+                            {/* Small Heading */}
+
                             <motion.h2
                                 className="
+                                    m-0
+                                    p-0
                                     text-[10px]
                                     uppercase
                                     font-semibold
                                     text-[#1b4bf0]
+                                    whitespace-nowrap
+                                    leading-none
                                 "
                                 variants={itemVariants}
                             >
                                 Where Data and AI
                             </motion.h2>
 
+                            {/* Main Heading */}
+
                             <motion.span
                                 className="
+                                    block
+                                    mt-[10px]
                                     text-[16px]
                                     uppercase
                                     font-bold
                                     text-[#15042e]
+                                    whitespace-nowrap
+                                    leading-none
                                 "
                                 variants={itemVariants}
                             >
                                 Come to life
                             </motion.span>
 
-                            <br />
+                            {/* Description */}
 
                             <motion.span
                                 className="
+                                    block
+                                    mt-[12px]
                                     text-[7px]
                                     text-[#7c728a]
+                                    whitespace-nowrap
+                                    leading-none
                                 "
                                 variants={itemVariants}
                             >
                                 Everybody's ready for AI except your data
                             </motion.span>
 
+                            {/* Button */}
+
                             <motion.button
                                 className="
-                                    mt-1
+                                    mt-[12px]
+                                    w-[130px]
+                                    h-[30px]
                                     px-1
                                     py-1
-                                    h-[30px]
-                                    w-[130px]
                                     text-[8px]
                                     bg-[#1b4bf0]
                                     text-white
@@ -487,38 +521,44 @@ const HeroSection = () => {
                                     items-center
                                     justify-center
                                     gap-2
+                                    whitespace-nowrap
                                 "
                                 variants={itemVariants}
                                 onClick={() => navigate('/contact')}
                             >
                                 Building wealth, creating futures.
                             </motion.button>
+
                         </motion.div>
                     </div>
                 </div>
             ) : (
+
                 /* =========================================================
                    DESKTOP / TABLET VIEW
                 ========================================================= */
+
                 <div className="w-full overflow-hidden mt-24">
+
                     <div
                         className="
                             relative
                             w-full
-                            min-h-[calc(100vh-96px)]
+                            h-[calc(100vh-96px)]
+                            min-h-[650px]
+                            max-h-[900px]
                             bg-gradient-to-r
                             from-[#3DB6D9]
                             via-[#3FBEB9]
                             to-[#42C897]
                             overflow-hidden
-                            flex
-                            items-center
-                            justify-center
                         "
                     >
+
                         {/* =================================================
                             WHITE BACKGROUND SHAPE
                         ================================================= */}
+
                         <img
                             src="/assets/HomePage/Subtract.svg"
                             alt="Bg white"
@@ -535,38 +575,35 @@ const HeroSection = () => {
 
                         {/* =================================================
                             MAN WITH LAPTOP
+
+                            IMPORTANT:
+                            FIXED PIXEL POSITION
+                            FIXED PIXEL WIDTH
+
+                            No %
+                            No vw
+                            No vh
                         ================================================= */}
-                        {/* <img
+
+                        <img
                             src="/assets/HomePage/image-12.png"
                             alt="Man with Laptop"
                             className="
                                 absolute
-                                left-[4%]
-                                bottom-0
-                                w-[720px]
-                                max-w-[48vw]
+                                left-[20px]
+                                bottom-[20px]
+                                w-[630px]
                                 h-auto
+                                max-w-none
+                                object-contain
                                 z-10
                             "
-                        /> */}
-                        <img
-    src="/assets/HomePage/image-12.png"
-    alt="Man with Laptop"
-    className="
-        absolute
-        left-[5%]
-  
-        bottom-[2%]
-        w-[40%]
-        h-auto
-        object-contain
-        z-10
-    "
-/>
+                        />
 
                         {/* =================================================
                             FLOATING RECORDER
                         ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/image-13.png"
                             alt="Recorder"
@@ -590,12 +627,13 @@ const HeroSection = () => {
                         {/* =================================================
                             FLOATING IMAGE 16
                         ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/image-16.png"
                             alt="Floating Element"
                             className="
                                 absolute
-                                left-[42%]
+                                left-[47%]
                                 top-[45%]
                                 w-[90px]
                                 z-0
@@ -614,6 +652,7 @@ const HeroSection = () => {
                         {/* =================================================
                             FLOATING IMAGE 14
                         ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/image-14.png"
                             alt="Floating Element"
@@ -637,17 +676,24 @@ const HeroSection = () => {
 
                         {/* =================================================
                             LAPTOP SHADOW
+
+                            IMPORTANT:
+                            FIXED PIXEL POSITION
+                            FIXED PIXEL WIDTH
+
+                            This prevents movement during browser zoom.
                         ================================================= */}
+
                         <motion.img
                             src="/assets/HomePage/Rectangle.svg"
                             alt="Laptop Shadow"
                             className="
                                 absolute
-                                left-[10%]
-                                top-[50%]
-                                w-[430px]
-                                max-w-[50vw]
+                                left-[111px]
+                                top-[18px]
+                                w-[550px]
                                 h-auto
+                                max-w-none
                                 z-20
                             "
                             animate={{
@@ -662,98 +708,127 @@ const HeroSection = () => {
 
                         {/* =================================================
                             RIGHT SIDE CONTENT
+                            FIXED PIXEL POSITION + SIZE
                         ================================================= */}
-                        <motion.div
+
+                        <div
                             className="
                                 absolute
-                                top-[22%]
-                                right-[10%]
+                                inset-0
                                 z-40
-                                flex
-                                flex-col
-                                items-start
-                                space-y-2
-                                w-[42%]
-                                max-w-[560px]
+                                pointer-events-none
                             "
-                            variants={containerVariants}
-                            initial="hidden"
-                            animate="visible"
                         >
-                            {/* Small Heading */}
-                            <motion.h2
-                                className="
-                                    text-[30px]
-                                    xl:text-[32px]
-                                    uppercase
-                                    font-semibold
-                                    text-[#1b4bf0]
-                                    whitespace-nowrap
-                                "
-                                variants={itemVariants}
-                            >
-                                Where Data and AI
-                            </motion.h2>
-                            <br />
 
-                            {/* Main Heading */}
-                            <motion.span
+                            <motion.div
                                 className="
-                                    text-[52px]
-                                    xl:text-[64px]
-                                    uppercase
-                                    font-bold
-                                    text-[#15042e]
-                                    leading-[1]
-                                    whitespace-nowrap
-                                "
-                                variants={itemVariants}
-                            >
-                                Come to life
-                            </motion.span>
-
-                            <br />
-
-                            {/* Description */}
-                            <motion.span
-                                className="
-                                    text-sm
-                                    xl:text-base
-                                    text-[#7c728a]
-                                "
-                                variants={itemVariants}
-                            >
-                                Everybody's ready for AI except your data
-                            </motion.span>
-                            <br />
-                            <br />
-
-                            {/* Button */}
-                            <motion.button
-                                className="
-                                    mt-4
-                                    px-6
-                                    py-3
-                                    h-[63px]
-                                    w-[350px]
-                                    bg-[#1b4bf0]
-                                    text-white
-                                    font-light
-                                    rounded-full
-                                    hover:bg-[#ecf00c]
-                                    hover:text-black
-                                    transition
+                                    absolute
+                                    left-[54%]
+                                    top-[22%]
+                                    w-[560px]
+                                    h-auto
                                     flex
-                                    items-center
-                                    justify-center
-                                    gap-2
+                                    flex-col
+                                    items-start
+                                    pointer-events-auto
                                 "
-                                variants={itemVariants}
-                                onClick={() => navigate('/contact')}
+                                variants={containerVariants}
+                                initial="hidden"
+                                animate="visible"
                             >
-                                Building wealth, creating futures.
-                            </motion.button>
-                        </motion.div>
+
+                                {/* =================================================
+                                    SMALL HEADING
+                                ================================================= */}
+
+                                <motion.h2
+                                    className="
+                                        m-0
+                                        p-0
+                                        text-[32px]
+                                        uppercase
+                                        font-semibold
+                                        text-[#1b4bf0]
+                                        whitespace-nowrap
+                                        leading-none
+                                    "
+                                    variants={itemVariants}
+                                >
+                                    Where Data and AI
+                                </motion.h2>
+
+                                {/* =================================================
+                                    MAIN HEADING
+                                ================================================= */}
+
+                                <motion.span
+                                    className="
+                                        block
+                                        mt-[24px]
+                                        text-[64px]
+                                        uppercase
+                                        font-bold
+                                        text-[#15042e]
+                                        whitespace-nowrap
+                                        leading-none
+                                    "
+                                    variants={itemVariants}
+                                >
+                                    Come to life
+                                </motion.span>
+
+                                {/* =================================================
+                                    DESCRIPTION
+                                ================================================= */}
+
+                                <motion.span
+                                    className="
+                                        block
+                                        mt-[28px]
+                                        text-[16px]
+                                        text-[#7c728a]
+                                        whitespace-nowrap
+                                        leading-none
+                                    "
+                                    variants={itemVariants}
+                                >
+                                    Everybody's ready for AI except your data
+                                </motion.span>
+
+                                {/* =================================================
+                                    CTA BUTTON
+                                ================================================= */}
+
+                                <motion.button
+                                    className="
+                                        mt-[32px]
+                                        w-[350px]
+                                        h-[63px]
+                                        px-[24px]
+                                        py-[12px]
+                                        text-[16px]
+                                        bg-[#1b4bf0]
+                                        text-white
+                                        font-light
+                                        rounded-full
+                                        hover:bg-[#ecf00c]
+                                        hover:text-black
+                                        transition
+                                        flex
+                                        items-center
+                                        justify-center
+                                        gap-2
+                                        whitespace-nowrap
+                                    "
+                                    variants={itemVariants}
+                                    onClick={() => navigate('/contact')}
+                                >
+                                    Building wealth, creating futures.
+                                </motion.button>
+
+                            </motion.div>
+                        </div>
+
                     </div>
                 </div>
             )}
