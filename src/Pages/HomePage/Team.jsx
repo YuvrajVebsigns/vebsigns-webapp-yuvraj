@@ -166,7 +166,7 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Abhishek.png"
+                src="/assets/HomePage/Abhishek1.png"
                 alt=""
               />
               <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">

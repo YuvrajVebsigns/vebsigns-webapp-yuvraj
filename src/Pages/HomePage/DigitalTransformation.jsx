@@ -96,14 +96,15 @@ const DigitalTransformation = () => {
     z-10
   "
                             >
+                                {/* #1B4BF0 */}
                                 <img
                                     src={card.image}
                                     alt="Card Image"
                                     className="w-[180px] sm:w-[215px] absolute top-6 left-[-20px] sm:left-[-25px] h-auto"
                                 />
-                                <h4 className="absolute top-48/100 left-6 text-5xl sm:text-7xl text-[#1B4BF0] font-normal">
-                                    {card.number}
-                                </h4>
+                                <h4 className="absolute top-48/100 left-6 text-5xl sm:text-7xl text-[#1B4BF0] group-hover:text-white font-normal transition-colors duration-300">
+    {card.number}
+</h4>
                                 <p className="mt-auto text-left text-sm sm:text-base">{card.description}</p>
                             </div>
 

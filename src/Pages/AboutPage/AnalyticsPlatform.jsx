@@ -561,6 +561,58 @@ const analyticsData = [
             alt: "Groupify AI Tools Directory Platform",
             width: 600, height: 250
         }
+    },
+    {
+        title: "Hoonartek – Transforming Data, Digital & AI for Smarter Decisions",
+        path: "https://www.thanatkorn.com/",
+        description:
+            "Hoonartek is a global data, digital and AI services company headquartered in Pune, India, helping enterprises build stronger data foundations, improve decision-making and create intelligent, scalable operating models across BFSI, telecommunications, manufacturing, healthcare and technology.",
+        stats: [
+            {
+                label: "Enterprise Go-Lives",
+                value: "250+",
+                description: "Enterprise implementations delivered across data platforms, analytics and industry decision systems since 2010"
+            },
+            {
+                label: "Global Presence",
+                value: "3+",
+                description: "Key markets across India, the US, UK and Europe, with Pune serving as its headquarters"
+            },
+        ],
+        cta: {
+            text: "Transform data into smarter decisions — visit hoonartek.com to explore digital, data and AI solutions.",
+        },
+        image: {
+            src: "/assets/Client/img.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 600, height: 250
+        }
+    },
+    {
+        title: "Cochin Shipyard – Powering India’s Maritime Excellence",
+        path: "https://www.thanatkorn.com/",
+        description:
+            "Leading Indian shipbuilding and repair company delivering advanced vessels, offshore solutions and maritime services through world-class engineering and technology.",
+        stats: [
+            {
+                label: "Shipbuilding Capacity",
+                value: "110K_DWT",
+                description: "A comprehensive variety of items covering multiple categories"
+            },
+            {
+                label: "Ship Repair Capacity",
+                value: "125K_DWT",
+                description: "Repair, upgrade and maintenance solutions for diverse vessels"
+            },
+        ],
+        cta: {
+            text: "Explore India’s maritime excellence — visit cochinshipyard.in to discover advanced shipbuilding and ship-repair capabilities.",
+        },
+        image: {
+            src: "/assets/Client/img1.png",
+            alt: "Groupify AI Tools Directory Platform",
+            // width: 600, height: 250
+        }
     }
 ];
 

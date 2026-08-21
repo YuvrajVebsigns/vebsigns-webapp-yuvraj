@@ -3,7 +3,7 @@ export const developerTabs = [
     name: "Flutter App Developer",
     title: "Join Our Team as a Flutter App Developer",
     description:
-      "We’re looking for talented Flutter developers who are passionate about building high-performance applications and delivering seamless user experiences.",
+      "We’re looking for talented Flutter developers passionate about building high-performance applications and delivering seamless user experiences.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -186,7 +186,7 @@ export const developerTabs = [
     name: "PHP Developer",
     title: "Join Our Team as a PHP Developer",
     description:
-      "We’re looking for passionate PHP developers who love crafting scalable, secure, and innovative web applications. If you enjoy working with modern frameworks and solving real-world challenges, this role is for you.",
+      "We’re looking for passionate PHP developers who enjoy crafting scalable, secure, and innovative web applications using modern frameworks and solving real-world challenges.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -251,7 +251,7 @@ export const developerTabs = [
     name: "Java Developer",
     title: "Join Our Team as a Java Developer",
     description:
-      "We’re looking for skilled Java developers who are passionate about building scalable, secure, and high-performance applications. If you love solving backend challenges and working with modern Java frameworks, this role is for you.",
+      "We’re looking for skilled Java developers to build scalable, secure, and high-performance applications using modern Java frameworks.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -321,7 +321,7 @@ export const developerTabs = [
     name: "Python Developer",
     title: "Join Our Team as a Python Developer",
     description:
-      "We’re looking for talented Python developers who are passionate about building scalable, secure, and innovative applications. If you enjoy working with modern frameworks and solving real-world challenges, this role is for you.",
+      "We’re looking for talented Python developers to develop efficient, reliable, and scalable solutions while solving complex technical challenges.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -393,7 +393,7 @@ export const developerTabs = [
     name: "ReactJS Developer",
     title: "Join Our Team as a ReactJS Developer",
     description:
-      "We’re looking for talented ReactJS developers who are passionate about building interactive, scalable, and user-friendly web applications. At Vebsigns Technologies, you’ll work on innovative projects, collaborate with a skilled team, and contribute to delivering top-notch solutions that make an impact.",
+      "We’re looking for talented ReactJS developers to create dynamic, responsive, and high-performing web applications with modern frontend technologies.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -458,7 +458,7 @@ export const developerTabs = [
     name: "NodeJS Developer",
     title: "Join Our Team as a NodeJS Developer",
     description:
-      "We’re looking for skilled NodeJS developers who are passionate about building high-performance, scalable, and secure backend systems. At Vebsigns Technologies, you’ll work on innovative projects, collaborate with a talented team, and help deliver robust solutions for web and real-time applications.",
+      "We’re looking for skilled NodeJS developers passionate about building high-performance, scalable, and secure backend systems for web and real-time applications.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -523,7 +523,7 @@ export const developerTabs = [
     name: "NextJS Developer",
     title: "Join Our Team as a NextJS Developer",
     description:
-      "We’re looking for talented NextJS developers passionate about building fast, scalable, and user-friendly web applications. At Vebsigns Technologies, you’ll collaborate with a skilled team on innovative projects and gain hands-on experience with cutting-edge frontend technologies.",
+      "We’re looking for talented NextJS developers passionate about building fast, scalable, and user-friendly web applications using cutting-edge frontend technologies.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -588,7 +588,7 @@ export const developerTabs = [
     name: "AngularJS Developer",
     title: "Join Our Team as an AngularJS Developer",
     description:
-      "We’re looking for skilled AngularJS developers passionate about building dynamic, scalable, and user-friendly web applications. At Vebsigns Technologies, you’ll collaborate with a talented team on innovative projects and gain hands-on experience with modern frontend technologies.",
+      "We’re looking for skilled AngularJS developers passionate about building dynamic, scalable, and user-friendly web applications using modern frontend technologies.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -655,7 +655,7 @@ export const developerTabs = [
     name: "QA Engineer",
     title: "Join Our Team as a QA Engineer",
     description:
-      "We’re looking for detail-oriented QA Engineers passionate about delivering reliable and flawless software. At Vebsigns Technologies, you’ll work with a talented team on cutting-edge projects, gaining hands-on experience in testing, automation, and quality assurance processes.",
+      "We’re looking for detail-oriented QA Engineers passionate about delivering reliable and flawless software through testing, automation, and quality assurance processes.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -720,7 +720,7 @@ export const developerTabs = [
     name: "UI/UX Designer",
     title: "Join Our Team as a UI/UX Designer",
     description:
-      "We’re looking for creative UI/UX designers who are passionate about crafting visually stunning and user-friendly digital experiences. At Vebsigns Technologies, you’ll work on diverse projects, from wireframes and prototypes to responsive interfaces, shaping the way users interact with our products.",
+      "We’re looking for creative UI/UX designers passionate about crafting visually stunning, responsive, and user-friendly digital experiences through thoughtful design and innovation.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -786,7 +786,7 @@ export const developerTabs = [
     name: "Business Development Executive",
     title: "Join Our Team as a Business Development Executive",
     description:
-      "We’re looking for motivated Business Development Executives who are passionate about driving growth, building strong client relationships, and identifying new business opportunities. At Vebsigns Technologies, you’ll play a key role in expanding our market presence and contributing to the company’s overall success.",
+      "We’re looking for motivated Business Development Executives passionate about driving growth, building strong client relationships, and identifying new business opportunities.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -852,7 +852,7 @@ export const developerTabs = [
     name: "Chief Marketing Officer (CMO)",
     title: "Join Our Team as a Chief Marketing Officer",
     description:
-      "We’re looking for a visionary Chief Marketing Officer who can lead our marketing strategy, strengthen brand presence, and drive sustainable business growth. At Vebsigns Technologies, you’ll shape the company’s marketing direction, oversee multi-channel campaigns, and align marketing initiatives with business objectives.",
+      "We’re looking for a visionary Chief Marketing Officer to lead marketing strategy, strengthen brand presence, and drive sustainable business growth through impactful initiatives.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
@@ -918,7 +918,7 @@ export const developerTabs = [
     name: "Business Development Manager",
     title: "Join Our Team as a Business Development Manager",
     description:
-      "We’re looking for an experienced Business Development Manager who can drive revenue growth, build strategic partnerships, and lead high-impact sales initiatives. At Vebsigns Technologies, you’ll manage key accounts, develop growth strategies, and play a crucial role in scaling the business.",
+      "We’re looking for an experienced Business Development Manager to drive revenue growth, build strategic partnerships, and lead high-impact sales initiatives.",
     image: "/assets/HomePage/Career.jpeg",
     features: [
       {
