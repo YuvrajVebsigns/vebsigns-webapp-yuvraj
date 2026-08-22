@@ -27,7 +27,7 @@ const analyticsData = [
         cta: {
             text: "Discover your personalized Ayurvedic wellness plan — visit ayurythm.com or download the app today.",
         },
-        image: { src: "/assets/HomePage/ayurythm.png", alt: "Ayurythm App", width: 650 },
+        image: { src: "/assets/Client/ayurythm.png", alt: "Ayurythm App", width: 650 },
     },
     {
         title: "IIFL Finance – Diversified Financial Services",
@@ -41,7 +41,7 @@ const analyticsData = [
         cta: {
             text: "Explore IIFL's financial solutions — visit iifl.com/finance for loans, investments & more.",
         },
-        image: { src: "/assets/HomePage/IIFL.svg", alt: "IIFL Finance", width: 650 },
+        image: { src: "/assets/Client/IIFL.png", alt: "IIFL Finance", width: 650 },
     },
     {
         title: "Cheesiano – Delicious Food Delivered Fast",
@@ -55,7 +55,7 @@ const analyticsData = [
         cta: {
             text: "Order your favorite meals now — visit cheesiano.com for fast, delicious food delivered to your door.",
         },
-        image: { src: "/assets/HomePage/Pizza.svg", alt: "Cheesiano Food Delivery", width: 650 },
+        image: { src: "/assets/Client/Pizza.png", alt: "Cheesiano Food Delivery", width: 650 },
     },
     {
         title: "SWAAS – Seamless Online Shopping Experience",
@@ -69,7 +69,7 @@ const analyticsData = [
         cta: {
             text: "Shop now and enjoy hassle-free online shopping — visit swaas.com for great deals and convenience.",
         },
-        image: { src: "/assets/HomePage/SWAAS.svg", alt: "SWAAS Online Shopping", width: 650 },
+        image: { src: "/assets/Client/SWAAS.png", alt: "SWAAS Online Shopping", width: 650 },
     },
     {
         title: "Thanatkorn – E-Order Platform for Retailers & Manufacturers",
@@ -83,7 +83,7 @@ const analyticsData = [
         cta: {
             text: "Start managing your products and stock seamlessly — visit thanatkorn.com for more details.",
         },
-        image: { src: "/assets/HomePage/thanatkorn.svg", alt: "Thanatkorn E-Order Platform", width: 650 },
+        image: { src: "/assets/Client/thanatkorn.png", alt: "Thanatkorn E-Order Platform", width: 650 },
     },
     {
         title: "CricMaths – Where Cricket Meets Maths",
@@ -97,7 +97,7 @@ const analyticsData = [
         cta: {
             text: "Join the fun and make maths exciting — visit cricmaths.com to explore games and learning modules.",
         },
-        image: { src: "/assets/HomePage/Cricmaths.svg", alt: "CricMaths Educational Platform", width: 650 },
+        image: { src: "/assets/Client/CricMaths.png", alt: "CricMaths Educational Platform", width: 650 },
     },
     {
         title: "Jamaica Craft Café – Passion for Coffee",
@@ -111,7 +111,7 @@ const analyticsData = [
         cta: {
             text: "Start your day with the perfect cup — visit jamaicacraftcafe.com to explore our menu and locations.",
         },
-        image: { src: "/assets/HomePage/JamaicaWeb.svg", alt: "Jamaica Craft Café", width: 650 },
+        image: { src: "/assets/Client/Jamaica-coffie.png", alt: "Jamaica Craft Café", width: 650 },
     },
     {
         title: "India Craft Café – Mobile App",
@@ -125,9 +125,8 @@ const analyticsData = [
         cta: {
             text: "Order your favorite coffee and explore café services — download the India Craft Café app today.",
         },
-        image: { src: "/assets/HomePage/JamaicaApp.svg", alt: "India Craft Café Mobile App", width: 650 },
-    }
-    ,
+        image: { src: "/assets/Client/JamaicaApp.png", alt: "India Craft Café Mobile App", width: 650 },
+    },
     {
         title: "Jamaica Craft Café – POS System Thailand",
         path: "https://thejamaicacraft.com/",
@@ -155,7 +154,7 @@ const analyticsData = [
         cta: {
             text: "Schedule a pickup and contribute to a cleaner city — visit junkky.com to book waste collection services.",
         },
-        image: { src: "/assets/HomePage/junky.svg", alt: "Junkky Waste Collection", width: 650 },
+        image: { src: "/assets/Client/junkky.png", alt: "Junkky Waste Collection", width: 650 },
     },
     {
         title: "ONGC – Smart Monitoring App",
@@ -169,7 +168,7 @@ const analyticsData = [
         cta: {
             text: "Optimize well operations with real-time insights — visit ongcsmartapp.com to learn more.",
         },
-        image: { src: "/assets/HomePage/ONGC.svg", alt: "ONGC Smart Monitoring App", width: 650 },
+        image: { src: "/assets/Client/ongc.png", alt: "ONGC Smart Monitoring App", width: 650 },
     },
     {
         title: "The Actor's Truth – Acting Workshops & Training",
@@ -183,7 +182,7 @@ const analyticsData = [
         cta: {
             text: "Enhance your acting skills and join workshops — visit theactorstruth.com to enroll.",
         },
-        image: { src: "/assets/HomePage/TAT.png", alt: "The Actor's Truth Acting Academy", width: 650 },
+        image: { src: "/assets/Client/TAT.png", alt: "The Actor's Truth Acting Academy", width: 650 },
     },
     {
         title: "Haigreve E-Order – Retailer & Manufacturer Platform",
@@ -198,7 +197,7 @@ const analyticsData = [
         cta: {
             text: "Manage your products and stock seamlessly — visit haigreve.com to get started.",
         },
-        image: { src: "/assets/HomePage/haigreve.svg", alt: "Haigreve E-Order App", width: 650 },
+        image: { src: "/assets/Client/haigreve.png", alt: "Haigreve E-Order App", width: 650 },
     },
     {
         title: "Good Good Piggy – Digital Piggy Bank for Kids",
@@ -226,7 +225,7 @@ const analyticsData = [
         cta: {
             text: "Book expert plumbing services today — visit jaguarplumbing.com to schedule an appointment.",
         },
-        image: { src: "/assets/HomePage/Jaguar.svg", alt: "Jaguar Plumbing Services", width: 650 },
+        image: { src: "/assets/Client/jaquar.png", alt: "Jaguar Plumbing Services", width: 650 },
     },
     {
         title: "Best Loans",
@@ -248,7 +247,7 @@ const analyticsData = [
         cta: {
             text: "Compare and apply online – visit bestloans.co.in to find your ideal loan offer.",
         },
-        image: { src: "/assets/HomePage/bestloan.svg", alt: "Best Loans Logo", width: 650 }
+        image: { src: "/assets/Client/bestloan.png", alt: "Best Loans Logo", width: 650 }
     },
     {
         title: "SMC (SMC India / SMC Global)",
@@ -271,7 +270,7 @@ const analyticsData = [
             text: "Explore SMC’s financial services and gold coin offerings — visit smcindiaonline.com.",
         },
         image: {
-            src: "/assets/HomePage/smc.svg",
+            src: "/assets/Client/smc.png",
             alt: "SMC India / SMC Gold Coins",
             width: 650
         }
@@ -280,7 +279,7 @@ const analyticsData = [
         title: "Loan Sarovar",
         path: "https://loansarovar.com/",
         description:
-            "Loan Sarovar is a financial services platform offering a wide range of loan solutions including personal loans, business loans, home loans, and financial advisory services tailored to individual and business needs.",
+            "Financial services platform offering personal, business, and home loans, along with tailored financial advisory solutions for individuals and businesses.",
         stats: [
             {
                 label: "Loan Services",
@@ -297,16 +296,16 @@ const analyticsData = [
             text: "Explore Loan Sarovar’s loan solutions and financial services — visit loansarovar.com.",
         },
         image: {
-            src: "/assets/HomePage/loansarovar.png",
+            src: "/assets/Client/loansarovar.png",
             alt: "Loan Sarovar Financial Services",
-            width: 700
+            width: 650
         }
     },
     {
         title: "Groupify AI",
         path: "https://groupify.ai/",
         description:
-            "Groupify AI is a comprehensive platform for discovering, comparing, and learning AI tools and courses. It offers a curated directory of thousands of AI applications across categories like productivity, text, image, video, and code generation, helping users boost efficiency and innovation.",
+            "AI discovery platform helping users explore, compare, and learn AI tools and courses across productivity, content creation, and automation categories.",
         stats: [
             {
                 label: "AI Tools Listed",
@@ -323,9 +322,9 @@ const analyticsData = [
             text: "Explore top AI tools, courses, and comparisons — visit groupify.ai.",
         },
         image: {
-            src: "/assets/HomePage/groupify.png",
+            src: "/assets/Client/groupify.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
@@ -349,139 +348,140 @@ const analyticsData = [
             text: "Recognized for innovation, creativity, and excellence in delivering impactful digital solutions for leading businesses",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/Coremedia.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
         title: "Remtron – Delivering Smarter Industrial Solutions Across Australia",
-        path: "https://vebsigns.com/about",
+        path: "https://www.remtron.com.au/",
         description:
-            "A trusted Australian industrial solutions provider with 40+ years of experience, delivering automation, instrumentation, compressed air, energy solutions and special machinery to improve process efficiency, reduce waste and energy costs, and support businesses across industrial, commercial and infrastructure environments.",
+            "Australian industrial solutions provider delivering automation, instrumentation, compressed air, energy solutions and machinery to improve efficiency, reduce waste and support diverse industries."
+,
         stats: [
             {
                 label: "Product Categories",
                 value: "5+",
-                description: "Automation, instrumentation, compressed air, energy solutions and special machineryAustralian"
+                description: "Australian automation, energy and machinery solutions"
             },
             {
                 label: "Australian Locations",
                 value: "6+",
-                description: "Branches supporting customers with fast-track product delivery and pre- and post-sales technical support"
+                description: "Branches providing fast delivery and technical support"
             },
         ],
         cta: {
             text: "Discover smarter industrial solutions with Remtron — visit remtron.com.au",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/remtrone.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650,
         }
     },
     {
         title: "Kalash Gallery – Preserving Arabian Elegance Through Craftsmanship",
-        path: "https://vebsigns.com/about",
+        path: "https://kalash.gallery/",
         description:
-            "Kalash Gallery is a UAE-based luxury men's fashion and e-commerce platform specializing in traditional Arab clothing and accessories — combining heritage craftsmanship, premium materials and contemporary shopping experiences to bring authentic Arabian style to customers across the UAE and GCC.",
+            "UAE-based luxury men’s fashion platform offering traditional Arab clothing and accessories, blending heritage craftsmanship, premium materials, and contemporary e-commerce.",
         stats: [
             {
                 label: "Fashion Categories",
                 value: "10+",
-                description: "Traditional collections including Bisht, Kandora, Ghutra, Shemagh, Egal, sandals, Shal, caps, winter wear and more."
+                description: "Traditional Bisht, Kandora, Ghutra, Shemagh and accessories"
             },
             {
                 label: "Years of Heritage",
                 value: "40+",
-                description: "Years of experience in designing, manufacturing and retailing traditional Arab men's clothing and accessories. "
+                description: "Experience in Arab traditional clothing and accessories "
             },
         ],
         cta: {
             text: "Discover timeless Arabian elegance with Kalash Gallery — explore authentic traditional fashion crafted with heritage and style.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/kalash.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
         title: "Profile IT- Empowering Every Student’s Journey",
         path: "https://vebsigns.com/about",
         description:
-            "Profile it is a digital student portfolio platform that turns a student's real-world achievements — academic scores, sports trophies, art certificates, project work, anything with a certificate or a result — into one organized, verified, and growing profile.",
+            "Digital student portfolio platform that organizes and verifies academic, sports, arts, projects, certificates, and achievements into one comprehensive profile.",
         stats: [
             {
                 label: "Growth Tracking Areas",
                 value: "200+",
-                description: "A wide range of academic, co-curricular, extracurricular, skill-based and personal development areas for tracking student growth."
+                description: "Academic and personal development for students"
             },
             {
                 label: "Core Platform Users",
                 value: "3+",
-                description: "Students, parents and schools connected through a unified platform for tracking progress and supporting future goals."
+                description: "Students, parents and schools connected through one platform"
             },
         ],
         cta: {
             text: "Start building a profile beyond academics — discover Profile IT and track every achievement in one place.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/profile it vebsigns.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
         title: "Shae Canada – Transforming Beauty Through AI & Personalization",
-        path: "https://vebsigns.com/about",
+        path: "https://shaecanada.ca/",
         description:
-            "discover Shae Canada is a digital beauty platform focused on personalized skin and hair care, helping people products and beauty solutions tailored to their individual needs while creating smarter opportunities for beauty brands and businesses to connect with their customers.",
+            "Digital beauty platform offering personalized skincare and haircare solutions while helping beauty brands connect with customers through smarter, tailored, and effective opportunities.",
         stats: [
             {
                 label: "Beauty Focus Areas",
                 value: "2+",
-                description: "Personalized skin and hair care experiences designed to support individual beauty needs and product discovery"
+                description: "Personalized beauty care for skin and hair needs"
             },
             {
                 label: "Beauty Business Growth",
                 value: "360°",
-                description: "Digital solutions helping beauty businesses get found, understand their market, become retail ready and connect with customers"
+                description: "Digital solutions helping beauty businesses grow and connect"
             },
         ],
         cta: {
             text: "Discover smarter beauty with Shae — where AI meets personalized skin & hair care.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/shae.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
        {
         title: "Airborne Private Jet – Fly Beyond the Ordinary",
-        path: "https://vebsigns.com/about",
+        path: "https://airborneprivatejet.com/",
         description:
-            "Airborne Private Jet is a premium aviation platform offering private jet, charter flight, air ambulance, air charter and helicopter services — providing customized travel solutions focused on comfort, convenience, safety and seamless journeys across destinations worldwide.",
+            "Premium aviation platform providing private jet, charter, air ambulance, and helicopter services with safe, comfortable, convenient, and seamless travel solutions worldwide.",
         stats: [
             {
                 label: "Global Destinations",
                 value: "2,000+",
-                description: "Worldwide destinations connected through private jet and air ambulance services"
+                description: "Global destinations via private jets and air ambulances"
             },
             {
                 label: "Aviation Services",
                 value: "5+",
-                description: "Private jets, charter flights, air ambulances, air charters and helicopter services tailored to different travel needs"
+                description: "Private jets, air ambulances, charters and helicopter services"
             },
         ],
         cta: {
             text: "Fly beyond the ordinary — visit airborneprivatejet.com to explore premium private aviation worldwide.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/airbrone.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
        {
@@ -493,115 +493,117 @@ const analyticsData = [
             {
                 label: "Global Market Reach",
                 value: "12+",
-                description: "Countries served through international trade and distribution networks"
+                description: "International trade and distribution networks"
             },
             {
                 label: "Retail Network",
                 value: "10,000+",
-                description: "Retailers reached through established global distribution partnerships"
+                description: "Retailers reached through global distribution partnerships"
             },
         ],
         cta: {
             text: "Discover global FMCG opportunities — visit worlddealtraders.com to explore worldwide sourcing, trading and distribution.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/WDt.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
-    {
-        title: "Thanatkorn International – Innovating for Safer Everyday Living",
-        path: "https://www.thanatkorn.com/",
-        description:
-            "Thanatkorn International is a Thai consumer-products company focused on developing innovative, quality and effective household solutions, led by its Ranger brand of mosquito and insect-control products designed with consumer needs, safety and environmental considerations in mind. ",
-        stats: [
-            {
-                label: "Product Innovations",
-                value: "10+",
-                description: "Mosquito and insect-control solutions including low-smoke coils, electric repellents, sprays and insect traps."
-            },
-            {
-                label: "Market Presence",
-                value: "3+",
-                description: "Countries reached through its expanding product distribution across Southeast Asia, including Cambodia, Thailand and Vietnam."
-            },
-        ],
-        cta: {
-            text: "Discover smarter everyday protection — visit thanatkorn.com to explore innovative mosquito and insect-control solutions.",
-        },
-        image: {
-            src: "/assets/HomePage/core.png",
-            alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
-        }
-    },
+    // {
+    //     title: "Thanatkorn International – Innovating for Safer Everyday Living",
+    //     path: "https://www.thanatkorn.com/",
+    //     description:
+    //         "Thanatkorn International is a Thai consumer-products company focused on developing innovative, quality and effective household solutions, led by its Ranger brand of mosquito and insect-control products designed with consumer needs, safety and environmental considerations in mind. ",
+    //     stats: [
+    //         {
+    //             label: "Product Innovations",
+    //             value: "10+",
+    //             description: "Mosquito control with coils, repellents, sprays and traps"
+    //         },
+    //         {
+    //             label: "Market Presence",
+    //             value: "3+",
+    //             description: "Products distributed across Cambodia, Thailand and Vietnam"
+    //         },
+    //     ],
+    //     cta: {
+    //         text: "Discover smarter everyday protection — visit thanatkorn.com to explore innovative mosquito and insect-control solutions.",
+    //     },
+    //     image: {
+    //         src: "/assets/HomePage/core.png",
+    //         alt: "Groupify AI Tools Directory Platform",
+    //         width: 600, height: 250
+    //     }
+    // },
     {
         title: "Abeonaz Travels – Creating Journeys Worth Remembering",
-        path: "https://www.thanatkorn.com/",
+        path: "https://abeonaz.com/",
         description:
             "A travel company dedicated to creating memorable journeys through affordable premium packages, tailor-made itineraries and expert travel guidance — combining quality accommodations, reliable",
         stats: [
             {
                 label: "Travel Experiences",
                 value: "10+",
-                description: "Tailor-made tours and travel experiences designed around different destinations, preferences and budgets"
+                description: "Custom travel experiences for diverse destinations and budgets"
             },
             {
                 label: "Travel Support",
                 value: "24/7",
-                description: "Round-the-clock assistance with expert guidance, seamless booking and dedicated support throughout the journey"
+                description: "Expert assistance, seamless booking and journey support"
             },
         ],
         cta: {
             text: "Explore new destinations and plan your perfect trip with Abeonaz.",
         },
         image: {
-            src: "/assets/HomePage/core.png",
+            src: "/assets/Client/abeonaz travels.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
-        title: "Hoonartek – Transforming Data, Digital & AI for Smarter Decisions",
-        path: "https://www.thanatkorn.com/",
+        title: "Hoonartek – Transforming Data, Digital & AI",
+        path: "https://hoonartek.com/",
         description:
-            "Hoonartek is a global data, digital and AI services company headquartered in Pune, India, helping enterprises build stronger data foundations, improve decision-making and create intelligent, scalable operating models across BFSI, telecommunications, manufacturing, healthcare and technology.",
+            "Global data, digital and AI company helping enterprises turn complex data into smarter decisions through analytics, governance and technology.",
         stats: [
             {
                 label: "Enterprise Go-Lives",
                 value: "250+",
-                description: "Enterprise implementations delivered across data platforms, analytics and industry decision systems since 2010"
+                description: "Enterprise solutions across data, analytics and decision systems"
             },
             {
                 label: "Global Presence",
                 value: "3+",
-                description: "Key markets across India, the US, UK and Europe, with Pune serving as its headquarters"
+                description: "Markets across India, the US, UK and Europe"
             },
         ],
         cta: {
             text: "Transform data into smarter decisions — visit hoonartek.com to explore digital, data and AI solutions.",
         },
         image: {
-            src: "/assets/Client/img.png",
+            src: "/assets/Client/hoonartek.png",
             alt: "Groupify AI Tools Directory Platform",
-            width: 600, height: 250
+            width: 650
         }
     },
     {
         title: "Cochin Shipyard – Powering India’s Maritime Excellence",
-        path: "https://www.thanatkorn.com/",
+        path: "https://cochinshipyard.in/",
         description:
             "Leading Indian shipbuilding and repair company delivering advanced vessels, offshore solutions and maritime services through world-class engineering and technology.",
         stats: [
             {
                 label: "Shipbuilding Capacity",
-                value: "110K_DWT",
+                label1: "DWT",
+                value: "110K ",
                 description: "A comprehensive variety of items covering multiple categories"
             },
             {
                 label: "Ship Repair Capacity",
-                value: "125K_DWT",
+                label1: "DWT",
+                value: "125K ",
                 description: "Repair, upgrade and maintenance solutions for diverse vessels"
             },
         ],
@@ -609,11 +611,116 @@ const analyticsData = [
             text: "Explore India’s maritime excellence — visit cochinshipyard.in to discover advanced shipbuilding and ship-repair capabilities.",
         },
         image: {
-            src: "/assets/Client/img1.png",
+            src: "/assets/Client/cochin shipyard.png",
             alt: "Groupify AI Tools Directory Platform",
-            // width: 600, height: 250
+            width: 650
+        }
+    },
+    {
+        title: "Indian Railways – Intelligent Field Services (IFDs)",
+        path: "https://vebsigns.com/about",
+        description:
+            "Intelligent field-service solution for Indian Railways enabling real-time monitoring, asset management, and streamlined maintenance for improved efficiency, safety, and reliability.",
+        stats: [
+            {
+                label: "Field Operations",
+                value: "24/7",
+                description: "Digital monitoring and field service for faster maintenance"
+            },
+            {
+                label: "Railway Infrastructure",
+                value: "360°",
+                description: "Connected asset and maintenance management for railways"
+            },
+        ],
+        cta: {
+            text: "Discover smarter railway operations — explore intelligent field services for connected monitoring and maintenance.",
+        },
+        image: {
+            src: "/assets/Client/img1sd.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 650
+        }
+    },
+    {
+        title: "ONGC – CBM-RTMS | Real-Time Monitoring System",
+        path: "https://vebsigns.com/about",
+        description:
+            "Enabling smarter CBM operations through real-time industrial monitoring — helping ONGC improve asset visibility, detect issues faster and maintain reliable production operations.",
+        stats: [
+            {
+                label: "Real-Time Monitoring",
+                value: "24/7",
+                description: "Monitor wells, equipment and operational conditions"
+            },
+            {
+                label: "Industrial IoT",
+                value: "360°",
+                description: "Connected monitoring and insights for efficient field operations"
+            },
+        ],
+        cta: {
+            text: "Discover smarter CBM operations — explore real-time monitoring powered by Industrial IoT.",
+        },
+        image: {
+            src: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 650
+        }
+    },
+    {
+        title: "ONGC – RTMS Cambay | Real-Time Oilfield Monitoring",
+        path: "https://vebsigns.com/about/",
+        description:
+            "Real-time monitoring application for ONGC Cambay wells, providing detailed machine health, operational data, fault detection, equipment trip alerts, and performance visibility.",
+        stats: [
+            {
+                label: "Machine Monitoring",
+                value: "24/7",
+                description: "Monitor equipment health, status and faults across Cambay"
+            },
+            {
+                label: "Operational Insights",
+                value: "360°",
+                description: "Centralized monitoring of trips and machine performance"
+            },
+        ],
+        cta: {
+            text: "Discover smarter oilfield monitoring — explore RTMS Cambay for real-time equipment insights and operational visibility.",
+        },
+        image: {
+            src: "/assets/Client/ONGC - (RTMS Cambay).png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 650
         }
     }
+    // ,
+    // {
+    //     title: "ONGC – RTMS Well Monitoring | Rajahmundry",
+    //     path: "https://www.thanatkorn.com/",
+    //     description:
+    //         "RTMS Well Monitoring, developed by iOTAS Solutions, is an IoT-based application for ONGC’s Rajahmundry Asset, enabling real-time visualization and monitoring of well performance, operational parameters and asset health.",
+    //     stats: [
+    //         {
+    //             label: "Well Monitoring",
+    //             value: "24/7",
+    //             description: "Live visibility into critical well and operational parameters"
+    //         },
+    //         {
+    //             label: "Smart Insights",
+    //             value: "24/7",
+    //             description: "Centralized monitoring of trips and machine performance"
+    //         },
+    //     ],
+    //     cta: {
+    //         text: "Discover smarter oilfield monitoring — explore RTMS Cambay for real-time equipment insights and operational visibility.",
+    //     },
+    //     image: {
+    //         src: "/assets/Client/img1sd.png",
+    //         alt: "Groupify AI Tools Directory Platform",
+      
+    //     }
+    // }
 ];
 
 const AnalyticsSlider = () => {
@@ -668,9 +775,11 @@ const AnalyticsSlider = () => {
                                                 <p className="text-white text-sm sm:text-base">
                                                     {stat.label}
                                                 </p>
-                                                <h3 className="text-5xl sm:text-6xl md:text-6xl font-normal text-blue-500 mt-2">
+                                                <h3 className="text-5xl sm:text-6xl md:text-6xl font-normal text-blue-500 mt-2 flex items-center gap-2 whitespace-nowrap">
                                                     <Counter value={stat.value} />
+                                                    <span>{stat.label1}</span>
                                                 </h3>
+                                                
                                                 <p className="text-gray-400 font-semibold text-xs sm:text-sm md:text-base mt-1">
                                                     {stat.description}
                                                 </p>
@@ -709,11 +818,22 @@ const AnalyticsSlider = () => {
                                     transition={{ delay: 1 }}
                                     className="relative flex justify-center"
                                 >
-                                    <img
+                                    {/* <img
                                         src={data.image.src}
                                         alt={data.image.alt}
                                         className={`w-[${data.image.width}px] relative z-10`}
-                                    />
+                                    /> */}
+
+                                        <img
+                                            src={data.image.src}
+                                            alt={data.image.alt}
+                                            style={{
+                                                width: `${data.image.width}px`,
+                                                height: data.image.height ? `${data.image.height}px` : "auto",
+                                            }}
+                                            className="relative z-10"
+                                        />
+
                                 </motion.div>
                             </div>
                         </SwiperSlide>

@@ -233,7 +233,7 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Manishsfg.PNG"
+                src="/assets/HomePage/Shraddha.jpg"
                 alt=""
               />
               <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
@@ -246,7 +246,7 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Harshitasdfg.jpeg"
+                src="/assets/HomePage/Aishwaryaa.jpg"
                 alt=""
               />
               <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
@@ -259,7 +259,7 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
-                src="/assets/HomePage/Amitdg.jpg"
+                src="/assets/HomePage/Shakti.jpeg"
                 alt=""
               />
               <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
