@@ -1,112 +1,12 @@
 export const blogPosts = [
-  // {
-  //   id: 1,
-  //   category: ["Data and AI", "Data Science"],
-  //   title: "Build trustworthy graph neural networks",
-  //   slug: "trustworthy-graph-neural-networks",
-  //   excerpt:
-  //     "Artificial intelligence (AI) is rapidly transforming our world, from recommendations to business decisions...",
-  //   image: "/assets/HomePage/b6.jpg",
-  //   author: "Linethemes",
-  //   date: "November 19, 2024",
-  //   points: [
-  //     "Commitment to exceptional customer experience",
-  //     "Drive for innovation and industry disruption",
-  //   ],
-  //   solutions: "Edgematics optimized the telecom provider's data ecosystem...",
-  //   content: [
-  //     {
-  //       type: "heading",
-  //       content: `
-  //     <h3 class="text-xl font-normal leading-relaxed">
-  //       Artificial intelligence (AI) is rapidly transforming our world, from recommending
-  //       products to diagnosing diseases. Indeed, Graph Neural Networks (GNNs), a type of AI
-  //       that excels at analyzing complex relationships within graph data, can be used for a
-  //       number of applications such as:
-  //     </h3>
-  //   `,
-  //     },
-  //     {
-  //       type: "list",
-  //       content: `
-  //     <ul class="mt-6 space-y-3 text-lg">
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">1.</span>
-  //         <span><strong>Recommending products or content</strong> on social media and e-commerce platforms.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">2.</span>
-  //         <span><strong>Detecting fraud and anomalies</strong> in financial transactions and network activity.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">3.</span>
-  //         <span><strong>Discovering new drugs and materials</strong> in scientific research.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">4.</span>
-  //         <span><strong>Analyzing social networks and interactions</strong> to understand human behavior.</span>
-  //       </li>
-  //     </ul>
-  //   `,
-  //     },
-  //     {
-  //       type: "dropcap",
-  //       content: `
-  //     <p class="mt-8 text-lg leading-relaxed">
-  //       <span class="text-5xl font-normal text-blue-600 align-middle mr-1 inline-block">G</span>
-  //       iven that AI and GNNs are increasingly being used in ways that can have a significant
-  //       social impact and can influence an individual’s life chances, such as in medicine,
-  //       it’s crucial to ensure these systems are trustworthy. In this blog post, we give an
-  //       overview of how the power of GNNs is being harnessed, how they can be implemented, and
-  //       best practices to increase the trustworthiness of GNNs.
-  //     </p>
-  //   `,
-  //     },
-  //     {
-  //       type: "heading",
-  //       content: `<h2 class="mt-10 text-2xl font-bold text-gray-900">What are Graph Neural Networks?</h2>`,
-  //     },
-  //     {
-  //       type: "dropcap",
-  //       content: `
-  //     <p class="mt-8 text-lg leading-relaxed">
-  //       Graphs (or networks) are data structures that are present in different contexts of biology, engineering, physics, and economics that are composed from two fundamental elements: nodes and edges. Here, nodes represent entities, and the edges represent the relationships between those entities. Using this combination of nodes and edges, GNNs can be used to represent multiple types of data, including:
-  //     </p>
-  //   `,
-  //     },
-  //     {
-  //       type: "list",
-  //       content: `
-  //     <ul class="mt-6 space-y-3 text-lg">
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">1.</span>
-  //         <span><strong>Recommending products or content</strong> on social media and e-commerce platforms.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">2.</span>
-  //         <span><strong>Detecting fraud and anomalies</strong> in financial transactions and network activity.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">3.</span>
-  //         <span><strong>Discovering new drugs and materials</strong> in scientific research.</span>
-  //       </li>
-  //       <li class="flex items-start">
-  //         <span class="text-blue-600 font-bold mr-2">4.</span>
-  //         <span><strong>Analyzing social networks and interactions</strong> to understand human behavior.</span>
-  //       </li>
-  //     </ul>
-  //   `,
-  //     },
-  //   ],
-  // },
   {
     id: 1,
-    category: ["HealthTech", "Wellness & AI"],
+    category: ["HealthTech"],
     title: "Smartphone-based pulse diagnosis and personalized wellness",
     slug: "smartphone-pulse-diagnosis-wellness",
     excerpt:
       "AyuRythm fuses Ayurvedic wisdom with AI to deliver pulse-based diagnostics and actionable recommendations—via a simple selfie video.",
-    image: "/assets/HomePage/ayurvedam.png",
+    image: "/assets/Client/ayurythm.png",
     author: "AyuRythm Team",
     date: "October 3, 2025",
     points: [
@@ -161,13 +61,13 @@ export const blogPosts = [
   },
   {
     id: 2,
-    category: ["FinTech", "Lending", "Financial Inclusion"],
+    category: ["FinTech"],
     title:
       "Expanding financial access through digital-first diversified lending",
     slug: "digital-financial-inclusion-iifl",
     excerpt:
       "IIFL Finance has built one of India’s largest diversified loan portfolios, blending technology, branch presence, and core values (Fairness, Integrity, Transparency) to serve retail and corporate clients across 500+ cities.",
-    image: "/assets/HomePage/IIFL.png",
+    image: "/assets/Client/IIFL.png",
     author: "IIFL Finance",
     date: "October 3, 2025",
     points: [
@@ -223,13 +123,13 @@ export const blogPosts = [
   },
   {
     id: 3,
-    category: ["FoodTech", "QSR / F&B", "Franchise & Digital"],
+    category: ["FoodTech"],
     title:
       "Omni-channel expansion for Cheesiano Pizza via digital ordering, franchising & brand extensions",
     slug: "cheesiano-qsr-expansion",
     excerpt:
       "Cheesiano Pizza is expanding from Pune & Hyderabad to become a leading regional QSR brand, combining technology, franchise growth, and menu innovation (pizza, burgers, subs) to scale.",
-    image: "/assets/HomePage/Pizza.png",
+    image: "/assets/Client/Pizza.png",
     author: "Cheesiano Leadership",
     date: "October 3, 2025",
     points: [
@@ -286,13 +186,13 @@ export const blogPosts = [
   },
   {
     id: 4,
-    category: ["Home Decor", "E-commerce", "D2C"],
+    category: ["E-commerce"],
     title:
       "Scaling Swaas: Premium Home Textiles via Digital Commerce & Omni-channel Reach",
     slug: "swaas-d2c-home-textiles",
     excerpt:
       "Swaas is an Indian D2C brand delivering premium bedsheets, quilts, pillows, and home accessories online, combining quality, design, and fast pan-India delivery.",
-    image: "/assets/HomePage/SWAAS.png",
+    image: "/assets/Client/SWAAS.png",
     author: "Swaas Leadership",
     date: "October 3, 2025",
     points: [
@@ -349,13 +249,13 @@ export const blogPosts = [
   },
   {
     id: 5,
-    category: ["Travel & Tourism", "Tour Operator", "D2C Travel"],
+    category: ["Travel & Aviation"],
     title:
       "Abeonaz: Curating affordable premium travel experiences across India & beyond",
     slug: "abeonaz-premium-budget-travel",
     excerpt:
       "Abeonaz is a travel agency and tour operator based in Navi Mumbai, specializing in budget-friendly premium packages covering domestic and international destinations, group tours, honeymoons, and corporate travel.",
-    image: "/assets/HomePage/ABEONAZ.png",
+    image: "/assets/Client/abeonaz travels.png",
     author: "Abeonaz Team",
     date: "October 3, 2025",
     points: [
@@ -410,83 +310,15 @@ export const blogPosts = [
       },
     ],
   },
-
-// ===========================================================================================================================
-  
-// {
-//     id: 6,
-//     category: ["EdTech", "Acting School", "Web & Mobile App"],
-//     title:
-//       "The Actors Truth: Empowering aspiring actors through digital learning & casting access",
-//     slug: "the-actors-truth-acting-edtech-platform",
-//     excerpt:
-//       "The Actors Truth is an acting training and talent development platform offering structured courses, workshops, and casting guidance for aspiring actors. We developed their web application along with iOS and Android mobile apps to streamline learning and engagement.",
-//     image: "/assets/HomePage/TAT1.png",
-//     author: "The Actors Truth Team",
-//     date: "October 10, 2025",
-//     points: [
-//       "Professional acting training & talent grooming platform",
-//       "Offers structured courses, workshops & mentorship programs",
-//       "Digital learning access via Web, iOS & Android apps",
-//       "Community-driven platform for aspiring actors",
-//       "Focused on practical industry exposure & casting insights",
-//     ],
-//     solutions:
-//       "We designed and developed a complete digital ecosystem for The Actors Truth including a scalable web application and native iOS & Android mobile apps. The platform enables students to enroll in courses, access video lessons, track progress, participate in workshops, and stay updated with casting-related insights — all within a seamless and user-friendly interface.",
-//     content: [
-//       {
-//         type: "heading",
-//         content:
-//           "<h3 class='text-xl font-normal leading-relaxed'>Digitizing acting education & talent development</h3>",
-//       },
-//       {
-//         type: "paragraph",
-//         content:
-//           "<p class='mt-4 text-lg leading-relaxed'>The Actors Truth aims to bridge the gap between aspiring actors and the entertainment industry by providing structured training and real-world guidance. To support their growth and digital vision, we built a comprehensive web platform along with iOS and Android mobile applications, making professional acting education accessible anytime, anywhere.</p>",
-//       },
-//       {
-//         type: "heading",
-//         content:
-//           "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
-//       },
-//       {
-//         type: "list",
-//         content:
-//           "<ul class='mt-6 space-y-3 text-lg'><li>Creating a centralized platform for managing courses, workshops, and student enrollments.</li><li>Ensuring seamless video content delivery across web and mobile devices.</li><li>Providing an intuitive user experience for students with varying technical familiarity.</li><li>Enabling scalable architecture to support a growing student base.</li><li>Maintaining consistent performance across iOS and Android platforms.</li></ul>",
-//       },
-//       {
-//         type: "heading",
-//         content:
-//           "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
-//       },
-//       {
-//         type: "paragraph",
-//         content:
-//           "<p class='mt-4 text-lg leading-relaxed'>We developed a responsive web application integrated with secure backend systems for course management, user authentication, and content delivery. Native mobile apps for iOS and Android were built to ensure smooth streaming, real-time updates, and push notifications. The admin panel allows the team to manage content, students, and program updates efficiently, while analytics help track engagement and performance.</p>",
-//       },
-//       {
-//         type: "heading",
-//         content:
-//           "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
-//       },
-//       {
-//         type: "list",
-//         content:
-//           "<ul class='mt-6 space-y-3 text-lg'><li><strong>Digital scalability:</strong> Ability to onboard and manage a growing number of aspiring actors efficiently.</li><li><strong>Multi-platform accessibility:</strong> Students can access courses via web, iOS, and Android devices.</li><li><strong>Improved engagement:</strong> Structured learning modules and notifications keep users actively involved.</li><li><strong>Centralized management:</strong> Admin team can manage courses, users, and updates from a single dashboard.</li><li><strong>Stronger brand positioning:</strong> A professional digital presence enhances credibility in the acting education industry.</li></ul>",
-//       },
-//     ],
-//   },
-
-  // ==========================================================================================================================
-      {
+     {
     id: 6,
-    category: ["EdTech", "Acting School", "Web & Mobile App"],
+    category: ["Wellness & AI"],
     title:
       "The Actors Truth: Learn Acting from Bollywood Mentor Saurav Sachdeva ",
     slug: "learn-acting-from-saurav-sachdeva-the-actors-truth-app",
     excerpt:
       "The Actors Truth, founded by Bollywood actor and acting coach Saurav Sachdeva, is a professional acting academy offering structured training, mentorship, and casting guidance. We developed their scalable web platform along with iOS and Android mobile apps to deliver premium acting education digitally.",
-    image: "/assets/HomePage/TAT.png",
+    image: "/assets/Client/TAT.png",
     author: "The Actors Truth Team",
     date: "October 10, 2025",
     points: [
@@ -544,13 +376,13 @@ export const blogPosts = [
   },
   {
     id: 7,
-    category: ["Sustainability", "Waste Management", "Web & Mobile App"],
+    category: ["WasteTech & Sustainability"],
     title:
       "Junkky: Transforming doorstep scrap collection with intuitive Web & Mobile apps",
     slug: "junkky-sustainable-scrap-collection-platform",
     excerpt:
       "Junkky is a Pune-based waste recycling and scrap management platform that connects users with efficient doorstep pickup and sustainable recycling solutions. We developed their web platform along with native iOS and Android mobile applications to streamline booking, pickup scheduling, and instant payments.",
-    image: "/assets/HomePage/Junkyy1.png",
+    image: "/assets/Client/junkky.png",
     author: "Junkky Team",
     date: "November 15, 2025",
     points: [
@@ -608,13 +440,13 @@ export const blogPosts = [
 
   {
     id: 8,
-    category: ["Oil & Energy", "Industrial IoT", "Mobile App"],
+    category: ["Oil & Gas / EnergyTech"],
     title:
       "ONGC: Mobile-First Well Monitoring & Data Visualisation for Operational Excellence",
     slug: "ongc-well-monitoring-mobile-platform",
     excerpt:
       "ONGC is India’s leading oil & gas exploration and production company. We developed a robust mobile application for real-time well monitoring, operational insights, and data visualisation to support field engineers and decision-makers.",
-    image: "/assets/HomePage/ONGC2.jpg.jpeg",
+    image: "/assets/Client/ongc.png",
     author: "ONGC Digital Team",
     date: "December 5, 2025",
     points: [
@@ -671,7 +503,7 @@ export const blogPosts = [
   },
   {
     id: 9,
-    category: ["Government", "Railways", "IoT & Smart Monitoring"],
+    category: ["RailTech"],
     title:
       "Indian Railways – IFD: Smart IoT-Based Monitoring for Railway Station Infrastructure",
     slug: "indian-railways-ifd-iot-monitoring",
@@ -732,4 +564,888 @@ export const blogPosts = [
       },
     ],
   },
+
+
+
+
+  // remaining data
+  
+  // {
+  //   "id": 10,
+  //   "category": "HealthTech",
+  //   "title": "Shae Canada",
+  //   image: "/assets/Client/shae.png"
+  // },
+  // {
+  //   "id": 13,
+  //   "category": "FinTech",
+  //   "title": "Good Good Piggy",
+  //   image: "/assets/HomePage/Goodpiggy.svg"
+  // },
+{
+  id: 14,
+  category: ["FinTech"],
+  title: "Best Loans: Making Homeownership Accessible Through Digital Lending",
+  slug: "best-loans-making-homeownership-accessible-digital-lending",
+  excerpt:
+    "Best Loans is a customer-focused lending platform designed to simplify home financing through affordable, transparent, and technology-driven loan solutions for Indian homebuyers.",
+
+  image: "/assets/Client/bestloan.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides affordable home loans with competitive interest rates",
+    "Simplifies loan applications through a quick and digital-first process",
+    "Offers personalized guidance and transparent lending solutions",
+    "Combines digital convenience with expert financial assistance",
+    "Helps families achieve homeownership with greater confidence and convenience",
+  ],
+
+  solutions:
+    "Best Loans combines digital technology, expert support, and customer-centric lending to make home financing faster and more accessible, helping families achieve their dream of homeownership with greater confidence and convenience.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Making Homeownership Accessible Through Digital Lending</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Best Loans is a customer-focused lending platform designed to simplify home financing through affordable, transparent, and technology-driven loan solutions for Indian homebuyers. By combining digital convenience with personalized financial guidance, the platform makes the home loan journey easier, faster, and more accessible.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides affordable home loans with competitive interest rates.</li><li>Simplifies applications through a quick and digital-first process.</li><li>Offers personalized guidance and transparent lending solutions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Best Loans combines digital technology, expert support, and customer-centric lending to make home financing faster and more accessible. By simplifying processes and providing personalized support, the platform helps families navigate home financing with greater confidence and convenience.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Simplifying Homeownership Through Digital Lending</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Best Loans combines technology, transparent processes, and personalized financial support to make home loans more affordable, accessible, and convenient for Indian homebuyers. The platform focuses on removing complexity from the lending journey while providing customers with suitable financing options and expert assistance.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Simplifying the traditionally lengthy and complex home loan process.</li><li>Providing affordable financing with competitive interest rates and flexible repayment options.</li><li>Creating transparent loan solutions tailored to individual customer needs.</li><li>Combining digital convenience with expert guidance throughout the lending journey.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Lending Process</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Digital Loan Application:</strong> Customers can submit their home loan requirements through a simplified online process.</li><li><strong>Customer Assessment:</strong> Applicant requirements and financial details are evaluated to identify suitable loan solutions.</li><li><strong>Personalized Lending:</strong> Loan options are tailored according to individual financial needs and repayment capacity.</li><li><strong>Expert Assistance:</strong> Advisors support customers throughout the application and approval journey.</li><li><strong>Transparent Processing:</strong> Clear communication, minimal paperwork, and technology-driven workflows make the process faster and hassle-free.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Affordable Financing:</strong> Provides competitive home loan solutions with flexible repayment options.</li><li><strong>Faster Processing:</strong> Digital workflows reduce paperwork and simplify loan applications.</li><li><strong>Customer Empowerment:</strong> Helps families make informed decisions about home financing.</li><li><strong>Greater Accessibility:</strong> Makes homeownership financing easier for customers across multiple cities.</li><li><strong>Trust & Transparency:</strong> Builds confidence through clear processes, personalized support, and customer-focused service.</li></ul>",
+    },
+  ],
+},
+{
+  id: 15,
+  category: ["FinTech"],
+  title: "SMC: One Transaction, A Lifetime Financial Relationship",
+  slug: "smc-lifetime-financial-relationship",
+  excerpt:
+    "SMC is a diversified financial services company providing integrated investment, trading, advisory, wealth management, and financial solutions across India and international markets.",
+
+  image: "/assets/Client/smc.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers trading and investment solutions across multiple asset classes",
+    "Combines in-house research, technology, and expert financial advisory",
+    "Provides comprehensive financial solutions across diverse investment and asset classes",
+    "Uses digital technology to simplify trading, investment, and financial product access",
+    "Builds long-term client relationships through trust, transparency, and personalized support",
+  ],
+
+  solutions:
+    "SMC combines financial expertise, innovative technology, research, and customer-centric services to provide comprehensive investment solutions, helping individuals, businesses, and investors make informed financial decisions while building lasting relationships.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>One Transaction, A Lifetime Financial Relationship</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>SMC is a diversified financial services company providing integrated investment, trading, advisory, wealth management, and financial solutions across India and international markets. By combining financial expertise, innovative technology, in-house research, and customer-focused services, SMC helps individuals, businesses, and investors make informed financial decisions throughout their financial journey.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers trading and investment solutions across multiple asset classes.</li><li>Combines in-house research, technology, and expert financial advisory.</li><li>Builds long-term relationships through a wide network across India and abroad.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>SMC combines financial expertise, innovative technology, research, and customer-centric services to provide comprehensive investment solutions. This integrated approach helps individuals, businesses, and investors make informed financial decisions while building lasting relationships through trust, expertise, and consistent support.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Bridging Financial Expertise with Technology & Research</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>SMC combines decades of financial expertise with technology, in-house research, and a diverse portfolio of investment services to help clients make informed financial decisions. Its integrated approach brings together market knowledge, digital capabilities, advisory expertise, and customer support to serve a diverse client base across India and international markets.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Providing comprehensive financial solutions across diverse investment and asset classes.</li><li>Delivering reliable research and advisory services in dynamic financial markets.</li><li>Serving a large and diverse client base through a wide national and international network.</li><li>Building long-term client relationships through trust, transparency, and technology.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Market & Research:</strong> In-house research teams provide fundamental and technical insights across financial markets.</li><li><strong>Trading Platform:</strong> Enables clients to access equities, derivatives, commodities, currencies, and other investment products.</li><li><strong>Advisory & Wealth Management:</strong> Provides personalized investment, portfolio, mortgage, and wealth management solutions.</li><li><strong>Digital Financial Services:</strong> Uses technology to simplify online trading, investment, and financial product access.</li><li><strong>Relationship Management:</strong> Combines expert advisory with dedicated customer support to build long-term financial relationships.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Comprehensive Financial Access:</strong> Provides trading, investment, insurance, wealth management, and advisory services under one ecosystem.</li><li><strong>Research-Driven Decisions:</strong> Helps clients make informed investment decisions through professional market research.</li><li><strong>Technology-Enabled Investing:</strong> Makes financial services more accessible through digital platforms and innovative tools.</li><li><strong>Extensive Reach:</strong> Serves millions of clients across hundreds of cities in India and abroad.</li><li><strong>Long-Term Relationships:</strong> Builds lasting client partnerships through trust, integrity, innovation, and personalized financial support.</li></ul>",
+    },
+  ],
+},
+{
+  id: 16,
+  category: ["FinTech"],
+  title: "Loan Sarovar: Making Loans Simple, Fast & Accessible",
+  slug: "loan-sarovar-making-loans-simple-fast-accessible",
+  excerpt:
+    "Loan Sarovar is a digital lending platform that connects borrowers with banks, NBFCs, and financial partners, making it easier to discover and apply for the right loan.",
+
+  image: "/assets/Client/loansarovar.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Helps users find suitable loan options based on their financial needs",
+    "Provides quick eligibility checks and a simple digital application process",
+    "Connects borrowers with trusted banks and NBFCs through one platform",
+    "Uses technology to simplify loan discovery and application",
+    "Makes credit more accessible to individuals, MSMEs, and businesses across India",
+  ],
+
+  solutions:
+    "Loan Sarovar brings lenders and borrowers together on one easy-to-use platform, making loan discovery and application faster, simpler, and more transparent for individuals, MSMEs, and businesses.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Making Loans Simple, Fast & Accessible</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Loan Sarovar is a digital lending platform that connects borrowers with banks, NBFCs, and financial partners, making it easier to discover and apply for the right loan. By using digital technology and a simplified application journey, the platform helps users access relevant lending opportunities with greater convenience and transparency.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Helps users find suitable loan options based on their needs.</li><li>Provides quick eligibility checks and a simple digital application process.</li><li>Connects borrowers with trusted banks and NBFCs through one platform.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Loan Sarovar brings lenders and borrowers together on one easy-to-use platform, making loan discovery and application faster, simpler, and more transparent. The platform supports individuals, MSMEs, and businesses by providing convenient access to multiple lending partners and relevant financial products.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Simplifying Credit Access Through Technology</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Loan Sarovar uses digital technology to connect borrowers with banks, NBFCs, and financial partners, making the loan discovery and application process simple, transparent, and accessible. The platform focuses on reducing complexity while helping users identify lending opportunities that align with their requirements and eligibility.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Simplifying the complex loan discovery and application process.</li><li>Matching borrowers with suitable loan products based on their needs and eligibility.</li><li>Connecting users with multiple banks and NBFCs through one platform.</li><li>Ensuring secure, transparent, and responsible access to financial services.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>User Onboarding:</strong> Users provide basic personal, financial, and loan-related information.</li><li><strong>Eligibility Check:</strong> The platform evaluates user details to identify suitable loan opportunities.</li><li><strong>Loan Matching:</strong> Smart technology matches borrowers with relevant lending partners and products.</li><li><strong>Digital Application:</strong> Users can proceed with loan applications through a simple digital workflow.</li><li><strong>Partner Integration:</strong> Banks and NBFCs receive eligible leads, enabling faster processing and better borrower-lender connections.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Easy Credit Discovery:</strong> Helps users find suitable loan options in one place.</li><li><strong>Faster Process:</strong> Digital workflows reduce paperwork and simplify applications.</li><li><strong>Multiple Lending Partners:</strong> Connects borrowers with a wide network of banks and NBFCs.</li><li><strong>Better Financial Decisions:</strong> Provides users with relevant options based on their requirements.</li><li><strong>Accessible Lending:</strong> Makes credit more convenient for individuals, MSMEs, and businesses across India.</li></ul>",
+    },
+  ],
+},
+{
+  id: 17,
+  category: ["FoodTech"],
+  title: "Jamaica Craft Café: Crafting a Premium Coffee Experience Through Authentic Jamaican Coffee",
+  slug: "jamaica-craft-cafe-authentic-jamaican-coffee",
+  excerpt:
+    "Jamaica Café brings authentic Jamaican coffee, handcrafted brewing, premium ingredients, and Jamaican-inspired hospitality together to create a distinctive café experience for coffee lovers in India.",
+
+  image: "/assets/Client/Jamaica-coffie.png",
+
+  author: "Jamaica Craft Café Team",
+  date: "November 15, 2025",
+
+  points: [
+    "Delivers rich, authentic coffee through premium beans and expert brewing",
+    "Combines traditional coffee craftsmanship with modern roasting techniques and innovation",
+    "Brings Jamaican coffee heritage and culture into India’s evolving café landscape",
+    "Creates a distinctive premium café experience focused on relaxation, comfort, and indulgence",
+    "Builds a recognizable premium brand with a strong Jamaican identity and vision for global expansion",
+  ],
+
+  solutions:
+    "Jamaica Café integrates premium bean sourcing, careful roasting, traditional brewing, and modern café practices to deliver a consistent and authentic coffee experience while supporting scalable expansion across India and global markets.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Crafting a Premium Coffee Experience Through Authentic Jamaican Coffee</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jamaica Café, operated by Jamaica Park Pvt. Ltd., brings handcrafted coffee, premium ingredients, and Jamaican-inspired hospitality together to create a distinctive café experience in India. By combining authentic Jamaican coffee heritage with skilled craftsmanship and modern café practices, the brand delivers a memorable experience for coffee lovers.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Bringing authentic, premium coffee culture to India.</li><li>Combining traditional coffee craftsmanship with modern roasting techniques.</li><li>Creating a distinctive café experience beyond everyday coffee.</li><li>Building a recognizable premium brand with a strong Jamaican identity.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Coffee Experience</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jamaica Café integrates premium bean sourcing, careful roasting, traditional brewing, and modern café practices to deliver a consistent and authentic coffee experience. The approach combines quality ingredients, skilled preparation, and thoughtfully designed spaces to create a premium hospitality environment while supporting scalable expansion across India and global markets.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Premium Coffee Experience:</strong> Offers customers handcrafted coffee with distinctive flavors and aromas.</li><li><strong>Authentic Brand:</strong> Brings Jamaican coffee heritage and culture into India’s evolving café landscape.</li><li><strong>Customer Experience:</strong> Creates spaces designed for relaxation, comfort, and indulgence.</li><li><strong>Growing Café Culture:</strong> Contributes to India’s premium coffee and lifestyle market.</li><li><strong>Long-Term Growth:</strong> Aims to establish Jamaica Café as a symbol of excellence in café culture.</li></ul>",
+    },
+  ],
+},
+{
+  id: 18,
+  category: ["FoodTech"],
+  title: "India Craft Café: Transforming the Café Experience Through Mobile",
+  slug: "india-craft-cafe-transforming-cafe-experience-through-mobile",
+  excerpt:
+    "The Jamaica Park mobile app brings the café experience to customers digitally, making it easier to explore coffee offerings, connect with the brand, and engage with its growing café network.",
+
+  image: "/assets/Client/JamaicaApp.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides convenient mobile access to Jamaica Café and its offerings",
+    "Strengthens customer engagement through a digital-first experience",
+    "Extends the premium café experience into the digital space",
+    "Creates a scalable mobile platform for Jamaica Park’s growing café network",
+    "Supports Jamaica Park’s expansion across India and global markets",
+  ],
+
+  solutions:
+    "The Jamaica Park mobile app extends the brand’s premium café experience into the digital space by combining convenient access, customer engagement, and scalable digital capabilities to support the brand’s growing café network across India and global markets.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Transforming the Café Experience Through Mobile</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The Jamaica Park mobile app brings the café experience to customers digitally, making it easier to explore coffee offerings, connect with the brand, and engage with its growing café network. The digital-first experience provides greater convenience while helping the brand build stronger and more meaningful customer relationships.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides convenient mobile access to Jamaica Café and its offerings.</li><li>Strengthens customer engagement through a digital-first experience.</li><li>Extends the premium café experience into the digital space.</li><li>Creates a scalable platform for Jamaica Park’s growing café network.</li><li>Supports Jamaica Park’s expansion across India and global markets.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The mobile app extends Jamaica Park’s premium café experience into the digital space, improving customer convenience, strengthening brand engagement, and creating a scalable platform for the brand’s growing network. By bringing café services and experiences closer to customers through mobile technology, the platform supports both customer satisfaction and long-term business expansion.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Crafting a Premium Coffee Experience Through Authentic Jamaican Coffee</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jamaica Café, operated by Jamaica Park Pvt. Ltd., brings handcrafted coffee, premium ingredients, and Jamaican-inspired hospitality together to create a distinctive café experience in India. The brand combines authentic Jamaican coffee heritage with skilled craftsmanship and modern café practices to deliver a memorable experience for coffee lovers.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Bringing authentic, premium coffee culture to India.</li><li>Combining traditional craftsmanship with modern roasting techniques.</li><li>Creating a distinctive café experience beyond everyday coffee.</li><li>Building a recognizable premium brand with a strong Jamaican identity.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Coffee Experience</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jamaica Café integrates premium bean sourcing, in-house roasting, traditional brewing, and modern café practices to deliver a consistent and authentic coffee experience. From carefully selecting beans to crafting beverages and creating an inviting café environment, the workflow focuses on quality, flavour, customer satisfaction, and scalable expansion.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Premium Coffee Experience:</strong> Offers customers handcrafted coffee with distinctive flavors and aromas.</li><li><strong>Authentic Brand:</strong> Brings Jamaican coffee heritage and culture into India’s evolving café landscape.</li><li><strong>Customer Experience:</strong> Creates spaces designed for relaxation, comfort, and indulgence.</li><li><strong>Growing Café Culture:</strong> Contributes to India’s premium coffee and lifestyle market.</li><li><strong>Long-Term Growth:</strong> Aims to establish Jamaica Café as a symbol of excellence in café culture.</li></ul>",
+    },
+  ],
+},
+  // {
+  //   "id": 19,
+  //   "category": "FoodTech",
+  //   "title": "Jamaica Craft Café POS",
+  //   image: "/assets/HomePage/Jamaica.svg"
+  // },
+  // {
+  //   "id": 20,
+  //   "category": "E-commerce",
+  //   "title": "Thanatkorn",
+  //   image: "/assets/Client/thanatkorn.png"
+  // },
+{
+  id: 21,
+  category: ["E-commerce"],
+  title: "Haigreve E-Order: Connecting Businesses Through a Unified B2B Commerce Platform",
+  slug: "haigreve-e-order-unified-b2b-commerce-platform",
+  excerpt:
+    "Haigreve is a multi-role business app that connects manufacturers, distributors, and retailers, enabling seamless product transactions and efficient inventory management.",
+
+  image: "/assets/Client/haigreve.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Enables manufacturers to sell products directly to distributors",
+    "Connects distributors with retailers and supports seamless product purchases",
+    "Helps businesses manage products and stock through one unified platform",
+    "Simplifies B2B buying and selling across multiple business levels",
+    "Creates a scalable digital foundation for streamlined commerce and distribution",
+  ],
+
+  solutions:
+    "Haigreve simplifies the B2B supply chain by bringing manufacturers, distributors, and retailers onto a single digital platform, improving product flow, inventory visibility, transaction efficiency, and overall business operations.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Connecting Businesses Through a Unified B2B Commerce Platform</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Haigreve is a multi-role business application that connects manufacturers, distributors, and retailers within a unified digital ecosystem. The platform enables seamless product transactions, purchasing, selling, and inventory management while simplifying the movement of products across different levels of the B2B supply chain.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Enables manufacturers to sell products to distributors.</li><li>Connects distributors with retailers and supports product purchases.</li><li>Helps businesses manage products and stock through one platform.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Haigreve simplifies the B2B supply chain by bringing manufacturers, distributors, and retailers onto a single digital platform. By improving product flow, inventory visibility, and transaction management, the platform helps businesses operate more efficiently while reducing the complexity of day-to-day product and supply management.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Bridging Manufacturers, Distributors & Retailers Through Digital Commerce</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Haigreve empowers businesses to manage their complete product supply chain through a single platform. Users can operate as manufacturers, distributors, or retailers based on their business requirements, enabling seamless product selling, purchasing, and inventory management across the supply chain.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Connecting manufacturers, distributors, and retailers within one digital ecosystem.</li><li>Simplifying product buying and selling across multiple business levels.</li><li>Providing efficient stock and inventory management for users.</li><li>Creating a scalable platform for streamlined B2B transactions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Features</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>User Role Management:</strong> Users can operate as manufacturers, distributors, or retailers based on their business requirements.</li><li><strong>Product Management:</strong> Manufacturers can add and sell products to distributors, while distributors can supply retailers.</li><li><strong>Purchase & Sales Flow:</strong> Enables businesses to purchase products from manufacturers or distributors and resell them within the supply chain.</li><li><strong>Inventory Management:</strong> Tracks products and stock to help businesses maintain better inventory control.</li><li><strong>Unified Platform:</strong> Brings the complete B2B supply chain into one convenient digital application.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Connected Supply Chain:</strong> Links manufacturers, distributors, and retailers on one platform.</li><li><strong>Simplified Transactions:</strong> Makes buying and selling products easier across business levels.</li><li><strong>Better Inventory Control:</strong> Helps users efficiently manage and monitor their stock.</li><li><strong>Business Efficiency:</strong> Reduces complexity in day-to-day product and supply management.</li><li><strong>Scalable Commerce:</strong> Provides a digital foundation for businesses to grow and manage their distribution network.</li></ul>",
+    },
+  ],
+},
+  // {
+  //   "id": 22,
+  //   "category": "E-commerce",
+  //   "title": "WDT",
+  //   image: "/assets/Client/WDt.png"
+  // },
+  // {
+  //   "id": 23,
+  //   "category": "E-commerce",
+  //   "title": "Kalash Gallery",
+  //   image: "/assets/Client/kalash.png"
+  // },
+  // {
+  //   "id": 24,
+  //   "category": "AI, Data & Digital Solutions",
+  //   "title": "Groupify AI",
+  //   image: "/assets/Client/groupify.png"
+  // },
+  // {
+  //   "id": 25,
+  //   "category": "AI, Data & Digital Solutions",
+  //   "title": "Hoonartek",
+  //   image: "/assets/Client/hoonartek.png"
+  // },
+  // {
+  //   "id": 26,
+  //   "category": "AI, Data & Digital Solutions",
+  //   "title": "CORE Media",
+  //   image: "/assets/Client/Coremedia.png"
+  // },
+  // {
+  //   "id": 27,
+  //   "category": "Industrial & Manufacturing",
+  //   "title": "Remtron",
+  //   image: "/assets/Client/remtrone.png"
+  // },
+  // {
+  //   "id": 28,
+  //   "category": "Industrial & Manufacturing",
+  //   "title": "Cochin Shipyard",
+  //   image: "/assets/Client/cochin shipyard.png"
+  // },
+  // {
+  //   "id": 29,
+  //   "category": "Oil & Gas / EnergyTech",
+  //   "title": "ONGC Smart Monitoring",
+  //   image: "/assets/Client/shae.png"
+  // },
+  // {
+  //   "id": 30,
+  //   "category": "Oil & Gas / EnergyTech",
+  //   "title": "ONGC CBM-RTMS",
+  //   image: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png"
+  // },
+  // {
+  //   "id": 31,
+  //   "category": "Oil & Gas / EnergyTech",
+  //   "title": "ONGC RTMS Cambay",
+  //   image: "/assets/Client/ONGC - (RTMS Cambay).png"
+  // },
+  // // {
+  // //   "id": 32,
+  // //   "category": "Oil & Gas / EnergyTech",
+  // //   "title": "ONGC RTMS-Well Monitoring",
+  // //   image: "/assets/Client/shae.png"
+  // // },
+  // {
+  //   "id": 32,
+  //   "category": "Travel & Aviation",
+  //   "title": "Airborne Private Jet",
+  //   image: "/assets/Client/airbrone.png"
+  // },
+ {
+  id: 33,
+  category: ["EducationTech"],
+  title: "CricMaths: Turning Cricket Passion into Engaging Mathematics Learning",
+  slug: "cricmaths-cricket-based-mathematics-learning",
+  excerpt:
+    "CricMaths is an innovative educational platform blending India’s passion for cricket with mathematics to create interactive, enjoyable, and accessible learning experiences for children.",
+
+  image: "/assets/Client/CricMaths.png",
+
+  author: "CricMaths Team",
+  date: "November 15, 2025",
+
+  points: [
+    "Makes mathematics less intimidating and more enjoyable by connecting learning with children’s passion for cricket",
+    "Bridges the gap between traditional mathematics education and interactive, experience-driven learning",
+    "Creates innovative educational experiences accessible to children across India, including underserved communities",
+    "Builds a thriving learning community that encourages children to develop mathematical thinking through cricket",
+    "Supports India’s education goals by using technology and popular culture to make learning more engaging",
+  ],
+
+  solutions:
+    "CricMaths combines cricket scenarios, interactive maths challenges, age-appropriate problems, and community-driven learning to transform traditional mathematics education into an engaging experience that encourages curiosity, confidence, participation, and practical mathematical thinking.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Turning Cricket Passion into Engaging Mathematics Learning</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CricMaths is an innovative educational platform blending India’s passion for cricket with mathematics to create interactive, enjoyable, and accessible learning experiences for children. By connecting mathematical concepts with familiar cricket scenarios, the platform transforms traditional learning into an experience that feels relevant, exciting, and easier to understand.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Making mathematics less intimidating and more enjoyable by connecting learning with children’s passion for cricket.</li><li>Bridging the gap between traditional mathematics education and interactive, experience-driven learning.</li><li>Creating innovative educational experiences accessible to children across India, including underserved communities.</li><li>Building a thriving learning community that encourages children to develop mathematical thinking through cricket.</li><li>Supporting India’s education goals by using technology and popular culture to make learning more engaging.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Learning Experience</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CricMaths combines cricket-based scenarios with interactive mathematical challenges to create a unique learning experience. The platform turns familiar elements such as cricket scores, matches, and gameplay into mathematical activities while delivering age-appropriate challenges that encourage children to solve, learn, and improve through play.</p>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Cricket Integration:</strong> Connects cricket scenarios with interactive mathematics challenges.</li><li><strong>Interactive Learning:</strong> Converts scores, matches, and gameplay into engaging mathematical activities.</li><li><strong>Challenge Engine:</strong> Delivers engaging, age-appropriate mathematics problems.</li><li><strong>Learning Experience:</strong> Encourages children to solve, learn, and improve through play.</li><li><strong>Community Platform:</strong> Builds an engaging learning community around cricket and mathematics.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Enjoyable Mathematics:</strong> Makes maths more exciting, approachable, and less intimidating.</li><li><strong>Higher Engagement:</strong> Encourages children to participate through cricket-based challenges and activities.</li><li><strong>Practical Learning:</strong> Connects mathematical concepts with real-world cricket situations.</li><li><strong>Accessible Education:</strong> Aims to bring innovative and engaging learning opportunities to children across India.</li><li><strong>Thriving Community:</strong> Inspires curiosity, confidence, mathematical thinking, and a positive attitude toward learning.</li></ul>",
+    },
+  ],
+},
+  // {
+  //   "id": 34,
+  //   "category": "EducationTech",
+  //   "title": "Profile IT",
+  //   image: "/assets/Client/profile it vebsigns.png"
+  // },
+{
+  id: 35,
+  category: ["Industrial & Manufacturing"],
+  title: "Jaquar (JAQUAR): Redefining Bathroom & Lighting Solutions Through Innovation",
+  slug: "jaquar-redefining-bathroom-lighting-solutions",
+  excerpt:
+    "Jaquar Group delivers complete bathroom and lighting solutions by combining innovative technology, precision engineering, premium design, and world-class manufacturing across global markets.",
+
+  image: "/assets/Client/jaquar.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers luxury, premium, and value products through Artize, Jaquar, and Essco",
+    "Delivers high-quality bathroom and lighting solutions across 55+ countries",
+    "Drives sustainable manufacturing and continuous product innovation",
+    "Combines precision engineering, premium design, and advanced technology",
+    "Creates customer-focused experiences through global distribution and dedicated centres",
+  ],
+
+  solutions:
+    "Jaquar Group combines advanced manufacturing, innovative product design, strong global distribution, and sustainable practices to deliver complete bathroom and lighting solutions while creating long-term value for customers worldwide.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Redefining Bathroom & Lighting Solutions Through Innovation</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jaquar Group delivers complete bathroom and lighting solutions by combining innovative technology, precision engineering, premium design, and world-class manufacturing across global markets. Through its diverse portfolio and commitment to quality, the group serves customers across multiple market segments while continuously advancing product and design excellence.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers luxury, premium, and value products through Artize, Jaquar, and Essco.</li><li>Delivers high-quality bathroom and lighting solutions across 55+ countries.</li><li>Drives sustainable manufacturing, product innovation, and customer-focused experiences.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jaquar Group combines advanced manufacturing, innovative product design, strong global distribution, and sustainable practices to deliver complete bathroom and lighting solutions while creating long-term value for customers worldwide. Its integrated approach enables the group to maintain product quality, strengthen market reach, and respond to evolving customer needs.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Bridging Innovation, Design & Sustainable Manufacturing</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Jaquar Group combines advanced technology, precision manufacturing, premium design, and sustainable practices to deliver complete bathroom and lighting solutions across global markets. The organization focuses on maintaining consistent quality, expanding its global presence, and integrating responsible practices throughout its manufacturing and operational processes.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Delivering consistent quality across luxury, premium, and value segments.</li><li>Managing large-scale manufacturing and global distribution across 55+ countries.</li><li>Driving continuous product innovation while maintaining design excellence.</li><li>Integrating sustainable practices into manufacturing and operations.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Manufacturing Excellence</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Product Innovation:</strong> Develops advanced bathroom and lighting products using modern technologies and design expertise.</li><li><strong>Manufacturing:</strong> Operates state-of-the-art manufacturing facilities across India and South Korea.</li><li><strong>Quality Management:</strong> Maintains high standards through advanced processes and global certifications.</li><li><strong>Global Distribution:</strong> Connects manufacturing capabilities with showrooms, orientation centres, and international markets.</li><li><strong>Sustainable Operations:</strong> Integrates solar power, water recycling, zero-liquid discharge, and water-saving products across operations.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Global Reach:</strong> Serves customers across 55+ countries with complete bathroom and lighting solutions.</li><li><strong>Product Excellence:</strong> Delivers high-quality, innovative, and design-focused products.</li><li><strong>Sustainability:</strong> Reduces environmental impact through responsible manufacturing and resource conservation.</li><li><strong>Customer Experience:</strong> Provides dedicated centres, showrooms, and best-in-class customer service.</li><li><strong>Market Leadership:</strong> Continues to strengthen its position as a leading global bathroom and lighting brand.</li></ul>",
+    },
+  ],
+},
+  // // {
+  // //   "id": 36,
+  // //   "category": "AgriTech",
+  // //   "title": "Gcrop",
+  // //   image: "/assets/Client/shae.png"
+  // // },
+  // // {
+  // //   "id": 37,
+  // //   "category": "Logistics & Maritime",
+  // //   "title": "Mormugao Port Authority, Goa",
+  // //   image: "/assets/Client/shae.png"
+  // // }
+
 ];

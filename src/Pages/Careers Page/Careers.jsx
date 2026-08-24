@@ -1246,14 +1246,14 @@ export default function Careers() {
                   SUBMIT BUTTON
                   FULL WIDTH
               ================================================= */}
-              <div className="md:col-span-2 pt-2">
-                <button
-                  type="submit"
-                  className="w-full h-12 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 transition text-white font-semibold shadow-lg"
-                >
-                  Submit Application
-                </button>
-              </div>
+              <div className="md:col-span-2 pt-2 flex justify-center">
+  <button
+    type="submit"
+    className="w-40 h-12 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 transition text-white font-semibold shadow-lg"
+  >
+    Submit Application
+  </button>
+</div>
             </div>
           </form>
         </div>

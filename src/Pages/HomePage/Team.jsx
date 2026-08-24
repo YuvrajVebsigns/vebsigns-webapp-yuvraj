@@ -166,6 +166,19 @@ const Team = () => {
             <div>
               <img
                 className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
+                src="/assets/HomePage/Shubham.png"
+                alt=""
+              />
+              <p className="mt-5 text-lg font-bold text-gray-900 sm:text-xl sm:mt-8 font-pj">
+                Shubham Sangale
+              </p>
+              <p className="mt-2 text-base font-normal text-gray-600 font-pj">
+                Mobile App Developer
+              </p>
+            </div>
+            <div>
+              <img
+                className="object-cover w-32 h-32 mx-auto rounded-full lg:w-44 lg:h-44 "
                 src="/assets/HomePage/Abhishek1.png"
                 alt=""
               />
@@ -240,7 +253,7 @@ const Team = () => {
                 Shraddha Mane 
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Developer
+                Embedded Engineer
               </p>
             </div>
             <div>
@@ -253,7 +266,7 @@ const Team = () => {
                 Aishwarya Shinde
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Developer
+                Accountant
               </p>
             </div>
             <div>
@@ -266,7 +279,7 @@ const Team = () => {
                 Shakti Singh
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                 Developer
+                 Assembly Head
               </p>
             </div>
           </div>

@@ -8,6 +8,7 @@ import SEO from "../../Components/SEO";
 export default function UseCase() {
   const images = [
     "/assets/HomePage/iiflFinance.svg",
+     "/assets/HomePage/logo.webp",
     "/assets/HomePage/ALogo.svg",
     "/assets/HomePage/cricmath.svg",
     "/assets/HomePage/ONGCLogo.svg",

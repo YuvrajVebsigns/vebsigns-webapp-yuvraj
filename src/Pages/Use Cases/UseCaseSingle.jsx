@@ -1,10 +1,17 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion, useViewportScroll, useTransform } from "framer-motion";
 import { useParams } from "react-router-dom";
 import { blogPosts } from "./useCasePost"; // Import posts or use centralized store
 import Footer from "../../Components/Footer";
 import Header from "../../Components/Header";
-import { FaFacebookF, FaXTwitter, FaLinkedinIn, FaLink } from "react-icons/fa6";
+import {
+    FaFacebookF,
+    FaXTwitter,
+    FaLinkedinIn,
+    FaInstagram,
+    FaYoutube,
+    FaLink,
+} from "react-icons/fa6";
 import RelatedPost from "./RelatedPost";
 import SEO from "../../Components/SEO";
 
@@ -13,12 +20,40 @@ import SEO from "../../Components/SEO";
 const UseCaseSingle = () => {
     const { slug } = useParams();
     const post = blogPosts.find((p) => p.slug === slug);
-    const socials = [
-        { icon: <FaFacebookF />, color: "bg-blue-600" },
-        { icon: <FaXTwitter />, color: "bg-black" },
-        { icon: <FaLinkedinIn />, color: "bg-blue-700" },
-        { icon: <FaLink />, color: "bg-gray-500" },
-    ];
+    const [copied, setCopied] = useState(false);
+
+const socials = [
+    {
+        icon: <FaFacebookF />,
+        color: "bg-blue-600",
+        link: "https://www.facebook.com/VebsignsTechnologies/",
+    },
+    {
+        icon: <FaXTwitter />,
+        color: "bg-black",
+        link: "https://x.com/vebsigns",
+    },
+    {
+        icon: <FaLinkedinIn />,
+        color: "bg-blue-700",
+        link: "https://www.linkedin.com/company/vebsigns/",
+    },
+    {
+        icon: <FaInstagram />,
+        color: "bg-pink-600",
+        link: "https://www.instagram.com/vebsigns/",
+    },
+    {
+        icon: <FaYoutube />,
+        color: "bg-red-600",
+        link: "https://www.youtube.com/channel/UC1vWQgIJIrHZcrjKL-eTsiQ",
+    },
+    {
+        icon: <FaLink />,
+        color: "bg-gray-500",
+        copy: true,
+    },
+];
     const { scrollY } = useViewportScroll();
     const y = useTransform(scrollY, [0, 300], [0, 300]); // adjust scroll range
     const renderContentBlock = (block, index) => {
@@ -171,23 +206,92 @@ const UseCaseSingle = () => {
             </section>
             <section className="max-w-6xl mx-auto px-6 py-16 flex gap-12">
                 {/* Sidebar Socials */}
-                <motion.div
-                    className="hidden md:flex flex-col gap-5"
-                    style={{ y }}
+                {/* Sidebar Socials */}
+<motion.div
+    className="hidden md:flex flex-col gap-5"
+    style={{ y }}
+>
+    {socials.map((item, index) =>
+        item.copy ? (
+            <div key={index} className="relative">
+                <motion.button
+                    type="button"
+                    onClick={async () => {
+                        try {
+                            await navigator.clipboard.writeText(
+                                window.location.href
+                            );
+
+                            setCopied(true);
+
+                            setTimeout(() => {
+                                setCopied(false);
+                            }, 1500);
+                        } catch (error) {
+                            console.error(
+                                "Failed to copy link:",
+                                error
+                            );
+                        }
+                    }}
+                    aria-label="Copy use case link"
+                    className={`w-12 h-12 flex items-center justify-center rounded-full text-white ${item.color}`}
+                    whileHover={{
+                        scale: 1.2,
+                        rotate: 10,
+                    }}
+                    whileTap={{
+                        scale: 0.9,
+                    }}
+                    transition={{
+                        type: "spring",
+                        stiffness: 300,
+                    }}
                 >
-                    {socials.map((item, index) => (
-                        <motion.a
-                            key={index}
-                            href="#"
-                            className={`w-12 h-12 flex items-center justify-center rounded-full text-white ${item.color}`}
-                            whileHover={{ scale: 1.2, rotate: 10 }}
-                            whileTap={{ scale: 0.9 }}
-                            transition={{ type: "spring", stiffness: 300 }}
-                        >
-                            {item.icon}
-                        </motion.a>
-                    ))}
-                </motion.div>
+                    {item.icon}
+                </motion.button>
+
+                {copied && (
+                    <span className="absolute left-14 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-gray-800 px-2 py-1 text-xs text-white shadow-md">
+                        Copied!
+                    </span>
+                )}
+            </div>
+        ) : (
+            <motion.a
+                key={index}
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit Vebsigns on ${
+                    index === 0
+                        ? "Facebook"
+                        : index === 1
+                        ? "X"
+                        : index === 2
+                        ? "LinkedIn"
+                        : index === 3
+                        ? "Instagram"
+                        : "YouTube"
+                }`}
+                className={`w-12 h-12 flex items-center justify-center rounded-full text-white ${item.color}`}
+                whileHover={{
+                    scale: 1.2,
+                    rotate: 10,
+                }}
+                whileTap={{
+                    scale: 0.9,
+                }}
+                transition={{
+                    type: "spring",
+                    stiffness: 300,
+                }}
+            >
+                {item.icon}
+            </motion.a>
+        )
+    )}
+</motion.div>
 
                 {/* Blog Content */}
                 <div className="blog-content max-w-4xl mx-auto px-6 py-10 text-gray-800 space-y-6">

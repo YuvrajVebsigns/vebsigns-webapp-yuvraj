@@ -42,7 +42,7 @@ export const developerTabs = [
         title: "Client-Centric Approach",
         description:
           "We prioritize our clients' needs and ensure transparency throughout the project.",
-        image: "/assets/hire dev/.svg",
+        image: "/assets/hire dev/client-user centri.svg",
       },
       {
         title: "Post-Launch Support",

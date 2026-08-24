@@ -11,7 +11,21 @@ function classNames(...classes) {
 }
 
 const UseCaseGrid = () => {
-const categories = ["Show All", "HealthTech", "Wellness & AI", "FinTech", "FoodTech", "E-commerce"];
+const categories = [
+    "Show All",
+    "HealthTech",
+    "Wellness & AI",
+    "FinTech",
+    "FoodTech",
+    "E-commerce",
+    "AI, Data & Digital Solutions",
+    "Industrial & Manufacturing",
+    "Oil & Gas / EnergyTech",
+    "Travel & Aviation",
+    "RailTech",
+    "WasteTech & Sustainability",
+    "EducationTech",
+];
 
   const filteredPosts = (category) => {
     if (category === "Show All") return blogPosts;

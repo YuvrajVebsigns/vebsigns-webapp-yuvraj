@@ -184,16 +184,16 @@ const ContactSection = () => {
           backgroundImage: "url('/assets/HomePage/bg1.png')",
           opacity: 10,
         }}
-        className="bg-[#0B0225] py-12 sm:py-16 md:py-20 px-4 sm:px-6 mt-24"
+        className="bg-[#0B0225] py-10 sm:py-13 md:py-16 px-4 sm:px-6 mt-12"
       >
         {/* Heading */}
         <div className="max-w-6xl mx-auto text-center mb-8 sm:mb-12">
           <p className="text-[#6FE4FC] text-lg sm:text-xl md:text-2xl uppercase font-normal tracking-wide">
             Contact Us
           </p>
-          <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-white mt-2 uppercase leading-snug sm:leading-tight">
-            Kickstart Your Digital <br /> Journey Today.
-          </h2>
+          <h2 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold text-white mt-2 uppercase leading-snug sm:leading-tight">
+    Kickstart Your Digital Journey Today.
+</h2>
         </div>
 
         {/* Card Container */}
