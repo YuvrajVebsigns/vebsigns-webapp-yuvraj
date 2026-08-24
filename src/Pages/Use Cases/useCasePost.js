@@ -438,69 +438,71 @@ export const blogPosts = [
     ],
   },
 
-  {
-    id: 8,
-    category: ["Oil & Gas / EnergyTech"],
-    title:
-      "ONGC: Mobile-First Well Monitoring & Data Visualisation for Operational Excellence",
-    slug: "ongc-well-monitoring-mobile-platform",
-    excerpt:
-      "ONGC is India’s leading oil & gas exploration and production company. We developed a robust mobile application for real-time well monitoring, operational insights, and data visualisation to support field engineers and decision-makers.",
-    image: "/assets/Client/ongc.png",
-    author: "ONGC Digital Team",
-    date: "December 5, 2025",
-    points: [
-      "Digital mobility solution for well monitoring & operations",
-      "Supports real-time data access across remote locations",
-      "Easy insights for field engineers, supervisors & analysts",
-      "Mobile UI designed for reliability under field conditions",
-      "Integration with industrial sensors and backend datasets",
-    ],
-    solutions:
-      "We designed and developed a native mobile application for ONGC to provide field engineers and stakeholders with real-time access to well performance data, alerts, analytics, and documentation. The app integrates with IoT sensors, backend systems, and reporting tools to enable instant monitoring and faster decision-making across remote wells and operational units.",
-    content: [
-      {
-        type: "heading",
-        content:
-          "<h3 class='text-xl font-normal leading-relaxed'>Mobilising well monitoring & field operations</h3>",
-      },
-      {
-        type: "paragraph",
-        content:
-          "<p class='mt-4 text-lg leading-relaxed'>ONGC’s operations span across remote and geographically dispersed oil & gas fields. To improve responsiveness, reduce downtime, and empower field teams with up-to-date information, we developed a mobile application that delivers well status, sensor feeds, alerts, and historical trends directly to engineers’ devices. The solution emphasises clarity, performance, and usability in challenging connectivity conditions.</p>",
-      },
-      {
-        type: "heading",
-        content:
-          "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
-      },
-      {
-        type: "list",
-        content:
-          "<ul class='mt-6 space-y-3 text-lg'><li>Providing reliable access to well performance metrics in real time from remote field locations.</li><li>Designing an app interface that is intuitive for field engineers and supervisors alike.</li><li>Ensuring secure connectivity with backend servers and IoT sensor networks.</li><li>Handling intermittent network connectivity at remote sites with offline caching.</li><li>Delivering actionable insights through visualisation and alert systems for quicker response.</li></ul>",
-      },
-      {
-        type: "heading",
-        content:
-          "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
-      },
-      {
-        type: "paragraph",
-        content:
-          "<p class='mt-4 text-lg leading-relaxed'>The mobile platform was developed with a secure API layer connecting to ONGC’s backend data sources and sensor networks. It provides real-time dashboards, alerts, trend graphs, and well reports through an intuitive UX designed for field use. Offline caching ensures that critical information is available even with low connectivity, while sync mechanisms update data whenever network access is restored. Role-based access ensures appropriate data visibility for engineers, supervisors, and analysts.</p>",
-      },
-      {
-        type: "heading",
-        content:
-          "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
-      },
-      {
-        type: "list",
-        content:
-          "<ul class='mt-6 space-y-3 text-lg'><li><strong>Real-Time visibility:</strong> Field personnel can access live well metrics anytime, improving decision-making.</li><li><strong>Operational responsiveness:</strong> Alerts and insights help detect anomalies and reduce downtime.</li><li><strong>Mobile-first experience:</strong> Custom UI designed for rugged field use and varying network conditions.</li><li><strong>Data-Driven decisions:</strong> Visual trend analysis and reports support supervisors and analysts.</li><li><strong>Offline support:</strong> Cached data ensures continuity even in low-connectivity zones.</li></ul>",
-      },
-    ],
-  },
+  // {
+  //   id: 8,
+  //   category: ["Oil & Gas / EnergyTech"],
+  //   title:
+  //     "ONGC: Mobile-First Well Monitoring & Data Visualisation for Operational Excellence",
+  //   slug: "ongc-well-monitoring-mobile-platform",
+  //   excerpt:
+  //     "ONGC is India’s leading oil & gas exploration and production company. We developed a robust mobile application for real-time well monitoring, operational insights, and data visualisation to support field engineers and decision-makers.",
+  //   image: "/assets/Client/ongc.png",
+  //   author: "ONGC Digital Team",
+  //   date: "December 5, 2025",
+  //   points: [
+  //     "Digital mobility solution for well monitoring & operations",
+  //     "Supports real-time data access across remote locations",
+  //     "Easy insights for field engineers, supervisors & analysts",
+  //     "Mobile UI designed for reliability under field conditions",
+  //     "Integration with industrial sensors and backend datasets",
+  //   ],
+  //   solutions:
+  //     "We designed and developed a native mobile application for ONGC to provide field engineers and stakeholders with real-time access to well performance data, alerts, analytics, and documentation. The app integrates with IoT sensors, backend systems, and reporting tools to enable instant monitoring and faster decision-making across remote wells and operational units.",
+  //   content: [
+  //     {
+  //       type: "heading",
+  //       content:
+  //         "<h3 class='text-xl font-normal leading-relaxed'>Mobilising well monitoring & field operations</h3>",
+  //     },
+  //     {
+  //       type: "paragraph",
+  //       content:
+  //         "<p class='mt-4 text-lg leading-relaxed'>ONGC’s operations span across remote and geographically dispersed oil & gas fields. To improve responsiveness, reduce downtime, and empower field teams with up-to-date information, we developed a mobile application that delivers well status, sensor feeds, alerts, and historical trends directly to engineers’ devices. The solution emphasises clarity, performance, and usability in challenging connectivity conditions.</p>",
+  //     },
+  //     {
+  //       type: "heading",
+  //       content:
+  //         "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+  //     },
+  //     {
+  //       type: "list",
+  //       content:
+  //         "<ul class='mt-6 space-y-3 text-lg'><li>Providing reliable access to well performance metrics in real time from remote field locations.</li><li>Designing an app interface that is intuitive for field engineers and supervisors alike.</li><li>Ensuring secure connectivity with backend servers and IoT sensor networks.</li><li>Handling intermittent network connectivity at remote sites with offline caching.</li><li>Delivering actionable insights through visualisation and alert systems for quicker response.</li></ul>",
+  //     },
+  //     {
+  //       type: "heading",
+  //       content:
+  //         "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+  //     },
+  //     {
+  //       type: "paragraph",
+  //       content:
+  //         "<p class='mt-4 text-lg leading-relaxed'>The mobile platform was developed with a secure API layer connecting to ONGC’s backend data sources and sensor networks. It provides real-time dashboards, alerts, trend graphs, and well reports through an intuitive UX designed for field use. Offline caching ensures that critical information is available even with low connectivity, while sync mechanisms update data whenever network access is restored. Role-based access ensures appropriate data visibility for engineers, supervisors, and analysts.</p>",
+  //     },
+  //     {
+  //       type: "heading",
+  //       content:
+  //         "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+  //     },
+  //     {
+  //       type: "list",
+  //       content:
+  //         "<ul class='mt-6 space-y-3 text-lg'><li><strong>Real-Time visibility:</strong> Field personnel can access live well metrics anytime, improving decision-making.</li><li><strong>Operational responsiveness:</strong> Alerts and insights help detect anomalies and reduce downtime.</li><li><strong>Mobile-first experience:</strong> Custom UI designed for rugged field use and varying network conditions.</li><li><strong>Data-Driven decisions:</strong> Visual trend analysis and reports support supervisors and analysts.</li><li><strong>Offline support:</strong> Cached data ensures continuity even in low-connectivity zones.</li></ul>",
+  //     },
+  //   ],
+  // },
+
+
   {
     id: 9,
     category: ["RailTech"],
@@ -509,7 +511,7 @@ export const blogPosts = [
     slug: "indian-railways-ifd-iot-monitoring",
     excerpt:
       "For Indian Railways – IFD, we implemented IoT-enabled monitoring systems across railway stations to track infrastructure assets, environmental parameters, and operational data in real time, improving efficiency, safety, and proactive maintenance.",
-    image: "/assets/HomePage/IR2.gif.jpeg",
+    image: "/assets/Client/IDF.png",
     author: "IFD Digital Team",
     date: "January 15, 2026",
     points: [
@@ -570,12 +572,109 @@ export const blogPosts = [
 
   // remaining data
   
-  // {
-  //   "id": 10,
-  //   "category": "HealthTech",
-  //   "title": "Shae Canada",
-  //   image: "/assets/Client/shae.png"
-  // },
+{
+  id: 10,
+  category: ["HealthTech"],
+  title: "Shae Canada: Transforming Beauty with AI-Powered Personalization",
+  slug: "shae-canada-ai-powered-beauty-personalization",
+  excerpt:
+    "Shae is a Canada-based AI beauty technology platform focused on personalized skincare and haircare. The platform uses AI and computer vision to analyze individual skin and hair needs, recommend suitable products, and help beauty brands deliver smarter, data-driven customer experiences.",
+
+  image: "/assets/Client/shae.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers AI-powered skin and hair analysis",
+    "Provides personalized product recommendations and routine tracking",
+    "Helps beauty brands improve customer engagement, conversions, and growth",
+    "Combines AI, beauty science, and digital commerce into one ecosystem",
+    "Connects consumers, beauty brands, products, and AI-powered personalization",
+  ],
+
+  solutions:
+    "Shae combines AI, beauty science, and digital commerce to create personalized beauty experiences. Its platform helps consumers discover products suited to their needs while enabling brands to deliver targeted recommendations, customer insights, and measurable growth through an integrated AI-powered ecosystem.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Transforming Beauty with AI-Powered Personalization</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Shae is a Canada-based AI beauty technology platform focused on personalized skincare and haircare. The platform uses AI and computer vision to analyze individual skin and hair needs, recommend suitable products, and help beauty brands deliver smarter, data-driven customer experiences.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers AI-powered skin and hair analysis.</li><li>Provides personalized product recommendations and routine tracking.</li><li>Helps beauty brands improve customer engagement, conversions, and growth.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Shae combines AI, beauty science, and digital commerce to create personalized beauty experiences. Its platform helps consumers discover products suited to their needs while enabling brands to deliver targeted recommendations, customer insights, and measurable growth through an integrated AI-powered ecosystem.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Smarter Beauty, Personalized by AI</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Shae is an AI-powered beauty technology platform focused on personalized skincare and haircare. It uses computer vision and AI to analyze individual skin and hair needs, recommend suitable products, track routines, and help beauty brands create smarter customer experiences.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Understanding individual skin and hair conditions through simple AI-powered scans.</li><li>Providing accurate, personalized product recommendations instead of generic solutions.</li><li>Helping beauty brands improve customer trust, engagement, and product conversions.</li><li>Creating a scalable platform that connects AI personalization with beauty commerce.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>AI Skin & Hair Scan:</strong> Analyzes skin and hair characteristics such as hydration, sensitivity, pigmentation, and hair health.</li><li><strong>AI Recommendation Engine:</strong> Matches users with personalized, brand-agnostic skincare and haircare products.</li><li><strong>Routine Tracking:</strong> Allows users to build, manage, and monitor their daily beauty routines.</li><li><strong>Beauty Marketplace:</strong> Connects personalized recommendations with product discovery and purchasing.</li><li><strong>Brand Platform:</strong> Provides brands with SaaS tools, analytics, APIs, and AI-powered personalization capabilities.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Personalized Beauty:</strong> Delivers recommendations based on individual skin and hair needs.</li><li><strong>Better Product Discovery:</strong> Helps consumers find relevant products while reducing decision fatigue.</li><li><strong>Brand Growth:</strong> Enables beauty brands to improve engagement, conversions, and customer retention.</li><li><strong>Data-Driven Insights:</strong> Provides businesses with valuable customer behavior and analytics.</li><li><strong>Scalable AI Ecosystem:</strong> Creates an integrated platform connecting consumers, beauty brands, products, and AI technology.</li></ul>",
+    },
+  ],
+},
   // {
   //   "id": 13,
   //   "category": "FinTech",
@@ -1070,12 +1169,109 @@ export const blogPosts = [
   //   "title": "Jamaica Craft Café POS",
   //   image: "/assets/HomePage/Jamaica.svg"
   // },
-  // {
-  //   "id": 20,
-  //   "category": "E-commerce",
-  //   "title": "Thanatkorn",
-  //   image: "/assets/Client/thanatkorn.png"
-  // },
+{
+  id: 20,
+  category: ["E-commerce"],
+  title: "Thanatkorn: Protecting Homes Across Thailand with Trusted Insect Care",
+  slug: "thanatkorn-protecting-homes-thailand-trusted-insect-care",
+  excerpt:
+    "Thanatkorn International is a Thailand-based consumer products company focused on providing effective mosquito and insect protection solutions through its Ranger product range. The company combines product quality, innovation, and community initiatives to help families and communities across Thailand stay protected from mosquitoes and insects.",
+
+  image: "/assets/Client/thanatkorn.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers a wide range of mosquito and insect protection products",
+    "Provides solutions for homes, businesses, and outdoor environments across Thailand",
+    "Supports communities through health, safety, and awareness initiatives",
+    "Combines product innovation and quality to deliver practical insect protection",
+    "Builds consumer trust through community engagement, warranties, and customer support",
+  ],
+
+  solutions:
+    "Thanatkorn provides practical insect protection through mosquito coils, sprays, electric repellents, and other pest-control products. Through innovation, quality products, and community initiatives, the company helps create safer, healthier, and more comfortable living environments across Thailand.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Protecting Homes Across Thailand with Trusted Insect Care</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Thanatkorn International is a Thailand-based consumer products company focused on providing effective mosquito and insect protection solutions through its Ranger product range. The company combines product quality, innovation, and community initiatives to help families and communities across Thailand stay protected from mosquitoes and insects.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers a wide range of mosquito and insect protection products.</li><li>Provides solutions for homes, businesses, and outdoor environments across Thailand.</li><li>Supports communities through health, safety, and awareness initiatives.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Thanatkorn provides practical insect protection through mosquito coils, sprays, electric repellents, and other pest-control products. Through innovation, quality products, and community initiatives, the company helps create safer, healthier, and more comfortable living environments across Thailand.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Protecting Communities with Trusted Insect Care</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Thanatkorn International is a Thailand-based consumer products company dedicated to mosquito and insect protection through its Ranger product range. The company combines product innovation, quality, and community initiatives to help protect families and communities from mosquitoes, insects, and related health risks.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Developing effective mosquito and insect protection products for diverse environments.</li><li>Providing convenient solutions such as coils, sprays, electric repellents, and refills for everyday use.</li><li>Supporting mosquito-control and dengue-prevention initiatives across Thailand.</li><li>Building consumer trust through product quality, innovation, warranties, and community engagement.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Operations</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Product Development:</strong> Creating and improving mosquito coils, insect sprays, electric repellents, and other pest-control products.</li><li><strong>Protection Solutions:</strong> Offering products designed for homes, outdoor areas, and different insect-related needs.</li><li><strong>Community Initiatives:</strong> Participating in dengue-prevention campaigns, Zero Mos Village projects, flood relief, and other public-support activities.</li><li><strong>Education & Awareness:</strong> Supporting initiatives that promote mosquito prevention, health, safety, and community awareness.</li><li><strong>Customer Support:</strong> Providing product registration, warranty services, ordering channels, and ongoing customer assistance.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Effective Protection:</strong> Provides practical mosquito and insect-control solutions for everyday environments.</li><li><strong>Nationwide Reach:</strong> Helps protect communities across Thailand and expands into regional markets such as Laos.</li><li><strong>Health & Awareness:</strong> Supports efforts to prevent mosquito-borne diseases such as dengue.</li><li><strong>Community Support:</strong> Contributes products, medical equipment, education initiatives, and disaster-relief assistance.</li><li><strong>Trusted Brand:</strong> Ranger has built strong consumer recognition through product innovation, quality, and sustained market presence.</li></ul>",
+    },
+  ],
+},
 {
   id: 21,
   category: ["E-commerce"],
@@ -1179,78 +1375,1040 @@ export const blogPosts = [
     },
   ],
 },
-  // {
-  //   "id": 22,
-  //   "category": "E-commerce",
-  //   "title": "WDT",
-  //   image: "/assets/Client/WDt.png"
-  // },
-  // {
-  //   "id": 23,
-  //   "category": "E-commerce",
-  //   "title": "Kalash Gallery",
-  //   image: "/assets/Client/kalash.png"
-  // },
+{
+  id: 22,
+  category: ["E-commerce"],
+  title: "WDT: Connecting Global Markets with Trusted FMCG Distribution",
+  slug: "wdt-connecting-global-markets-fmcg-distribution",
+  excerpt:
+    "World Deal Traders is a global FMCG distributor specializing in sourcing, procurement, and international trade. The company connects manufacturers, brands, distributors, wholesalers, and supermarket chains across multiple international markets.",
+
+  image: "/assets/Client/WDt.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers a wide range of branded and private-label FMCG products",
+    "Provides procurement, logistics, shipping, and distribution solutions",
+    "Connects manufacturers, brands, wholesalers, distributors, and supermarket chains",
+    "Supports global partners with competitive pricing, marketing, and market expansion",
+    "Simplifies international FMCG trade through reliable sourcing and end-to-end logistics",
+  ],
+
+  solutions:
+    "World Deal Traders simplifies international FMCG trade through reliable sourcing, mixed-container shipments, distribution networks, and end-to-end logistics, helping businesses access quality consumer products across global markets.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Connecting Global Markets with Trusted FMCG Distribution</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>World Deal Traders is a global FMCG distributor specializing in sourcing, procurement, and international trade. The company connects manufacturers, brands, distributors, wholesalers, and supermarket chains across multiple international markets, helping businesses access quality consumer products through reliable supply and distribution networks.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers a wide range of branded and private-label FMCG products.</li><li>Provides procurement, logistics, shipping, and distribution solutions.</li><li>Supports global partners with competitive pricing, marketing, and market expansion.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>World Deal Traders simplifies international FMCG trade through reliable sourcing, mixed-container shipments, distribution networks, and end-to-end logistics. This integrated approach helps businesses efficiently access quality consumer products while expanding their presence across global markets.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Connecting Global Markets Through FMCG</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>World Deal Traders is an international Fast-Moving Consumer Goods (FMCG) distributor specializing in procurement, sourcing, logistics, and global distribution. The company connects manufacturers, brands, wholesalers, and supermarket chains across multiple international markets through an efficient and scalable distribution ecosystem.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Managing large-scale sourcing and procurement across multiple suppliers and markets.</li><li>Consolidating different products and brands into efficient mixed-container shipments.</li><li>Supporting brands with local distribution, marketing, labeling, and regulatory requirements.</li><li>Ensuring competitive pricing, reliable logistics, and timely international delivery.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Product Sourcing:</strong> Identifies quality branded and private-label FMCG products based on market demand.</li><li><strong>Procurement & Consolidation:</strong> Sources products from multiple vendors and combines them into customized orders or mixed containers.</li><li><strong>Warehousing & Logistics:</strong> Utilizes large-scale warehouse facilities and international shipping networks for efficient distribution.</li><li><strong>Market Distribution:</strong> Connects products with supermarket chains, wholesalers, retailers, and distributors across global markets.</li><li><strong>Brand Support:</strong> Provides marketing, merchandising, product registration, labeling, and local market support.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Global Reach:</strong> Connects FMCG manufacturers and brands with markets across multiple countries.</li><li><strong>Large Product Selection:</strong> Provides access to thousands of consumer products across different categories.</li><li><strong>Efficient Trade:</strong> Simplifies procurement, consolidation, shipping, and international distribution.</li><li><strong>Business Growth:</strong> Helps brands and manufacturers enter new markets through established distribution networks.</li><li><strong>Competitive Advantage:</strong> Offers quality products, flexible mixed-container options, strong logistics, and competitive pricing.</li></ul>",
+    },
+  ],
+},
+{
+  id: 23,
+  category: ["E-commerce"],
+  title: "Kalash Gallery: Crafting Timeless Arabic Fashion with Heritage & Excellence",
+  slug: "kalash-gallery-timeless-arabic-fashion-heritage-excellence",
+  excerpt:
+    "Kalash Gallery is a UAE-based family-run company specializing in the design, manufacturing, and retail of premium Arabic men's clothing and accessories. With decades of experience, the company combines traditional craftsmanship, luxurious materials, and modern customization to deliver authentic and high-quality garments.",
+
+  image: "/assets/Client/kalash.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers premium Bishts, Kanduras, Shemaghs, Ghutras, and Arabic accessories",
+    "Provides custom tailoring using high-quality Japanese, English, and German materials",
+    "Combines traditional Arabic craftsmanship with modern fashion and customization",
+    "Enables customers to shop through online and physical retail channels",
+    "Delivers exceptional customer service, maintenance, exchange, and after-sales support",
+  ],
+
+  solutions:
+    "Kalash Gallery blends traditional Arabic craftsmanship with modern fashion and bespoke tailoring. From handmade Bishts to customized men's apparel, the brand delivers authentic, premium-quality garments while providing a seamless shopping experience through its UAE stores and online platform.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Crafting Timeless Arabic Fashion with Heritage & Excellence</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Kalash Gallery is a UAE-based family-run company specializing in the design, manufacturing, and retail of premium Arabic men's clothing and accessories. With decades of experience, the company combines traditional craftsmanship, luxurious materials, and modern customization to deliver authentic and high-quality garments.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers premium Bishts, Kanduras, Shemaghs, Ghutras, and Arabic accessories.</li><li>Provides custom tailoring using high-quality Japanese, English, and German materials.</li><li>Delivers exceptional customer service, maintenance, exchange, and after-sales support.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Kalash Gallery blends traditional Arabic craftsmanship with modern fashion and bespoke tailoring. From handmade Bishts to customized men's apparel, the brand delivers authentic, premium-quality garments while providing a seamless shopping experience through its UAE stores and online platform.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Preserving Arabic Heritage Through Modern Craftsmanship</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Kalash Gallery combines heritage craftsmanship with contemporary fashion preferences to create premium Arabic men's clothing. Its approach brings together carefully selected materials, skilled workmanship, bespoke tailoring, and modern retail experiences to preserve traditional fashion while meeting the evolving needs of customers.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Preserving traditional Arabic craftsmanship while meeting modern fashion preferences.</li><li>Maintaining consistent quality through premium fabrics, materials, and detailed workmanship.</li><li>Providing customized garments tailored to individual customer requirements.</li><li>Delivering a seamless shopping experience through online and physical retail channels.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Custom Design & Tailoring:</strong> Creates Bishts, Kanduras, and other Arabic garments according to customer preferences.</li><li><strong>Premium Materials:</strong> Uses high-quality Japanese, English, and German fabrics and threads.</li><li><strong>Handcrafted Production:</strong> Combines traditional techniques with skilled craftsmanship to produce distinctive garments.</li><li><strong>Omnichannel Shopping:</strong> Enables customers to explore and purchase products through the online store and UAE branches.</li><li><strong>After-Sales Care:</strong> Provides cleaning, polishing, exchanges, shipping, and ongoing customer support.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Authentic Craftsmanship:</strong> Preserves the heritage and traditions of Arabic men's fashion.</li><li><strong>Premium Quality:</strong> Delivers garments made with carefully selected materials and attention to detail.</li><li><strong>Personalized Fashion:</strong> Offers bespoke designs and tailoring for individual preferences.</li><li><strong>Customer Experience:</strong> Provides convenient online shopping alongside multiple UAE retail locations.</li><li><strong>Strong Heritage:</strong> Builds on decades of experience to deliver timeless Arabic clothing and accessories.</li></ul>",
+    },
+  ],
+},
   // {
   //   "id": 24,
   //   "category": "AI, Data & Digital Solutions",
   //   "title": "Groupify AI",
   //   image: "/assets/Client/groupify.png"
   // },
-  // {
-  //   "id": 25,
-  //   "category": "AI, Data & Digital Solutions",
-  //   "title": "Hoonartek",
-  //   image: "/assets/Client/hoonartek.png"
-  // },
-  // {
-  //   "id": 26,
-  //   "category": "AI, Data & Digital Solutions",
-  //   "title": "CORE Media",
-  //   image: "/assets/Client/Coremedia.png"
-  // },
-  // {
-  //   "id": 27,
-  //   "category": "Industrial & Manufacturing",
-  //   "title": "Remtron",
-  //   image: "/assets/Client/remtrone.png"
-  // },
-  // {
-  //   "id": 28,
-  //   "category": "Industrial & Manufacturing",
-  //   "title": "Cochin Shipyard",
-  //   image: "/assets/Client/cochin shipyard.png"
-  // },
-  // {
-  //   "id": 29,
-  //   "category": "Oil & Gas / EnergyTech",
-  //   "title": "ONGC Smart Monitoring",
-  //   image: "/assets/Client/shae.png"
-  // },
-  // {
-  //   "id": 30,
-  //   "category": "Oil & Gas / EnergyTech",
-  //   "title": "ONGC CBM-RTMS",
-  //   image: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png"
-  // },
-  // {
-  //   "id": 31,
-  //   "category": "Oil & Gas / EnergyTech",
-  //   "title": "ONGC RTMS Cambay",
-  //   image: "/assets/Client/ONGC - (RTMS Cambay).png"
-  // },
+{
+  id: 25,
+  category: ["AI, Data & Digital Solutions"],
+  title: "Hoonartek: Driving Enterprise Transformation with AI & Data",
+  slug: "hoonartek-enterprise-transformation-ai-data",
+  excerpt:
+    "Hoonartek is a global technology company helping enterprises improve decision-making and operations through AI, data, digital engineering, and enterprise transformation solutions.",
+
+  image: "/assets/Client/hoonartek.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers AI, data, digital, and managed services",
+    "Provides ClearView™ decision intelligence and governance solutions",
+    "Supports banking, manufacturing, and telecom industries",
+    "Helps businesses improve efficiency, automation, security, and decision-making",
+  ],
+
+  solutions:
+    "Hoonartek helps enterprises turn data and AI into reliable business decisions and actions. Its solutions support organizations from strategy and digital transformation to implementation, automation, and ongoing operations, helping them scale securely and efficiently.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Driving Enterprise Transformation with AI & Data</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Hoonartek is a global technology company helping enterprises improve decision-making and operations through AI, data, digital engineering, and enterprise transformation solutions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers AI, data, digital, and managed services.</li><li>Provides ClearView™ decision intelligence and governance solutions.</li><li>Supports banking, manufacturing, and telecom industries.</li><li>Helps businesses improve efficiency, automation, security, and decision-making.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Hoonartek helps enterprises turn data and AI into reliable business decisions and actions. Its solutions support organizations from strategy and digital transformation to implementation, automation, and ongoing operations, helping them scale securely and efficiently.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Empowering Enterprises with AI, Data & Digital Transformation</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Hoonartek is a global technology company helping businesses improve decision-making, operations, and digital capabilities through AI, data, and enterprise technology solutions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Helping enterprises manage complex data and technology environments.</li><li>Turning business data into reliable and actionable decisions.</li><li>Implementing AI with proper governance, security, and accountability.</li><li>Improving business operations through automation and digital transformation.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>AI Solutions:</strong> Builds and implements AI systems for real-world business operations.</li><li><strong>Data Platforms:</strong> Creates reliable and well-managed data foundations for decision-making.</li><li><strong>ClearView™:</strong> Connects data, AI, and business decisions with governance and traceability.</li><li><strong>Digital Transformation:</strong> Modernizes business processes, platforms, and technology infrastructure.</li><li><strong>Managed Services:</strong> Monitors and supports data, AI, analytics, and digital systems after deployment.</li><li><strong>Industry Solutions:</strong> Provides specialized solutions for banking, manufacturing, and telecom businesses.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Better Decisions:</strong> Helps businesses make faster, data-driven decisions.</li><li><strong>Improved Efficiency:</strong> Automates processes and reduces operational effort.</li><li><strong>Greater Control:</strong> Provides governance, security, and traceability for AI and data.</li><li><strong>Scalable Technology:</strong> Helps enterprises grow their systems reliably.</li><li><strong>Long-Term Support:</strong> Provides continuous monitoring, optimization, and technical support.</li></ul>",
+    },
+  ],
+},
+{
+  id: 26,
+  category: ["AI, Data & Digital Solutions"],
+  title: "CORE Media: Connecting Technology Leaders Through Media & Innovation",
+  slug: "core-media-technology-media-innovation",
+  excerpt:
+    "CORE Media is an Indian B2B technology media and marketing company that connects technology leaders, enterprises, and innovators through events, digital platforms, and marketing solutions.",
+
+  image: "/assets/Client/Coremedia.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers B2B events, digital marketing, surveys, and media solutions",
+    "Connects 50,000+ ICT decision-makers and influencers",
+    "Helps 600+ organizations improve brand visibility and business opportunities",
+    "Creates platforms for technology insights, leadership, networking, and collaboration",
+  ],
+
+  solutions:
+    "CORE Media helps technology companies connect with the right audiences through events, digital engagement, and Account-Based Marketing (ABM). Its platforms create meaningful business connections, strengthen brands, and support growth across India's technology ecosystem.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Connecting Technology Leaders Through Media & Innovation</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CORE Media is an Indian B2B technology media and marketing company that connects technology leaders, enterprises, and innovators through events, digital platforms, and marketing solutions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers B2B events, digital marketing, surveys, and media solutions.</li><li>Connects 50,000+ ICT decision-makers and influencers.</li><li>Helps 600+ organizations improve brand visibility and business opportunities.</li><li>Creates platforms for technology insights, leadership, networking, and collaboration.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CORE Media helps technology companies connect with the right audiences through events, digital engagement, and Account-Based Marketing (ABM). Its platforms create meaningful business connections, strengthen brands, and support growth across India's technology ecosystem.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Connecting Businesses Through Technology & Media</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CORE Media is an Indian B2B technology media and marketing company that connects technology leaders, businesses, and innovators through events, digital platforms, and marketing solutions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Connecting technology brands with the right business audiences.</li><li>Creating meaningful opportunities for networking and collaboration.</li><li>Helping organizations improve brand visibility and market presence.</li><li>Delivering measurable engagement through digital and event-based solutions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>B2B Events:</strong> Organizes industry events that connect technology leaders and decision-makers.</li><li><strong>Digital Marketing:</strong> Helps brands reach relevant audiences through digital campaigns and content.</li><li><strong>ABM Solutions:</strong> Creates targeted engagement with key business accounts and decision-makers.</li><li><strong>Research & Surveys:</strong> Provides industry insights through surveys and market studies.</li><li><strong>Digital Platforms:</strong> Builds platforms for technology discussions, leadership, and knowledge sharing.</li><li><strong>Media & Content:</strong> Delivers videos, blogs, and strategic storytelling for technology brands.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Better Connections:</strong> Connects brands with relevant technology decision-makers.</li><li><strong>Brand Growth:</strong> Improves visibility and strengthens market presence.</li><li><strong>Business Opportunities:</strong> Helps companies build valuable partnerships and leads.</li><li><strong>Industry Insights:</strong> Supports informed decisions through research and expert content.</li><li><strong>Measurable Engagement:</strong> Creates meaningful and results-focused business interactions.</li></ul>",
+    },
+  ],
+},
+{
+  id: 27,
+  category: ["Industrial & Manufacturing"],
+  title: "Remtron: Powering Australian Industry with Smart Technical Solutions",
+  slug: "remtron-smart-technical-solutions-australian-industry",
+  excerpt:
+    "Remtron is an Australian technical solutions company providing automation, instrumentation, compressed air, energy solutions, and special machinery. The company helps businesses improve efficiency, reduce waste, and choose the right products for their industrial needs.",
+
+  image: "/assets/Client/remtrone.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers automation, instrumentation, compressed air, and energy solutions",
+    "Provides quality industrial products and technical expertise",
+    "Supports factories, process industries, commercial businesses, and infrastructure",
+    "Delivers fast product supply and pre- and post-sales support",
+  ],
+
+  solutions:
+    "Remtron helps businesses improve their operations through reliable products, technical support, and industry-focused solutions. From new projects and plant upgrades to maintenance and troubleshooting, the company provides practical solutions that improve efficiency and reduce long-term costs.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Powering Australian Industry with Smart Technical Solutions</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Remtron is an Australian technical solutions company providing automation, instrumentation, compressed air, energy solutions, and special machinery. The company helps businesses improve efficiency, reduce waste, and choose the right products for their industrial needs.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers automation, instrumentation, compressed air, and energy solutions.</li><li>Provides quality industrial products and technical expertise.</li><li>Supports factories, process industries, commercial businesses, and infrastructure.</li><li>Delivers fast product supply and pre- and post-sales support.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Remtron helps businesses improve their operations through reliable products, technical support, and industry-focused solutions. From new projects and plant upgrades to maintenance and troubleshooting, the company provides practical solutions that improve efficiency and reduce long-term costs.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Improving Industry with Smart Automation Solutions</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Remtron is an Australian industrial technology company providing automation, instrumentation, compressed air, energy, and machinery solutions. It helps businesses improve productivity, efficiency, safety, and reduce operational costs through reliable industrial technologies and expert technical support.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Helping businesses select the right products for their industrial needs.</li><li>Solving technical and process-related challenges.</li><li>Improving productivity, efficiency, safety, and energy usage.</li><li>Providing ongoing technical support and product training.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Automation Solutions:</strong> Provides industrial automation systems, software, and components.</li><li><strong>Instrumentation:</strong> Supplies measurement and control solutions for accurate industrial processes.</li><li><strong>Compressed Air:</strong> Provides compressors, air dryers, filtration, and related equipment.</li><li><strong>Energy Solutions:</strong> Offers energy-efficient lighting, solar, and power-saving solutions.</li><li><strong>Special Machinery:</strong> Provides advanced machinery for industrial cutting, welding, and sealing.</li><li><strong>Technical Support:</strong> Provides product consulting, troubleshooting, training, and ongoing customer support.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Improved Productivity:</strong> Helps businesses make processes faster and more efficient.</li><li><strong>Better Efficiency:</strong> Reduces energy usage, waste, and operating costs.</li><li><strong>Reliable Solutions:</strong> Provides quality industrial products and technical expertise.</li><li><strong>Greater Safety:</strong> Supports safer and more reliable industrial operations.</li><li><strong>Long-Term Support:</strong> Offers consulting, training, troubleshooting, and after-sales assistance.</li></ul>",
+    },
+  ],
+},
+{
+  id: 28,
+  category: ["Industrial & Manufacturing"],
+  title: "Cochin Shipyard: Building & Repairing Ships with Modern Technology",
+  slug: "cochin-shipyard-modern-shipbuilding-and-repair",
+  excerpt:
+    "Cochin Shipyard Limited is a leading Indian company that builds and repairs ships using modern technology, skilled workers, and advanced facilities.",
+
+  image: "/assets/Client/cochin shipyard.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides shipbuilding and ship repair services",
+    "Supports commercial, defence, and offshore vessels",
+    "Uses modern technology and advanced shipbuilding systems",
+    "Follows strong quality, safety, environmental, and security standards",
+  ],
+
+  solutions:
+    "Cochin Shipyard helps build and maintain ships safely and efficiently. With its large facilities, technical expertise, and focus on quality, it supports India's shipping and maritime industry.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Building Ships with Quality & Modern Technology</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Cochin Shipyard Limited is one of India's leading shipbuilding and ship repair companies. It builds and repairs ships using modern technology, skilled teams, and advanced facilities while supporting commercial, defence, and offshore maritime requirements.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides shipbuilding and ship repair services.</li><li>Supports commercial, defence, and offshore vessels.</li><li>Uses modern technology and advanced shipbuilding systems.</li><li>Follows strong quality, safety, environmental, and security standards.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Cochin Shipyard helps build and maintain ships safely and efficiently. With its large facilities, technical expertise, skilled workforce, and focus on quality, the company contributes to India's shipping, defence, offshore, and broader maritime industry.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Building & Repairing Ships with Modern Technology</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Cochin Shipyard Limited is a leading Indian company that builds and repairs ships using modern technology, skilled workers, and advanced facilities. Its capabilities cover shipbuilding, ship repair, offshore construction, technical services, and vessel maintenance.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Building high-quality ships for different industries.</li><li>Providing reliable and efficient ship repair services.</li><li>Using modern technology to improve shipbuilding and repair work.</li><li>Maintaining high standards of quality, safety, and environmental protection.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Shipbuilding:</strong> Builds different types of ships using advanced facilities and technology.</li><li><strong>Ship Repair:</strong> Repairs, maintains, and upgrades ships to keep them safe and operational.</li><li><strong>Offshore Construction:</strong> Supports offshore projects and construction activities.</li><li><strong>Modern Technology:</strong> Uses advanced shipbuilding methods for better quality and efficiency.</li><li><strong>Quality & Safety:</strong> Follows international standards for quality, safety, environment, and information security.</li><li><strong>Customer Support:</strong> Provides technical support and services throughout projects.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Quality Ships:</strong> Builds reliable and high-quality vessels.</li><li><strong>Safe Operations:</strong> Focuses on safety and strong quality standards.</li><li><strong>Modern Technology:</strong> Uses advanced methods to improve shipbuilding.</li><li><strong>Better Efficiency:</strong> Helps complete shipbuilding and repair work efficiently.</li><li><strong>Industry Support:</strong> Contributes to India's shipping, defence, and maritime industries.</li></ul>",
+    },
+  ],
+},
+ {
+  id: 29,
+  category: ["Oil & Gas / EnergyTech"],
+  title: "ONGC Smart Monitoring: Real-Time Monitoring of Rajahmundry Oil & Gas Wells",
+  slug: "ongc-smart-monitoring-rajahmundry-oil-gas-wells",
+  excerpt:
+    "ONGC Rajahmundry RTMS is a real-time monitoring system used to track oil and gas well operations in the Rajahmundry Asset, helping field teams monitor well conditions, equipment, and safety information using live data.",
+
+  image: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides real-time monitoring of Rajahmundry wells and equipment",
+    "Tracks pressure, temperature, flow, and equipment status",
+    "Provides alerts for unusual or unsafe conditions",
+    "Helps teams make faster and safer operational decisions",
+  ],
+
+  solutions:
+    "ONGC Rajahmundry RTMS helps field teams remotely monitor well operations using live data and alerts. It supports safer drilling and well operations, faster problem detection, better decision-making, and improved overall operational efficiency.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Real-Time Monitoring of Rajahmundry Oil & Gas Wells</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ONGC Rajahmundry RTMS is a digital monitoring system used to track oil and gas well operations across the Rajahmundry Asset. It provides live information to field teams to help them monitor wells, equipment, and safety conditions while supporting faster and more informed operational decisions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides real-time monitoring of Rajahmundry wells and equipment.</li><li>Tracks pressure, temperature, flow, and equipment status.</li><li>Provides alerts for unusual or unsafe conditions.</li><li>Helps teams make faster and safer operational decisions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ONGC Rajahmundry RTMS helps field teams remotely monitor well operations using live data and alerts. It supports safer drilling and well operations, faster problem detection, better decision-making, and improved overall operational efficiency.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Real-Time Monitoring of Rajahmundry Oil & Gas Wells</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The RTMS platform continuously captures operational information from oil and gas wells and field equipment. By providing authorized teams with real-time visibility, the system helps identify operational changes, monitor equipment performance, and respond quickly to potential issues.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Monitoring oil and gas wells continuously during operations.</li><li>Tracking pressure, temperature, flow, and equipment conditions.</li><li>Detecting unusual or unsafe conditions quickly.</li><li>Helping field teams make faster and safer decisions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Real-Time Monitoring:</strong> Collects live data from Rajahmundry wells and equipment.</li><li><strong>Well Monitoring:</strong> Tracks important well parameters such as pressure, temperature, and flow.</li><li><strong>Equipment Monitoring:</strong> Monitors the condition and performance of drilling and field equipment.</li><li><strong>Safety Alerts:</strong> Provides alerts when unusual or high-pressure conditions are detected.</li><li><strong>Data Analysis:</strong> Uses live operational data to understand well performance.</li><li><strong>Remote Access:</strong> Allows authorized teams to monitor well operations remotely through web and mobile platforms.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Live Visibility:</strong> Provides real-time information about Rajahmundry well operations.</li><li><strong>Improved Safety:</strong> Helps teams identify potential problems and unsafe conditions quickly.</li><li><strong>Faster Decisions:</strong> Supports field teams with live operational information.</li><li><strong>Reduced Downtime:</strong> Helps detect equipment and well issues at an early stage.</li><li><strong>Better Operations:</strong> Improves monitoring, control, and efficiency of oil and gas activities.</li></ul>",
+    },
+  ],
+},
+{
+  id: 30,
+  category: ["Oil & Gas / EnergyTech"],
+  title: "ONGC CBM-RTMS: Monitoring Oil Wells with Real-Time IoT Technology",
+  slug: "ongc-cbm-rtms-real-time-iot-oil-well-monitoring",
+  excerpt:
+    "ONGC Cambay Asset RTMS is an IoT-based monitoring system used to track the performance of oil wells, especially Sucker Rod Pump (SRP) wells in Gujarat.",
+
+  image: "/assets/Client/ongc.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides real-time monitoring of oil wells",
+    "Tracks well and pump performance",
+    "Uses IoT sensors to collect field data",
+    "Helps teams identify problems and reduce downtime",
+  ],
+
+  solutions:
+    "ONGC Cambay RTMS helps teams remotely monitor oil wells and equipment using live data. It supports better well management, faster problem detection, improved production efficiency, and predictive maintenance.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Monitoring Oil Wells with Real-Time IoT Technology</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ONGC Cambay Asset RTMS is an IoT-based monitoring system used to monitor Sucker Rod Pump (SRP) oil wells in the Cambay Asset, Gujarat. It helps teams remotely track well performance and equipment conditions using real-time field data.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides real-time monitoring of oil wells.</li><li>Tracks well and pump performance.</li><li>Uses IoT sensors to collect field data.</li><li>Helps teams identify problems and reduce downtime.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ONGC Cambay RTMS helps teams remotely monitor oil wells and equipment using live data. It supports better well management, faster problem detection, improved production efficiency, reduced downtime, and predictive maintenance.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Smart Monitoring of Oil Wells with IoT Technology</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The RTMS platform combines IoT sensors, real-time data collection, remote monitoring, and performance analysis to provide continuous visibility into SRP oil well operations. This enables teams to identify changes in well and equipment performance and take timely action.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Monitoring oil well performance in real time.</li><li>Identifying equipment problems and performance issues quickly.</li><li>Collecting live data from well equipment using IoT sensors.</li><li>Reducing downtime and improving oil well operations.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Real-Time Monitoring:</strong> Collects live data from SRP oil wells.</li><li><strong>IoT Sensors:</strong> Capture important information from field equipment.</li><li><strong>Well Surveillance:</strong> Monitors the operating condition and performance of oil wells.</li><li><strong>Remote Monitoring:</strong> Allows teams to monitor wells without being physically present at the site.</li><li><strong>Performance Analysis:</strong> Uses collected data to understand well performance and identify issues.</li><li><strong>Predictive Maintenance:</strong> Helps teams identify potential problems before they cause major downtime.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Live Visibility:</strong> Provides real-time information about oil wells and equipment.</li><li><strong>Faster Problem Detection:</strong> Helps identify faults and unusual performance quickly.</li><li><strong>Reduced Downtime:</strong> Supports early detection and maintenance of equipment.</li><li><strong>Better Efficiency:</strong> Reduces the need for manual field monitoring.</li><li><strong>Improved Decisions:</strong> Helps teams make better operational decisions using real-time data.</li><li><strong>Remote Management:</strong> Makes it easier to manage and monitor oil wells remotely.</li></ul>",
+    },
+  ],
+},
+{
+  id: 31,
+  category: ["Oil & Gas / EnergyTech"],
+  title: "ONGC RTMS Cambay: Smart Monitoring of Wells & Equipment",
+  slug: "ongc-rtms-cambay-smart-monitoring",
+  excerpt:
+    "CBM-RTMS is a real-time monitoring application used by ONGC to track the performance of wells, machines, and other field equipment, especially for Coal Bed Methane (CBM) operations.",
+
+  image: "/assets/Client/ONGC - (RTMS Cambay).png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides real-time monitoring of wells and equipment",
+    "Tracks machine performance, faults, and operating status",
+    "Uses IoT technology to collect and display field data",
+    "Helps teams identify problems and monitor equipment health",
+  ],
+
+  solutions:
+    "CBM-RTMS helps ONGC monitor its field assets more efficiently by providing live equipment data and performance information. It supports faster issue detection, better equipment monitoring, and improved overall operational efficiency.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Smart Monitoring of Wells & Equipment</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CBM-RTMS is a real-time monitoring application used by ONGC to monitor wells, machines, and field equipment, especially for Coal Bed Methane (CBM) operations. The application provides teams with live operational information to track asset health and respond quickly to performance issues.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides real-time monitoring of wells and equipment.</li><li>Tracks machine performance, faults, and operating status.</li><li>Uses IoT technology to collect and display field data.</li><li>Helps teams identify problems and monitor equipment health.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>CBM-RTMS helps ONGC monitor its field assets more efficiently by providing live equipment data and performance information. It supports faster issue detection, better equipment monitoring, reduced manual monitoring efforts, and improved overall operational efficiency.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Monitoring Oil & Gas Assets with Real-Time Technology</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The CBM-RTMS platform combines real-time data collection, IoT integration, equipment tracking, and performance analysis to provide continuous visibility into CBM field operations. Teams can monitor wells, machines, and other assets while quickly identifying faults and changes in operating conditions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Monitoring well and equipment performance in real time.</li><li>Identifying machine faults, trips, and performance issues quickly.</li><li>Collecting field data from different equipment using IoT technology.</li><li>Helping teams keep track of asset health and operational status.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Real-Time Monitoring:</strong> Collects live information from wells and equipment.</li><li><strong>Equipment Tracking:</strong> Monitors machine running status, faults, and trips.</li><li><strong>IoT Integration:</strong> Collects and displays data from field equipment.</li><li><strong>Performance Analysis:</strong> Uses equipment data to understand performance and identify issues.</li><li><strong>Asset Monitoring:</strong> Tracks the health and operating condition of CBM assets.</li><li><strong>Mobile Access:</strong> Provides monitoring information through the CBM-RTMS application.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Live Visibility:</strong> Provides real-time information about field equipment.</li><li><strong>Faster Issue Detection:</strong> Helps identify faults and problems quickly.</li><li><strong>Better Monitoring:</strong> Makes it easier to track wells and machines.</li><li><strong>Improved Efficiency:</strong> Reduces manual monitoring efforts.</li><li><strong>Better Operations:</strong> Supports faster decisions and smoother oil & gas operations.</li></ul>",
+    },
+  ],
+},
   // // {
   // //   "id": 32,
   // //   "category": "Oil & Gas / EnergyTech",
   // //   "title": "ONGC RTMS-Well Monitoring",
   // //   image: "/assets/Client/shae.png"
   // // },
-  // {
-  //   "id": 32,
-  //   "category": "Travel & Aviation",
-  //   "title": "Airborne Private Jet",
-  //   image: "/assets/Client/airbrone.png"
-  // },
+{
+  id: 32,
+  category: ["Travel & Aviation"],
+  title: "Airborne Private Jet: Making Air Travel Easy with Private Aviation Services",
+  slug: "airborne-private-jet-private-aviation-services",
+  excerpt:
+    "Airborne Private Jet provides private jet, helicopter, charter flight, air ambulance, and air cargo services worldwide. The company helps individuals and businesses travel safely, comfortably, and quickly with flexible aviation solutions.",
+
+  image: "/assets/Client/airbrone.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Offers private jets, business jets, helicopters, and charter flights",
+    "Provides air ambulance and emergency medical transportation",
+    "Serves customers across 2,000+ destinations worldwide",
+    "Provides flexible, comfortable, and hassle-free travel solutions",
+  ],
+
+  solutions:
+    "Airborne Private Jet makes private and emergency air travel simple by offering customized aircraft and charter services. From luxury business travel to urgent medical transportation, the company provides convenient and reliable aviation services to help customers reach their destinations safely and on time.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Making Air Travel Easy with Private Aviation Services</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Airborne Private Jet provides private jet, helicopter, charter flight, air ambulance, and air cargo services worldwide. The company helps individuals and businesses travel safely, comfortably, and quickly with flexible aviation solutions.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Offers private jets, business jets, helicopters, and charter flights.</li><li>Provides air ambulance and emergency medical transportation.</li><li>Serves customers across 2,000+ destinations worldwide.</li><li>Provides flexible, comfortable, and hassle-free travel solutions.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Airborne Private Jet makes private and emergency air travel simple by offering customized aircraft and charter services. From luxury business travel to urgent medical transportation, the company provides convenient and reliable aviation services to help customers reach their destinations safely and on time.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Simplifying Travel with Reliable Private Aviation</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Airborne Private Jet provides private aviation services for individuals, businesses, and emergency needs worldwide. The company offers comfortable, flexible, and convenient travel options through private jets, helicopters, charter flights, and air ambulance services.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Providing reliable aviation services for different travel and emergency requirements.</li><li>Offering suitable aircraft based on destination, passengers, and travel needs.</li><li>Making private and charter travel simple, comfortable, and hassle-free.</li><li>Supporting customers with worldwide destinations and timely assistance.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution & Services</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Private Jet Services:</strong> Provides different types of private and business jets for personal and corporate travel.</li><li><strong>Charter Flights:</strong> Offers flexible one-way and round-trip charter flight options.</li><li><strong>Air Ambulance:</strong> Provides emergency medical transportation with specialized aircraft and medical support.</li><li><strong>Helicopter Services:</strong> Offers safe and convenient helicopter travel for different requirements.</li><li><strong>Global Travel:</strong> Connects customers to 2,000+ destinations worldwide through its aviation network.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Comfortable Travel:</strong> Enables private and convenient air travel.</li><li><strong>Time Saving:</strong> Helps customers reach destinations faster with flexible flight options.</li><li><strong>Worldwide Access:</strong> Provides travel access to destinations across the globe.</li><li><strong>Emergency Support:</strong> Provides quick air ambulance services when needed.</li><li><strong>Flexible Solutions:</strong> Allows customers to choose aircraft and services based on individual travel requirements.</li><li><strong>Reliable Service:</strong> Makes private and emergency air travel easier, safer, and more convenient.</li></ul>",
+    },
+  ],
+},
  {
   id: 33,
   category: ["EducationTech"],
@@ -1326,12 +2484,109 @@ export const blogPosts = [
     },
   ],
 },
-  // {
-  //   "id": 34,
-  //   "category": "EducationTech",
-  //   "title": "Profile IT",
-  //   image: "/assets/Client/profile it vebsigns.png"
-  // },
+{
+  id: 34,
+  category: ["EducationTech"],
+  title: "Profile IT: Building a Smarter Digital Portfolio for Students",
+  slug: "profile-it-smarter-digital-portfolio-for-students",
+  excerpt:
+    "Profile it is a digital platform that helps students save their achievements, track their growth, showcase their skills, and explore career opportunities in one place.",
+
+  image: "/assets/Client/profile it vebsigns.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Keeps certificates, projects, and achievements safely in one digital portfolio",
+    "Tracks academic and extracurricular progress over time",
+    "Helps students discover careers based on their skills, interests, and achievements",
+    "Provides parents and schools with better visibility into student development",
+    "Creates a complete digital profile that supports future academic and career opportunities",
+  ],
+
+  solutions:
+    "Profile it makes it easier for students to manage and showcase their journey, while giving parents and schools a clear view of their progress, strengths, and future opportunities.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Building a Smarter Digital Portfolio for Students</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Profile it is a digital platform that helps students save their achievements, track their growth, showcase their skills, and explore career opportunities in one place. It brings certificates, projects, scores, activities, and personal achievements together into an organized digital profile.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Keeps certificates, projects, and achievements safely in one digital portfolio.</li><li>Tracks academic and extracurricular progress over time.</li><li>Helps students discover careers based on their skills, interests, and achievements.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Profile it makes it easier for students to manage and showcase their journey, while giving parents and schools a clear view of their progress, strengths, and future opportunities. By bringing academic and extracurricular achievements into one platform, Profile it creates a more complete picture of student development.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Empowering Students Through Digital Growth</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Profile it is a digital student portfolio platform designed to help students store their achievements, track academic and extracurricular growth, showcase their skills, and discover suitable career opportunities. It brings certificates, projects, scores, activities, and personal achievements together in one organized platform.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Helping students manage certificates, projects, achievements, and activities without relying on physical files or scattered documents.</li><li>Making it easier to track academic and extracurricular progress over time.</li><li>Giving students a simple way to showcase their complete profile beyond just marks and grades.</li><li>Helping students understand their strengths and explore career options that match their interests and achievements.</li><li>Providing parents and schools with better visibility into a student’s overall development and progress.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Digital Portfolio:</strong> Stores certificates, projects, scores, photos, and achievements in one profile.</li><li><strong>Smart Organization:</strong> Organizes achievements by subjects, categories, activities, and terms.</li><li><strong>Growth Tracking:</strong> Monitors academic progress and achievements over time.</li><li><strong>Career Discovery:</strong> Suggests career options based on student strengths and interests.</li><li><strong>Achievement Feed:</strong> Enables students to share achievements with classmates, teachers, and family.</li><li><strong>School Panel:</strong> Enables schools to manage students, batches, scores, achievements, and performance in one place.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Complete Profile:</strong> Keeps all student achievements in one place.</li><li><strong>Track Growth:</strong> Shows academic and overall progress clearly.</li><li><strong>Career Guidance:</strong> Suggests career paths based on strengths and achievements.</li><li><strong>Easy Management:</strong> Replaces scattered certificates with one digital portfolio.</li><li><strong>Build Confidence:</strong> Helps students showcase and celebrate their achievements.</li><li><strong>School Support:</strong> Helps schools track and manage student progress.</li><li><strong>Future Ready:</strong> Prepares students for colleges, scholarships, and careers.</li></ul>",
+    },
+  ],
+},
 {
   id: 35,
   category: ["Industrial & Manufacturing"],
@@ -1435,17 +2690,113 @@ export const blogPosts = [
     },
   ],
 },
-  // // {
-  // //   "id": 36,
-  // //   "category": "AgriTech",
-  // //   "title": "Gcrop",
-  // //   image: "/assets/Client/shae.png"
-  // // },
-  // // {
-  // //   "id": 37,
-  // //   "category": "Logistics & Maritime",
-  // //   "title": "Mormugao Port Authority, Goa",
-  // //   image: "/assets/Client/shae.png"
-  // // }
+  // {
+  //   "id": 36,
+  //   "category": "AgriTech",
+  //   "title": "Gcrop",
+  //   image: "/assets/Client/shae.png"
+  // },
+{
+  id: 37,
+  category: ["Industrial & Manufacturing"],
+  title: "Mormugao Port Authority, Goa: Supporting Trade Through Modern Port Services",
+  slug: "mormugao-port-authority-goa-modern-port-services",
+  excerpt:
+    "Mormugao Port Authority is a government port in Goa that manages port operations and supports shipping and trade activities.",
+
+  image: "/assets/Client/shae1.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides port and cargo services",
+    "Supports shipping, cruise, and ferry operations",
+    "Offers online services, tenders, licenses, and public information",
+    "Works on port development, safety, and green initiatives",
+  ],
+
+  solutions:
+    "Mormugao Port Authority helps businesses and ships operate smoothly by providing reliable port facilities and services. It also supports trade, tourism, development, and sustainable growth in Goa.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Supporting Trade Through Modern Port Services</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Mormugao Port Authority is a government port in Goa that manages port operations and supports shipping and trade activities. It provides essential facilities and services for ships, cargo, businesses, and other stakeholders while contributing to the development of Goa's maritime ecosystem.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Provides port and cargo services.</li><li>Supports shipping, cruise, and ferry operations.</li><li>Offers online services, tenders, licenses, and public information.</li><li>Works on port development, safety, and green initiatives.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Mormugao Port Authority helps businesses and ships operate smoothly by providing reliable port facilities and services. It also supports trade, tourism, development, and sustainable growth in Goa through modern port infrastructure and efficient services.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Supporting Trade with Modern Port Services</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Mormugao Port Authority is a government port in Goa that manages port activities and supports shipping, trade, and development. Its services combine port operations, digital accessibility, infrastructure development, safety, and sustainability to support the needs of businesses, ships, and citizens.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Managing smooth and efficient port operations.</li><li>Supporting ships, cargo, cruise, and ferry activities.</li><li>Providing easy online services for businesses, employees, and citizens.</li><li>Improving safety, sustainability, and port infrastructure.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Port Operations:</strong> Manages shipping, cargo, and other port activities.</li><li><strong>Business Services:</strong> Provides licenses, port facilities, and services for businesses.</li><li><strong>Digital Services:</strong> Offers online tenders, notices, downloads, RTI, and public services.</li><li><strong>Port Development:</strong> Supports new projects, cruise terminals, ferries, and infrastructure.</li><li><strong>Green Initiatives:</strong> Promotes cleaner and more sustainable port operations.</li><li><strong>Public Support:</strong> Provides information and services for employees, pensioners, and citizens.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Smooth Operations:</strong> Helps ships and cargo move efficiently.</li><li><strong>Better Trade:</strong> Supports domestic and international shipping.</li><li><strong>Easy Services:</strong> Makes important port services available online.</li><li><strong>Improved Infrastructure:</strong> Supports the growth and modernization of the port.</li><li><strong>Sustainable Growth:</strong> Promotes safety, environmental protection, and long-term development.</li></ul>",
+    },
+  ],
+},
 
 ];

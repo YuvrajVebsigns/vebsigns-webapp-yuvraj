@@ -14,7 +14,7 @@ const timelineData = [
     image:
       "/assets/HomePage/company building.jpg", // Replace
     description:
-      "The company was officially incorporated in Pune, Maharashtra. Initial services such as website development, mobile app development, and digital marketing were launched, supported by a newly formed team of skilled professionals.",
+      "The company was officially incorporated in Pune, Maharashtra. Initial services such as website development, mobile app development, and digital marketing were launched, supported by a team of skilled professionals.",
   },
   {
     year: 2022,
@@ -49,7 +49,7 @@ const timelineData = [
     image:
       "/assets/HomePage/company building.jpg", // Replace
     description:
-      "Looking ahead, Vebsigns is committed to sustainable growth, technological leadership in AI and IoT, and making a meaningful impact on the global tech community through innovation and collaboration.",
+      "Expanded in Hyderabad, embracing its rapidly growing high-tech ecosystem and strengthening Vebsigns’ presence in innovation, AI, IoT, and advanced digital solutions for businesses globally.",
   },
 ];
 

@@ -168,7 +168,7 @@ const analyticsData = [
         cta: {
             text: "Optimize well operations with real-time insights — visit ongcsmartapp.com to learn more.",
         },
-        image: { src: "/assets/Client/ongc.png", alt: "ONGC Smart Monitoring App", width: 650 },
+        image: { src: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png", alt: "ONGC Smart Monitoring App", width: 650 },
     },
     {
         title: "The Actor's Truth – Acting Workshops & Training",
@@ -663,7 +663,7 @@ const analyticsData = [
             text: "Discover smarter CBM operations — explore real-time monitoring powered by Industrial IoT.",
         },
         image: {
-            src: "/assets/Client/ONGC - (RTMS-Well Monitoring) (Rajamundri).png",
+            src: "/assets/Client/ongc.png",
             alt: "Groupify AI Tools Directory Platform",
             width: 650
         }
