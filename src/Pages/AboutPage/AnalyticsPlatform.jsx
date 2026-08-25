@@ -637,7 +637,59 @@ const analyticsData = [
             text: "Discover smarter railway operations — explore intelligent field services for connected monitoring and maintenance.",
         },
         image: {
-            src: "/assets/Client/img1sd.png",
+            src: "/assets/Client/IDF.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 650
+        }
+    },
+    {
+        title: "Mormugao Port Authority – Connecting India Through Maritime Excellence",
+        path: "https://vebsigns.com/about",
+        description:
+            "Mormugao Port Authority, a major government port in Goa since 1885, enables maritime trade, port operations, infrastructure, and stakeholder services through a digital platform.",
+        stats: [
+            {
+                label: "Years of Service",
+                value: "140+",
+                description: "Serving the nation through maritime operations and port development."
+            },
+            {
+                label: "Digital Services",
+                value: "15+",
+                description: "Port operations, tenders, licenses, projects, RTI, and citizen services."
+            },
+        ],
+        cta: {
+            text: "Explore connected maritime services — discover digital solutions supporting efficient port operations and trade.",
+        },
+        image: {
+            src: "/assets/Client/mormugao port.png",
+            alt: "Groupify AI Tools Directory Platform",
+            width: 650
+        }
+    },
+    {
+        title: "ILink Talent Solutions – Empowering Businesses Through Talent & Technology",
+        path: "https://www.ilinktalent.org/",
+        description:
+            "ilink Talent Solutions is a Chennai-based HR tech and consulting firm helping businesses attract, manage, and retain talent through AI-driven solutions, market intelligence, and strategic HR consulting.",
+        stats: [
+            {
+                label: "Years of Service",
+                value: "140+",
+                description: "Talent, technology & transformation for future-ready strategies."
+            },
+            {
+                label: "Digital Services",
+                value: "15+",
+                description: "Talent acquisition, HR, technology & workforce transformation."
+            },
+        ],
+        cta: {
+            text: "Discover smarter talent solutions — explore technology-driven HR strategies built for the future of work.",
+        },
+        image: {
+            src: "/assets/Client/ilink.png",
             alt: "Groupify AI Tools Directory Platform",
             width: 650
         }

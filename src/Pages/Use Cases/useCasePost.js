@@ -1,7 +1,7 @@
 export const blogPosts = [
   {
     id: 1,
-    category: ["HealthTech"],
+    category: ["HealthTech & Wellness AI"],
     title: "Smartphone-based pulse diagnosis and personalized wellness",
     slug: "smartphone-pulse-diagnosis-wellness",
     excerpt:
@@ -312,7 +312,7 @@ export const blogPosts = [
   },
      {
     id: 6,
-    category: ["Wellness & AI"],
+    category: ["EducationTech"],
     title:
       "The Actors Truth: Learn Acting from Bollywood Mentor Saurav Sachdeva ",
     slug: "learn-acting-from-saurav-sachdeva-the-actors-truth-app",
@@ -574,7 +574,7 @@ export const blogPosts = [
   
 {
   id: 10,
-  category: ["HealthTech"],
+  category: ["HealthTech & Wellness AI"],
   title: "Shae Canada: Transforming Beauty with AI-Powered Personalization",
   slug: "shae-canada-ai-powered-beauty-personalization",
   excerpt:
@@ -675,12 +675,97 @@ export const blogPosts = [
     },
   ],
 },
-  // {
-  //   "id": 13,
-  //   "category": "FinTech",
-  //   "title": "Good Good Piggy",
-  //   image: "/assets/HomePage/Goodpiggy.svg"
-  // },
+{
+  id: 13,
+  category: ["AI, Data & Digital Solutions"],
+  title: "Empowering Businesses Through Talent & Technology in India",
+  slug: "empowering-businesses-through-talent-technology-in-india",
+  excerpt:
+    "ilink Talent Solutions is a Chennai-based HR technology and consulting company helping businesses find, manage, and retain talent through technology, AI, data, and strategic HR solutions.",
+
+  image: "/assets/Client/ilink.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Provides talent acquisition and HR consulting services",
+    "Uses AI, automation, and data to improve hiring and HR decisions",
+    "Helps businesses find, manage, and retain the right talent",
+    "Builds future-ready HR strategies for growing businesses"
+  ],
+
+  solutions:
+    "ilink Talent Solutions helps organizations improve hiring and HR processes through talent expertise, technology, AI, and consulting, enabling better decisions and stronger teams for long-term growth.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Transforming Talent & HR with Technology</h3>"
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ilink Talent Solutions is an emerging HR technology and consulting company based in Chennai, India, helping businesses find the right talent, improve HR processes, and build future-ready teams.</p>"
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Key Highlights</h2>"
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Helps businesses find the right people for their teams.</li><li>Improves hiring and HR processes using technology and data.</li><li>Helps organizations manage and retain talented employees.</li><li>Builds scalable and future-ready HR strategies.</li></ul>"
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solutions & Impact</h2>"
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>ilink Talent Solutions supports organizations across India by combining talent expertise, technology, AI, automation, and consulting to improve HR processes, make better decisions, and build strong teams for long-term growth.</p>"
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Talent & Technology for Future-Ready Businesses</h2>"
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>The company combines HR expertise with technology-driven solutions to simplify recruitment, strengthen talent management, and help businesses develop scalable workforce strategies.</p>"
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Services & Capabilities</h2>"
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Talent Acquisition:</strong> Connects businesses with suitable candidates.</li><li><strong>HR Consulting:</strong> Provides HR guidance and strategies based on business needs.</li><li><strong>Technology & AI:</strong> Uses AI, automation, and analytics to improve HR processes.</li><li><strong>Talent Management:</strong> Helps businesses manage and develop employees.</li><li><strong>Future-Ready HR:</strong> Builds flexible strategies that support long-term growth.</li><li><strong>Customized Solutions:</strong> Provides talent solutions for startups and large enterprises.</li></ul>"
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>"
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Better Hiring:</strong> Helps businesses find suitable talent faster.</li><li><strong>Data-Driven Decisions:</strong> Uses technology and analytics to support better HR decisions.</li><li><strong>Improved Efficiency:</strong> Reduces manual effort in hiring and HR processes.</li><li><strong>Stronger Teams:</strong> Helps organizations attract, manage, and retain employees.</li><li><strong>Business Growth:</strong> Supports companies in building scalable and future-ready teams.</li></ul>"
+    }
+  ]
+},
 {
   id: 14,
   category: ["FinTech"],
@@ -2704,7 +2789,7 @@ export const blogPosts = [
   excerpt:
     "Mormugao Port Authority is a government port in Goa that manages port operations and supports shipping and trade activities.",
 
-  image: "/assets/Client/shae1.png",
+  image: "/assets/Client/mormugao port.png",
 
   author: "Vebsigns Technologies",
   date: "2026",

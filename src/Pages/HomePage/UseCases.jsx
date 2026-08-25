@@ -125,86 +125,105 @@ const useCaseData = [
     {
         id: "technology",
         title: "IT Solutions",
-        description: "Big or small, we’ve got you covered with cutting-edge IT solutions.",
+        category: "EducationTech",
+        description:
+            "Big or small, we’ve got you covered with cutting-edge IT solutions.",
         percentage: 85,
 
         iconImage: "/assets/HomePage/IT Solution.png",
 
-        normalImage: "/assets/HomePage/b5.jpg",
-        hoverImage: "/assets/HomePage/open-ai-1.png",
+        normalImage: "/assets/HomePage/ITSolutions.png",
+        hoverImage: "/assets/HomePage/ALLICON.png",
 
         content: {
-            link: "/use-cases",
+            link: "/use-cases?category=EducationTech",
             hoverBgColor: "rgba(0,0,0,0.5)",
-            useCaseText: "Learn how we helped our clients to optimize their internal processes and prevent cost overruns.",
-            percentageText: "Reported that their online experience improved",
+            useCaseText:
+                "Learn how we helped our clients to optimize their internal processes and prevent cost overruns.",
+            percentageText:
+                "Reported that their online experience improved",
             cardTitle: "IT Infrastructure & Security",
-            cardDescription: "Designed and implemented robust IT systems, ensuring secure, scalable, and efficient technology solutions for businesses."
-        }
+            cardDescription:
+                "Designed and implemented robust IT systems, ensuring secure, scalable, and efficient technology solutions for businesses.",
+        },
     },
-
     {
         id: "finance",
         title: "IoT",
-        description: "Connecting devices, collecting data, optimizing operations.",
+        category: "Oil & Gas / EnergyTech",
+        description:
+            "Connecting devices, collecting data, optimizing operations.",
         percentage: 75,
 
         iconImage: "/assets/HomePage/IOT.png",
 
-        normalImage: "/assets/HomePage/b5.jpg",
-        hoverImage: "/assets/HomePage/open-ai-1.png",
+        normalImage: "/assets/HomePage/IOT11.png",
+        hoverImage: "/assets/HomePage/ALLICON.png",
 
         content: {
-            link: "/use-cases",
+            link: "/use-cases?category=Oil%20%26%20Gas%20%2F%20EnergyTech",
             hoverBgColor: "rgba(0,0,0,0.5)",
-            useCaseText: "Discover how we enabled clients to connect devices, collect real-time data, and optimize operations through IoT solutions.",
-            percentageText: "Reported improved operational efficiency",
+            useCaseText:
+                "Discover how we enabled clients to connect devices, collect real-time data, and optimize operations through IoT solutions.",
+            percentageText:
+                "Reported improved operational efficiency",
             cardTitle: "Smart IoT Solutions",
-            cardDescription: "Developed connected devices and systems that monitor, automate, and enhance business processes for smarter decision-making."
-        }
+            cardDescription:
+                "Developed connected devices and systems that monitor, automate, and enhance business processes for smarter decision-making.",
+        },
     },
 
     {
         id: "ai-ml",
         title: "AI/ML",
-        description: "Intelligent solutions to transform your business.",
+        category: "HealthTech & Wellness AI",
+        description:
+            "Intelligent solutions to transform your business.",
         percentage: 90,
 
         iconImage: "/assets/HomePage/AI ML.png",
 
-        normalImage: "/assets/HomePage/b5.jpg",
-        hoverImage: "/assets/HomePage/open-ai-1.png",
+        normalImage: "/assets/HomePage/AIML11.png",
+        hoverImage: "/assets/HomePage/ALLICON.png",
 
         content: {
-            link: "/use-cases",
+            link: "/use-cases?category=HealthTech%20%26%20Wellness%20AI",
             hoverBgColor: "rgba(0,0,0,0.5)",
-            useCaseText: "We leverage AI and ML to create intelligent systems that improve decision-making and operational efficiency.",
-            percentageText: "Reported improved business outcomes with AI solutions",
+            useCaseText:
+                "We leverage AI and ML to create intelligent systems that improve decision-making and operational efficiency.",
+            percentageText:
+                "Reported improved business outcomes with AI solutions",
             cardTitle: "AI & ML Solutions",
-            cardDescription: "Smart algorithms and predictive models to optimize processes and enhance data-driven decisions."
-        }
+            cardDescription:
+                "Smart algorithms and predictive models to optimize processes and enhance data-driven decisions.",
+        },
     },
 
     {
         id: "industry4.0",
         title: "Industry 4.0",
-        description: "Smart manufacturing and connected systems for modern industries.",
+        category: "Industrial & Manufacturing",
+        description:
+            "Smart manufacturing and connected systems for modern industries.",
         percentage: 82,
 
         iconImage: "/assets/HomePage/Industry.png",
 
-        normalImage: "/assets/HomePage/b5.jpg",
-        hoverImage: "/assets/HomePage/open-ai-1.png",
+        normalImage: "/assets/HomePage/Industry4.0.png",
+        hoverImage: "/assets/HomePage/ALLICON.png",
 
         content: {
-            link: "/use-cases",
+            link: "/use-cases?category=Industrial%20%26%20Manufacturing",
             hoverBgColor: "rgba(0,0,0,0.5)",
-            useCaseText: "Implemented smart manufacturing systems and IoT-driven analytics for better production efficiency.",
-            percentageText: "Reported higher operational productivity",
+            useCaseText:
+                "Implemented smart manufacturing systems and IoT-driven analytics for better production efficiency.",
+            percentageText:
+                "Reported higher operational productivity",
             cardTitle: "Smart Manufacturing & Analytics",
-            cardDescription: "Connected systems and AI-powered insights to optimize industrial processes and decision-making."
-        }
-    }
+            cardDescription:
+                "Connected systems and AI-powered insights to optimize industrial processes and decision-making.",
+        },
+    },
 ];
 export default function UseCases() {
 
@@ -293,9 +312,9 @@ export default function UseCases() {
 
                     {/* Right Side - Card */}
                     <div
-                        onClick={() => navigate(activeContent.content.link)}
-                        className="w-full sm:w-[250px] group cursor-pointer flex-shrink-0"
-                    >
+    onClick={() => navigate(activeContent.content.link)}
+    className="w-full sm:w-[250px] group cursor-pointer flex-shrink-0"
+>
                         <div className="flex flex-col bg-white rounded-xl shadow-md h-full relative overflow-hidden transition-transform duration-300 ease-in-out hover:rotate-[3deg] hover:-translate-y-2 z-10">
                             <div className="relative w-full h-40 sm:h-48 group">
                                 <img

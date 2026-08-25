@@ -113,7 +113,7 @@ const socials = [
 
             <section className="bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 py-20 px-6">
                 <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-stretch gap-10">
-                    <div className="flex flex-col md:flex-row items-center gap-10">
+                    <div className="flex flex-col md:flex-row items-center gap-10 mt-10">
 
                         {/* Left Content */}
                         <div className="bg-blue-600 text-white rounded-2xl p-8 flex flex-col justify-between md:w-1/2">
@@ -141,7 +141,7 @@ const socials = [
                             </p>
 
                             {/* Author & Date */}
-                            <div className="mt-6 flex items-center gap-2 text-sm">
+                            {/* <div className="mt-6 flex items-center gap-2 text-sm">
                                 <img
                                     src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
                                     alt="Author"
@@ -151,7 +151,7 @@ const socials = [
                                     Posted by <span className="font-semibold">{post.author}</span> on{" "}
                                     <span className="opacity-80">{post.date}</span>
                                 </p>
-                            </div>
+                            </div> */}
                         </div>
 
                         {/* Right Image */}

@@ -108,7 +108,7 @@ const BlogSingle = () => {
             <Header />
 
             <section className="bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 py-20 px-6">
-                <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-stretch gap-10">
+                <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-stretch gap-10 mt-10">
 
                     {/* Left Content */}
                     <div className="bg-blue-600 text-white rounded-2xl p-8 flex flex-col justify-between md:w-1/2">

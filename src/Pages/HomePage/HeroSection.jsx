@@ -1013,9 +1013,9 @@ const HeroSection = () => {
                             alt="Laptop Shadow"
                             className="
                                 absolute
-                                left-[4%]
-                                top-[12%]
-                                w-[55%]
+                                left-[3%]
+                                top-[0%]
+                                w-[50%]
                                 max-width-[320px]
                                 h-auto
                                 z-20
