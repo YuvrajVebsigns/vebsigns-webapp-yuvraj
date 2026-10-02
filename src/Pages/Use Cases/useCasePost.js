@@ -2775,12 +2775,108 @@ export const blogPosts = [
     },
   ],
 },
-  // {
-  //   "id": 36,
-  //   "category": "AgriTech",
-  //   "title": "Gcrop",
-  //   image: "/assets/Client/shae.png"
-  // },
+{
+  id: 36,
+  category: ["AI, Data & Digital Solutions"],
+  title: "Discovering AI Tools & Courses Through One Smart Platform",
+  slug: "discovering-ai-tools-courses-through-one-smart-platform",
+  excerpt:
+    "Groupify AI is an AI discovery and learning platform that helps users find, compare, and explore AI tools and courses across categories such as productivity, marketing, education, research, development, design, finance, and more.",
+
+  image: "/assets/Client/groupify.png",
+
+  author: "Vebsigns Technologies",
+  date: "2026",
+
+  points: [
+    "Providing a centralized directory of AI tools and courses",
+    "Helping users discover and compare AI solutions by use case",
+    "Covering AI applications across business, education, marketing, development, design, and productivity",
+    "Supporting users with AI learning resources and beginner-friendly courses",
+  ],
+
+  solutions:
+    "Groupify AI organizes the growing AI ecosystem into structured categories and practical use cases, making it easier for businesses, creators, developers, students, and professionals to discover relevant AI solutions. The platform also supports AI tool providers through tool listings, verification, promotion, and increased visibility.",
+
+  content: [
+    {
+      type: "heading",
+      content:
+        "<h3 class='text-xl font-normal leading-relaxed'>Discovering & Exploring AI Solutions Through One Platform</h3>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Groupify AI is an AI-focused platform designed to help users discover and explore AI tools, applications, and learning resources across different categories and use cases.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Approach</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Making the rapidly growing number of AI tools easier to discover and explore.</li><li>Helping users find relevant AI solutions based on their specific needs and use cases.</li><li>Organizing AI tools and resources into clear categories for easier navigation.</li><li>Supporting users who want to learn about and adopt AI technologies.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>AI Tool Discovery:</strong> Provides a centralized platform for exploring different AI tools and solutions.</li><li><strong>Category-Based Search:</strong> Organizes AI solutions according to industries, functions, and use cases.</li><li><strong>Tool Information:</strong> Presents useful information about AI products to help users understand their applications.</li><li><strong>AI Learning:</strong> Provides access to AI courses and educational resources for users at different skill levels.</li><li><strong>User Exploration:</strong> Helps students, professionals, businesses, and creators discover AI solutions relevant to their requirements.</li><li><strong>AI Ecosystem:</strong> Connects users with a broader range of AI products, services, and learning opportunities.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>AI Discovery, Learning & Ecosystem Access</h2>",
+    },
+    {
+      type: "paragraph",
+      content:
+        "<p class='mt-4 text-lg leading-relaxed'>Groupify AI organizes the growing AI ecosystem into structured categories and practical use cases, making it easier for businesses, creators, developers, students, and professionals to discover relevant AI solutions. The platform also supports AI tool providers through tool listings, verification, promotion, and increased visibility.</p>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Challenges & Objectives</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li>Making the rapidly growing number of AI tools easier to discover and explore.</li><li>Helping users identify relevant AI solutions based on their specific needs and use cases.</li><li>Organizing AI tools and resources into clear categories for easier navigation.</li><li>Supporting users who want to learn about and adopt AI technologies.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Solution Architecture & Workflow</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>AI Tool Discovery:</strong> Centralizes AI tools and solutions in one accessible platform.</li><li><strong>Category-Based Search:</strong> Organizes solutions by industries, functions, and use cases.</li><li><strong>Tool Information:</strong> Provides useful product information to help users understand AI applications.</li><li><strong>AI Learning:</strong> Offers courses and educational resources for different skill levels.</li><li><strong>User Exploration:</strong> Helps businesses, professionals, students, and creators find relevant AI solutions.</li><li><strong>AI Ecosystem:</strong> Connects users with AI products, services, and learning opportunities.</li></ul>",
+    },
+
+    {
+      type: "heading",
+      content:
+        "<h2 class='mt-10 text-2xl font-bold text-gray-900'>Benefits & Impact</h2>",
+    },
+    {
+      type: "list",
+      content:
+        "<ul class='mt-6 space-y-3 text-lg'><li><strong>Easy Discovery:</strong> Makes it easier to find relevant AI tools in one place.</li><li><strong>Better Adoption:</strong> Helps users understand how AI solutions can be applied to their needs.</li><li><strong>Time Saving:</strong> Reduces the effort required to search across multiple AI platforms.</li><li><strong>Learning Support:</strong> Helps users develop practical knowledge of AI technologies.</li><li><strong>Wider Access:</strong> Makes AI tools and resources more accessible to businesses, professionals, students, and creators.</li></ul>",
+    },
+  ],
+},
 {
   id: 37,
   category: ["Industrial & Manufacturing"],
