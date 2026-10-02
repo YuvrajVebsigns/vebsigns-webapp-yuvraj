@@ -154,7 +154,7 @@ const analyticsData = [
         cta: {
             text: "Schedule a pickup and contribute to a cleaner city — visit junkky.com to book waste collection services.",
         },
-        image: { src: "/assets/Client/junkky.png", alt: "Junkky Waste Collection", width: 650 },
+        image: { src: "/assets/Client/junkky1.png", alt: "Junkky Waste Collection", width: 650 },
     },
     {
         title: "ONGC – Smart Monitoring App",

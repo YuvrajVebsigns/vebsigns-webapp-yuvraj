@@ -382,7 +382,7 @@ export const blogPosts = [
     slug: "junkky-sustainable-scrap-collection-platform",
     excerpt:
       "Junkky is a Pune-based waste recycling and scrap management platform that connects users with efficient doorstep pickup and sustainable recycling solutions. We developed their web platform along with native iOS and Android mobile applications to streamline booking, pickup scheduling, and instant payments.",
-    image: "/assets/Client/junkky.png",
+    image: "/assets/Client/junkky1.png",
     author: "Junkky Team",
     date: "November 15, 2025",
     points: [

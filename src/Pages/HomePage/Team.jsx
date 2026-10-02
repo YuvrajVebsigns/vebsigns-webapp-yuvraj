@@ -95,7 +95,7 @@ const Team = () => {
                 Vishal Varma
               </p>
               <p className="mt-2 text-base font-normal text-gray-600 font-pj">
-                Business Analyst
+                Senior Business Analyst
               </p>
             </div>
             <div>
