@@ -12,6 +12,7 @@ import {
     FaYoutube,
     FaLink,
 } from "react-icons/fa6";
+import { ArrowRight, Bean, Coffee, Gem, Star, Target } from "lucide-react";
 import RelatedPost from "./RelatedPost";
 import SEO from "../../Components/SEO";
 
@@ -56,7 +57,90 @@ const socials = [
 ];
     const { scrollY } = useViewportScroll();
     const y = useTransform(scrollY, [0, 300], [0, 300]); // adjust scroll range
+    const challengeIcons = [Bean, Coffee, Star, Gem];
     const renderContentBlock = (block, index) => {
+        const isChallengeHeading =
+            post.challengeSection &&
+            block.type === "heading" &&
+            block.content.includes("Challenges & Objectives");
+        const isChallengeList =
+            post.challengeSection &&
+            block.type === "list" &&
+            post.content[index - 1]?.content.includes("Challenges & Objectives");
+
+        if (isChallengeList) return null;
+
+        if (isChallengeHeading) {
+            return (
+                <section
+                    key={index}
+                    className="relative -mx-6 overflow-hidden px-6 py-12 sm:px-10 md:px-12"
+                    style={{
+                        backgroundColor: post.challengeSection.colors.background,
+                    }}
+                >
+                    <div className="mb-8 flex items-center gap-4">
+                        <div
+                            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full"
+                            style={{
+                                backgroundColor: post.challengeSection.colors.accent,
+                                color: post.challengeSection.colors.accentForeground,
+                            }}
+                        >
+                            <Target size={30} strokeWidth={2.5} />
+                        </div>
+                        <div
+                            className="h-px w-28"
+                            style={{ backgroundColor: post.challengeSection.colors.accent }}
+                        />
+                    </div>
+                    <h2
+                        className="mb-8 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl"
+                        style={{ color: post.challengeSection.colors.heading }}
+                    >
+                        Challenges{" "}
+                        <span style={{ color: post.challengeSection.colors.accent }}>&</span>
+                        <br />
+                        Objectives
+                    </h2>
+                    <ul className="max-w-3xl space-y-5">
+                        {post.challengeSection.items.map((item, itemIndex) => {
+                            const ChallengeIcon =
+                                challengeIcons[itemIndex % challengeIcons.length];
+
+                            return (
+                                <li
+                                    key={item}
+                                    className="flex items-center gap-5 text-lg leading-snug sm:text-xl"
+                                    style={{ color: post.challengeSection.colors.heading }}
+                                >
+                                    <span
+                                        className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl"
+                                        style={{
+                                            backgroundColor:
+                                                post.challengeSection.colors.iconBackground,
+                                            color:
+                                                post.challengeSection.colors.iconForeground,
+                                        }}
+                                    >
+                                        <ChallengeIcon size={34} strokeWidth={1.8} />
+                                    </span>
+                                    <span
+                                        className="h-12 w-px shrink-0"
+                                        style={{
+                                            backgroundColor:
+                                                post.challengeSection.colors.divider,
+                                        }}
+                                    />
+                                    <span>{item}</span>
+                                </li>
+                            );
+                        })}
+                    </ul>
+                </section>
+            );
+        }
+
         switch (block.type) {
             case "heading":
                 return (
@@ -204,11 +288,11 @@ const socials = [
 
                 </div>
             </section>
-            <section className="max-w-6xl mx-auto px-6 py-16 flex gap-12">
+            <section className="max-w-8xl mx-auto px-6 py-16 flex gap-12">
                 {/* Sidebar Socials */}
                 {/* Sidebar Socials */}
-<motion.div
-    className="hidden md:flex flex-col gap-5"
+{/* <motion.div
+    className="hidden md:flex shrink-0 flex-col gap-5"
     style={{ y }}
 >
     {socials.map((item, index) =>
@@ -291,10 +375,415 @@ const socials = [
             </motion.a>
         )
     )}
-</motion.div>
+</motion.div> */}
 
                 {/* Blog Content */}
-                <div className="blog-content max-w-4xl mx-auto px-6 py-10 text-gray-800 space-y-6">
+                <div className="blog-content min-w-0 max-w-none flex-1 px-6 py-10 text-gray-800">
+                    {(post.contentHero || post.overview) && (
+                        <section
+                            className="relative isolate -mx-6 overflow-hidden rounded-3xl px-6 py-10 sm:px-10 md:px-12"
+                            style={{
+                                backgroundColor:
+                                    (post.contentHero && post.contentHero.colors.background) ||
+                                    (post.overview && post.overview.colors.background) ||
+                                    "transparent",
+                                color:
+                                    (post.contentHero && post.contentHero.colors.foreground) ||
+                                    (post.overview && post.overview.colors.heading) ||
+                                    "inherit",
+                            }}
+                        >
+                            <div
+                                aria-hidden="true"
+                                className="absolute -right-20 -top-24 -z-10 h-64 w-64 rounded-full"
+                                style={{
+                                    backgroundColor:
+                                        (post.contentHero &&
+                                            post.contentHero.colors.decoration) ||
+                                        (post.overview && post.overview.colors.decoration) ||
+                                        "transparent",
+                                }}
+                            />
+                            <div
+                                aria-hidden="true"
+                                className="absolute -bottom-24 -left-20 -z-10 h-40 w-40 rounded-full"
+                                style={{
+                                    backgroundColor:
+                                        (post.contentHero &&
+                                            post.contentHero.colors.decorationAccent) ||
+                                        (post.overview &&
+                                            post.overview.colors.decorationAccent) ||
+                                        "transparent",
+                                }}
+                            />
+                            {post.contentHero && (
+                                <div className="relative grid items-center gap-8 md:grid-cols-2 md:gap-6">
+                                    <div>
+                                        <p
+                                            className="mb-4 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                            style={{ color: post.contentHero.colors.accent }}
+                                        >
+                                            {post.contentHero.eyebrow}
+                                        </p>
+                                        <h2 className="text-3xl font-extrabold uppercase leading-[1.05] tracking-tight sm:text-4xl">
+                                            {post.contentHero.title}
+                                        </h2>
+                                        <p
+                                            className="mt-5 text-base leading-relaxed sm:text-lg"
+                                            style={{ color: post.contentHero.colors.muted }}
+                                        >
+                                            {post.contentHero.description}
+                                        </p>
+                                    </div>
+                                    <div className="flex items-center justify-center">
+                                        <img
+                                            src={post.contentHero.image}
+                                            alt={post.contentHero.title}
+                                            className="h-auto max-h-[360px] w-full object-contain"
+                                        />
+                                    </div>
+                                </div>
+                            )}
+                    {post.overview && (
+                        <section className={`relative ${post.contentHero ? "mt-10 pt-10" : "py-2"}`}>
+                            <div className="mb-8">
+                                <p
+                                    className="mb-3 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                    style={{ color: post.overview.colors.accent }}
+                                >
+                                    Overview
+                                </p>
+                            </div>
+                            <aside
+                                className="rounded-2xl border p-5 sm:p-7"
+                                style={{
+                                    backgroundColor: post.overview.colors.cardBackground,
+                                    borderColor: post.overview.colors.cardBorder,
+                                }}
+                            >
+                                <div className="mb-6 flex items-center gap-4">
+                                    <div
+                                        aria-hidden="true"
+                                        className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-[3px] text-base font-black"
+                                        style={{
+                                            borderColor: post.overview.colors.logoBorder,
+                                            backgroundColor: post.overview.colors.logoBackground,
+                                            color: post.overview.colors.logoForeground,
+                                        }}
+                                    >
+                                        JC
+                                    </div>
+                                    <div>
+                                        <h3
+                                            className="text-xl font-extrabold leading-tight sm:text-2xl"
+                                            style={{ color: post.overview.colors.heading }}
+                                        >
+                                            {post.overview.client}
+                                        </h3>
+                                        <p
+                                            className="mt-1 text-sm font-medium"
+                                            style={{ color: post.overview.colors.muted }}
+                                        >
+                                            {post.overview.clientType}
+                                        </p>
+                                    </div>
+                                </div>
+                                <dl className="grid gap-x-10 gap-y-5 sm:grid-cols-2">
+                                    {post.overview.details.map((detail) => (
+                                        <div key={detail.label}>
+                                            <dt
+                                                className="mb-1 text-[10px] font-extrabold uppercase tracking-[0.18em] sm:text-xs"
+                                                style={{ color: post.overview.colors.accent }}
+                                            >
+                                                {detail.label}
+                                            </dt>
+                                            <dd
+                                                className="text-sm font-semibold leading-relaxed"
+                                                style={{ color: post.overview.colors.heading }}
+                                            >
+                                                {detail.value}
+                                            </dd>
+                                        </div>
+                                    ))}
+                                </dl>
+                            </aside>
+                            <h2
+                                className="mt-7 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl"
+                                style={{ color: post.overview.colors.heading }}
+                            >
+                                {post.overview.title}
+                            </h2>
+                            <div className="mt-7 max-w-5xl">
+                                {post.overview.paragraphs.map((paragraph, index) => (
+                                    <p
+                                        key={index}
+                                        className="mt-4 text-base leading-relaxed sm:text-lg"
+                                        style={{ color: post.overview.colors.muted }}
+                                    >
+                                        {paragraph}
+                                    </p>
+                                ))}
+                            </div>
+                        </section>
+                    )}
+                        </section>
+                    )}
+                    {post.showcaseSection && (
+                        <section
+                            className="relative -mx-6 mt-10 grid items-center gap-8 overflow-hidden px-6 py-10 sm:px-10 md:grid-cols-2 md:px-12 md:py-14"
+                            style={{
+                                backgroundColor: post.showcaseSection.colors.background,
+                            }}
+                        >
+                            <div
+                                aria-hidden="true"
+                                className="absolute -bottom-36 -left-20 h-72 w-96 rounded-full"
+                                style={{
+                                    backgroundColor: post.showcaseSection.colors.decoration,
+                                }}
+                            />
+                            <div className="relative z-10 max-w-xl">
+                                <p
+                                    className="mb-4 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                    style={{ color: post.showcaseSection.colors.eyebrow }}
+                                >
+                                    {post.showcaseSection.eyebrow}
+                                </p>
+                                <h2
+                                    className="max-w-lg text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl"
+                                    style={{ color: post.showcaseSection.colors.heading }}
+                                >
+                                    {post.showcaseSection.title}
+                                </h2>
+                                <p
+                                    className="mt-5 max-w-lg text-base leading-relaxed sm:text-lg"
+                                    style={{ color: post.showcaseSection.colors.description }}
+                                >
+                                    {post.showcaseSection.description}
+                                </p>
+                            </div>
+                            <div className="relative z-10 flex items-center justify-center">
+                                <img
+                                    src={post.showcaseSection.image}
+                                    alt={post.showcaseSection.title}
+                                    className="h-auto max-h-[440px] w-full max-w-[560px] object-contain"
+                                />
+                            </div>
+                        </section>
+                    )}
+                    {post.ecosystemSection && (
+                        <section
+                            className="relative -mx-6 mt-10 overflow-hidden px-6 py-10 sm:px-10 md:px-12 md:py-14"
+                            style={{
+                                backgroundColor: post.ecosystemSection.colors.background,
+                            }}
+                        >
+                            <p
+                                className="mb-3 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                style={{ color: post.ecosystemSection.colors.eyebrow }}
+                            >
+                                {post.ecosystemSection.eyebrow}
+                            </p>
+                            <h2
+                                className="text-3xl font-extrabold uppercase leading-tight tracking-tight sm:text-4xl"
+                                style={{ color: post.ecosystemSection.colors.heading }}
+                            >
+                                {post.ecosystemSection.title}
+                            </h2>
+                            <p
+                                className="mt-3 max-w-2xl text-sm leading-relaxed sm:text-base"
+                                style={{ color: post.ecosystemSection.colors.description }}
+                            >
+                                {post.ecosystemSection.description}
+                            </p>
+                            <div className="mt-10 overflow-x-auto pb-3">
+                                <div className="flex min-w-[980px] items-center justify-between gap-3">
+                                    {post.ecosystemSection.stages.map((stage, index) => {
+                                        const isFeatured = stage.tone === "featured";
+                                        const isSuccess = stage.tone === "success";
+                                        const stageBackground = isFeatured
+                                            ? post.ecosystemSection.colors.featuredBackground
+                                            : isSuccess
+                                              ? post.ecosystemSection.colors.successBackground
+                                              : post.ecosystemSection.colors.nodeBackground;
+                                        const stageForeground = isFeatured
+                                            ? post.ecosystemSection.colors.featuredForeground
+                                            : isSuccess
+                                              ? post.ecosystemSection.colors.successForeground
+                                              : post.ecosystemSection.colors.nodeForeground;
+
+                                        return (
+                                            <React.Fragment key={stage.title}>
+                                                <div
+                                                    className="flex h-[88px] w-[150px] shrink-0 flex-col items-center justify-center rounded-2xl px-3 text-center"
+                                                    style={{
+                                                        backgroundColor: stageBackground,
+                                                        color: stageForeground,
+                                                    }}
+                                                >
+                                                    <span className="text-sm font-extrabold leading-tight">
+                                                        {stage.title}
+                                                    </span>
+                                                    {stage.description && (
+                                                        <span
+                                                            className="mt-1 text-[11px] leading-tight"
+                                                            style={{
+                                                                opacity: isSuccess ? 0.9 : 0.75,
+                                                            }}
+                                                        >
+                                                            {stage.description}
+                                                        </span>
+                                                    )}
+                                                </div>
+                                                {index < post.ecosystemSection.stages.length - 1 && (
+                                                    <ArrowRight
+                                                        aria-hidden="true"
+                                                        className="shrink-0"
+                                                        size={22}
+                                                        strokeWidth={2.5}
+                                                        style={{
+                                                            color: post.ecosystemSection.colors.connector,
+                                                        }}
+                                                    />
+                                                )}
+                                            </React.Fragment>
+                                        );
+                                    })}
+                                </div>
+                            </div>
+                            <div className="mt-2 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-8">
+                                <p
+                                    className="text-xs font-medium"
+                                    style={{ color: post.ecosystemSection.colors.muted }}
+                                >
+                                    {post.ecosystemSection.orderStatuses}
+                                </p>
+                                <div
+                                    className="rounded-full border px-8 py-3 text-sm font-bold"
+                                    style={{
+                                        borderColor: post.ecosystemSection.colors.staffBorder,
+                                        color: post.ecosystemSection.colors.staffForeground,
+                                    }}
+                                >
+                                    {post.ecosystemSection.staffPanel}
+                                </div>
+                                <p
+                                    className="text-xs font-medium"
+                                    style={{ color: post.ecosystemSection.colors.muted }}
+                                >
+                                    {post.ecosystemSection.staffDescription}
+                                </p>
+                            </div>
+                        </section>
+                    )}
+                    {post.websiteSection && (
+                        <section
+                            className="relative -mx-6 mt-10 grid items-center gap-8 overflow-hidden px-6 py-10 sm:px-10 md:grid-cols-[0.8fr_1.2fr] md:px-12 md:py-14"
+                            style={{
+                                backgroundColor: post.websiteSection.colors.background,
+                            }}
+                        >
+                            <div className="relative z-10 max-w-xl">
+                                <p
+                                    className="mb-4 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                    style={{ color: post.websiteSection.colors.eyebrow }}
+                                >
+                                    {post.websiteSection.eyebrow}
+                                </p>
+                                <h2
+                                    className="max-w-lg text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl"
+                                    style={{ color: post.websiteSection.colors.heading }}
+                                >
+                                    {post.websiteSection.title}
+                                </h2>
+                                <p
+                                    className="mt-5 max-w-lg text-base leading-relaxed sm:text-lg"
+                                    style={{ color: post.websiteSection.colors.description }}
+                                >
+                                    {post.websiteSection.description}
+                                </p>
+                                <ul className="mt-6 space-y-3">
+                                    {post.websiteSection.features.map((feature) => (
+                                        <li
+                                            key={feature}
+                                            className="flex items-start gap-3 text-sm font-medium leading-relaxed sm:text-base"
+                                            style={{ color: post.websiteSection.colors.feature }}
+                                        >
+                                            <span
+                                                aria-hidden="true"
+                                                className="mt-2 h-2 w-2 shrink-0 rounded-full"
+                                                style={{
+                                                    backgroundColor:
+                                                        post.websiteSection.colors.featureMarker,
+                                                }}
+                                            />
+                                            {feature}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                            <div className="relative z-10 flex items-center justify-center">
+                                <img
+                                    src={post.websiteSection.image}
+                                    alt={post.websiteSection.title}
+                                    className="h-auto max-h-[480px] w-full rounded-xl object-contain"
+                                />
+                            </div>
+                        </section>
+                    )}
+                    {post.mobileAppSection && (
+                        <section
+                            className="relative -mx-6 mt-10 grid items-center gap-8 overflow-hidden px-6 py-10 sm:px-10 md:grid-cols-[0.9fr_1.1fr] md:px-12 md:py-14"
+                            style={{
+                                backgroundColor: post.mobileAppSection.colors.background,
+                            }}
+                        >
+                            <div className="relative z-10 max-w-xl">
+                                <p
+                                    className="mb-4 text-xs font-extrabold uppercase tracking-[0.18em]"
+                                    style={{ color: post.mobileAppSection.colors.eyebrow }}
+                                >
+                                    {post.mobileAppSection.eyebrow}
+                                </p>
+                                <h2
+                                    className="max-w-lg text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl"
+                                    style={{ color: post.mobileAppSection.colors.heading }}
+                                >
+                                    {post.mobileAppSection.title}
+                                </h2>
+                                <p
+                                    className="mt-5 max-w-lg text-base leading-relaxed sm:text-lg"
+                                    style={{ color: post.mobileAppSection.colors.description }}
+                                >
+                                    {post.mobileAppSection.description}
+                                </p>
+                                <ul className="mt-6 flex flex-wrap gap-2">
+                                    {post.mobileAppSection.features.map((feature) => (
+                                        <li
+                                            key={feature}
+                                            className="rounded-full border px-4 py-2 text-sm font-bold"
+                                            style={{
+                                                backgroundColor:
+                                                    post.mobileAppSection.colors.featureBackground,
+                                                borderColor:
+                                                    post.mobileAppSection.colors.featureBorder,
+                                                color: post.mobileAppSection.colors.feature,
+                                            }}
+                                        >
+                                            {feature}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                            <div className="relative z-10 flex items-center justify-center">
+                                <img
+                                    src={post.mobileAppSection.image}
+                                    alt={post.mobileAppSection.title}
+                                    className="h-auto max-h-[460px] w-full max-w-[600px] object-contain"
+                                />
+                            </div>
+                        </section>
+                    )}
                     {post.content && post.content.map((block, index) => renderContentBlock(block, index))}
                 </div>
             </section>
