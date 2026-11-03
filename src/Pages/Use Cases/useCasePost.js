@@ -1205,6 +1205,14 @@ export const blogPosts = [
       description: "#586a7d",
       feature: "#10202c",
       featureMarker: "#20ad55",
+      featureMarkerForeground: "#ffffff",
+      decoration: "#fff0d3",
+      badgeBackground: "#dcebd4",
+      badgeForeground: "#168a45",
+      accent: "#f2a900",
+      imageBorder: "#e5e7eb",
+      imageBackground: "#ffffff",
+      imageShadow: "rgba(80, 55, 20, 0.16)",
     },
   },
   mobileAppSection: {
@@ -1227,6 +1235,51 @@ export const blogPosts = [
       featureBackground: "#ffffff",
       feature: "#168a45",
       featureBorder: "#e9e3d8",
+      decoration: "#fff0d3",
+      badgeBackground: "#dcebd4",
+      badgeForeground: "#168a45",
+      accent: "#f2a900",
+      imageShadow: "rgba(53, 38, 21, 0.18)",
+    },
+  },
+  adminDashboardSection: {
+    eyebrow: "Admin Panel",
+    title: "The whole café at a glance.",
+    description:
+      "A live dashboard gives owners and managers today's orders, dine-in versus take-away split, revenue, active employees and an hourly report — with a one-click link to the order monitor.",
+    features: [
+      "Today's orders, dine-in & take-away",
+      "Revenue, hourly report & order progress",
+      "Product management for the full menu",
+    ],
+    image: "/assets/detail_usecase/jamaica3.png",
+    colors: {
+      background: "#faf7ef",
+      eyebrow: "#7040ef",
+      heading: "#10202c",
+      description: "#586a7d",
+      feature: "#10202c",
+      featureMarker: "#20ad55",
+    },
+  },
+  adminPanelSection: {
+    eyebrow: "KOT Admin & Staff Panel",
+    title: "From order to kitchen, in real time.",
+    description:
+      "Every order lands in the KOT panel with customer, item, mode, table and time. Kitchen staff move it through New, Preparing, Ready and Delivered, with date and status filters for quick lookups. The staff panel adds role management and daily attendance, so managers can see who is on shift and how the day is running.",
+    features: [
+      "New → Preparing → Ready → Delivered",
+      "Date and status filters for quick lookups",
+      "Staff roles, attendance and shift monitoring",
+    ],
+    image: "/assets/detail_usecase/jamaica4.png",
+    colors: {
+      background: "#faf7ef",
+      eyebrow: "#7040ef",
+      heading: "#090909",
+      description: "#1d1e1f",
+      feature: "#2e2a2a",
+      featureMarker: "#ffc13a",
     },
   },
   challengeSection: {
@@ -1246,6 +1299,21 @@ export const blogPosts = [
       "Creating a distinctive café experience beyond everyday coffee.",
       "Building a recognizable premium brand with a strong Jamaican identity.",
     ],
+  },
+  coffeeSections: {
+    colors: {
+      experienceBackground: "#faf7ef",
+      benefitsBackground: "#f3ebd2",
+      decoration: "#ffc13a",
+      eyebrow: "#8a5d00",
+      heading: "#102f4b",
+      accent: "#8a5d00",
+      body: "#586a7d",
+      cardBorder: "#e9e3d8",
+      cardBackground: "#ffffff",
+      iconBackground: "#102f4b",
+      iconForeground: "#faf7ef",
+    },
   },
 
   author: "Jamaica Craft Café Team",
@@ -1317,6 +1385,22 @@ export const blogPosts = [
     "The Jamaica Park mobile app brings the café experience to customers digitally, making it easier to explore coffee offerings, connect with the brand, and engage with its growing café network.",
 
   image: "/assets/Client/JamaicaApp.png",
+
+  coffeeSections: {
+    colors: {
+      experienceBackground: "#faf7ef",
+      benefitsBackground: "#f3ebd2",
+      decoration: "#ffc13a",
+      eyebrow: "#8a5d00",
+      heading: "#102f4b",
+      accent: "#8a5d00",
+      body: "#586a7d",
+      cardBorder: "#e9e3d8",
+      cardBackground: "#ffffff",
+      iconBackground: "#102f4b",
+      iconForeground: "#faf7ef",
+    },
+  },
 
   author: "Vebsigns Technologies",
   date: "2026",

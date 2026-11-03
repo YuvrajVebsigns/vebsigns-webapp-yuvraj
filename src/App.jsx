@@ -35,6 +35,7 @@ import CookieSettings from "./Components/CookieSettings";
 import { Toaster } from "react-hot-toast";
 import ScrollToHash from "./Components/ScrollToHash";
 import { Helmet } from "react-helmet-async"; // ✅ Import Helmet
+import ChatWidget from "./Components/ChatWidget";
 
 function App() {
   const [isCookieModalOpen, setCookieModalOpen] = useState(false);
@@ -88,6 +89,7 @@ function App() {
       {/* ✅ Your App Content */}
       <Toaster position="top-right" reverseOrder={false} />
       <AppRoutes />
+      <ChatWidget />
       <ScrollToHash />
       <CookieBanner onOpenSettings={openCookieSettings} />
       {isCookieModalOpen && <CookieSettings onClose={closeCookieSettings} />}
