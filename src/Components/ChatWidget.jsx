@@ -1,12 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 import { Bot, LoaderCircle, MessageCircle, Send, X } from "lucide-react";
 
-const chatApiUrl = import.meta.env.VITE_CHATBOT_API_URL?.trim();
+const chatApiUrl = import.meta.env.DEV
+    ? "/api/chat"
+    : (
+          import.meta.env.VITE_CHATBOT_API_URL ||
+          "https://vebsigns-bot.onrender.com/chat"
+      ).trim();
 
 const ChatWidget = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [input, setInput] = useState("");
     const [isSending, setIsSending] = useState(false);
+    const [context, setContext] = useState(null);
     const [messages, setMessages] = useState([
         {
             id: "welcome",
@@ -38,7 +44,7 @@ const ChatWidget = () => {
             const response = await fetch(chatApiUrl, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ message }),
+                body: JSON.stringify({ message, ctx: context }),
             });
 
             if (!response.ok) {
@@ -50,6 +56,7 @@ const ChatWidget = () => {
                 throw new Error("The chat service response must include a non-empty reply.");
             }
 
+            setContext(data.ctx ?? null);
             setMessages((current) => [
                 ...current,
                 { id: `${Date.now()}-assistant`, role: "assistant", text: data.reply },
